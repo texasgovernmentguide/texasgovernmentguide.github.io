@@ -22,12 +22,21 @@ The Got Tea? Kenedy site is now The People's Business, and it covers all of Texa
 
 No answer was dropped. Every old answer has a new home, and Karnes County details moved into local notes that show when a reader is in Karnes County or has not picked a county. Four questions got new wording for a statewide reader. All 51 old addresses still work. See the [address map](url-map.md).
 
+## Second release, December 26, 2026
+
+- **Action packet.** Any of the 66 problem finder answers can become a document with steps, a letter, the law, a contact log and a proof list. It is made on the reader's device. Text is in `static/packet.js`.
+- **Benefits finder.** Programs are in `content/benefits.txt`. Each one points to a guide answer, and its legal sources come from that answer.
+- **Who can make them fix it.** 17 offices, in `content/oversight.txt`. Each profile was checked against the agency's own pages or the statute.
+- **Law watch.** The build lists every answer with a number or date set by Texas law, so they can be checked after the 2027 session.
+- **Other sites.** 13 outside sites, with what each is good for.
+- **Outside links.** 1,810 were tested on GitHub. Most of the 157 flagged were sites that turn away automated visits. 27 office and county links that no longer work are listed in `data/dead-links.json` and left out of the pages.
+
 ## What was tested
 
 | Check | Result |
 |---|---|
 | Data against its rules, 15,785 internal links | 0 errors |
-| Browser tests: every tool, search, finder, letters, courses, old addresses | 50 of 50 passed |
+| Browser tests: every tool, search, finder, letters, courses, old addresses | 57 of 57 passed |
 | Accessibility, 43 pages at two widths, automated WCAG 2.2 A and AA rules | 0 problems left |
 | Requests to other websites from any page | None |
 | Reading level | No tested page above eighth grade |
@@ -40,8 +49,8 @@ Automated tools catch only part of what makes a page hard to use. Before launch,
 - **Federal rules, state agency rules and court cases.** Not all were read again for this version.
 - **County offices.** They come from the Comptroller's directory and the Secretary of State's list on December 23, 2026. For seven counties we also read the county's own site. Nobody has called the numbers.
 - **Documents.** We saw each link on the county's website. We did not check the numbers inside.
-- **Outside links.** Not tested as a group for this release, because the build machine cannot reach outside sites. The weekly workflow tests them. Run it once before launch.
-- **GitHub workflows.** Written and checked by hand. They have not run on GitHub yet.
+- **Outside links.** Tested on December 26, 2026. The weekly report on GitHub tests them again.
+- **GitHub workflows.** All three have run on GitHub without errors.
 
 ## Known limits
 

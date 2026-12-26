@@ -11,6 +11,7 @@
 | `builder/parse.py` | Reads guides and turns `GV 552.221` into a link to the law |
 | `builder/core.py` | Page frame, menu, maps, links and tables |
 | `builder/pages_main.py` | Front page, guides, counties, finder, search |
+| `builder/pages_new.py` | Oversight offices, action packet, benefits finder, other sites, law watch |
 | `builder/pages_more.py` | Tools, letters, courses, library, policies, old addresses |
 | `static/` | Styles, scripts, fonts |
 | `scripts/` | Import county data, rebuild the finder, run checks |
