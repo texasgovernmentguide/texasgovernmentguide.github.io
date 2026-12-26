@@ -1,0 +1,28 @@
+name: Check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Build the site, search index and sitemap
+        run: python3 build.py
+      - name: Check data, sources and links
+        run: python3 scripts/validate.py
+      - name: Install test tools
+        run: |
+          npm ci --prefix tests
+          npx --prefix tests playwright install --with-deps chromium
+      - name: Test tools, search, old addresses and accessibility
+        run: node tests/site.test.mjs
+      - name: Check test packages for known security problems
+        run: npm audit --prefix tests --audit-level=high
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: site-and-reports, path: "dist\nreports" }
