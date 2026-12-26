@@ -29,7 +29,7 @@ No answer was dropped. Every old answer has a new home, and Karnes County detail
 - **Who can make them fix it.** 17 offices, in `content/oversight.txt`. Each profile was checked against the agency's own pages or the statute.
 - **Law watch.** The build lists every answer with a number or date set by Texas law, so they can be checked after the 2027 session.
 - **Other sites.** 13 outside sites, with what each is good for.
-- **Outside links.** 1,810 were tested on GitHub. Most of the 157 flagged were sites that turn away automated visits. 27 office and county links that no longer work are listed in `data/dead-links.json` and left out of the pages.
+- **Outside links.** 1,810 were tested on GitHub. Most of the 157 flagged were sites that turn away automated visits. 28 office and county links that no longer work are listed in `data/dead-links.json` and left out of the pages.
 
 ## What was tested
 
