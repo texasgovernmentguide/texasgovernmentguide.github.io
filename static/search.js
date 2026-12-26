@@ -12,7 +12,7 @@
   const dist = (a, b, max) => { if (Math.abs(a.length - b.length) > max) return 9; let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; let m = i; for (let j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); m = Math.min(m, c[j]); } if (m > max) return 9; p = c; } return p[b.length]; };
   const known = w => { const s = stem(w); for (const v of vocab) if (v.startsWith(s)) return true; return false; };
   const near = w => { if (w.length < 4 || /\d/.test(w) || known(w)) return w; let best = w, bd = w.length > 6 ? 3 : 2; for (const v of vocab) { const d = dist(w, v, bd - 1); if (d < bd || (d === bd && d < 9 && v[0] === w[0] && best[0] !== w[0])) { bd = d; best = v; } } return best; };
-  const weight = { "Next step": 1.12, Answer: 1, Letter: .95, Tool: .95, Guide: 1.05, Course: .8, Glossary: .85, County: 1, Place: .8, Document: .8, Page: .8 };
+  const weight = { "Next step": 1.12, Answer: 1, Letter: .95, Tool: .95, Office: .97, Program: .93, Guide: 1.05, Course: .8, Glossary: .85, County: 1, Place: .8, Document: .8, Page: .8 };
   let type = "";
   const run = () => {
     const raw = box.value.trim(), typed = words(raw).filter(w => !stop.has(w)); out.textContent = "";
@@ -29,7 +29,7 @@
       return { d, s: total * (hit / sum) ** 2 * (weight[d.t] || 1) }; }).filter(x => x.s > 1).sort((a, b) => b.s - a.s);
     const n = {}; hits.forEach(h => { n[h.d.t] = (n[h.d.t] || 0) + 1; }); if (type && !n[type]) type = "";
     bar.textContent = ""; bar.hidden = !hits.length; const btn = (l, v, c) => { const b = document.createElement("button"); b.type = "button"; b.textContent = l + " (" + c + ")"; b.setAttribute("aria-pressed", type === v); b.onclick = () => { type = v; run(); }; bar.append(b); };
-    btn("Everything", "", hits.length); Object.keys(weight).filter(k => n[k]).forEach(k => btn({ "Next step": "Next steps", Answer: "Answers", Letter: "Letters", Tool: "Tools", Guide: "Guides", Course: "Courses", County: "Counties", Place: "Cities, schools and districts", Document: "Documents", Page: "Pages" }[k] || k, k, n[k]));
+    btn("Everything", "", hits.length); Object.keys(weight).filter(k => n[k]).forEach(k => btn({ "Next step": "Next steps", Answer: "Answers", Letter: "Letters", Tool: "Tools", Office: "Complaint offices", Program: "Programs", Guide: "Guides", Course: "Courses", County: "Counties", Place: "Cities, schools and districts", Document: "Documents", Page: "Pages" }[k] || k, k, n[k]));
     const list = hits.filter(h => !type || h.d.t === type).slice(0, 40);
     count.textContent = list.length ? (fixed ? "Showing results for “" + ws.join(" ") + "”. " : "") + (hits.length > 40 && list.length === 40 ? "Here are the best 40." : list.length + (list.length === 1 ? " result" : " results")) : "";
     if (!list.length) { const p = document.createElement("p"); p.textContent = "Nothing matches that. Try one or two plain words, such as water, ticket, fence or appraisal. You can also use the problem finder."; out.append(p); return; }
