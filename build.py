@@ -10,21 +10,23 @@ from core import *
 a=sys.argv[1:]; core.OPT['preview']='--preview' in a; core.OPT['lite']='--lite' in a
 OUTDIR=pathlib.Path(a[a.index('--out')+1]) if '--out' in a else ROOT/('dist-preview' if core.OPT['preview'] else 'dist')
 core.OUT[0]=OUTDIR
-import pages_main as M, pages_more as X
+import pages_main as M, pages_more as X, pages_new as W
 if OUTDIR.exists():
     for f in OUTDIR.iterdir():
         if f.name in('.git','CNAME'): continue
         shutil.rmtree(f) if f.is_dir() else f.unlink()
 AS=OUTDIR/'assets'; AS.mkdir(parents=True)
 for f in (ROOT/'static').iterdir(): (shutil.copytree if f.is_dir() else shutil.copy)(f,AS/f.name)
-M.home(); M.hubs(); M.guides(); M.texas(); M.finder(); M.search(); X.tools(); X.letters(); X.learn(); X.glossary(); nlaw=X.laws(); X.library(); X.write_policy(); X.concern(); X.legal_help(); X.investigations(); MAP,HASH=X.redirects()
+M.home(); M.hubs(); M.guides(); M.texas(); M.finder(); M.search(); X.tools(); X.letters(); X.learn(); X.glossary(); nlaw=X.laws(); X.library(); X.write_policy(); X.concern(); X.legal_help(); X.investigations(); W.oversight(); W.packet(); W.benefits(); W.outside(); nw=W.lawwatch(); MAP,HASH=X.redirects()
 page('/404.html','Page not found','We could not find that page.',head('We could not find that page.','The link may be old or mistyped.')+'<div class="wrap pad" style="padding-top:0"><p class="row"><a class="btn" href="/">Front page</a> <a class="btn line" href="/search/">Search</a> <a class="btn line" href="/get-help/find/">Problem finder</a></p></div>',noindex=True)
 # data for the browser
 PR=json.load(open(ROOT/'data/problems.json')); R=PR['results']
+for i,r in R.items():
+    if W.WATCH.get(i): r['watch']=W.WATCH[i]
 for r in R.values(): r['law']=laws_for(r['links']); r['links']=[[t,fix(u)] for t,u in r['links']]
-deep=lambda o: {k:(v if k in('to','id','letter','office','k') else deep(v)) for k,v in o.items()} if isinstance(o,dict) else [deep(x) for x in o] if isinstance(o,list) else o if o.startswith(('/','http')) else curl(o)
+deep=lambda o: {k:(v if k in('to','id','letter','office','k','watch') else deep(v)) for k,v in o.items()} if isinstance(o,dict) else [deep(x) for x in o] if isinstance(o,list) else o if o.startswith(('/','http')) else curl(o)
 PR=deep(PR)
-R=PR['results']; PR['letters']={l['id']:curl(l['name']) for l in data.LETTERS}
+R=PR['results']; PR['letters']={l['id']:curl(l['name']) for l in data.LETTERS}; PR['watch']=W.oversight_data(); W.assets(AS,curl)
 (AS/'problems.js').write_text('window.TPB_PROBLEMS='+J(PR)+';')
 cj={}
 for c in COUNTIES:
@@ -46,6 +48,9 @@ for p in P:
 for l in data.LETTERS: add('Letter',l['name'],data.META[l['id']][0],f'/letters/{l["id"]}/','Letters',l['subject']+' '+l['tip'])
 for k,(n,d) in TOOLS.items(): add('Tool',n,d,turl(k),'Tools')
 add('Guide','Free legal help','Find the legal aid office for your county and other free legal help in Texas.','/get-help/legal-help/','Get help','lawyer attorney legal aid TRLA free lawyer cannot afford a lawyer pro bono Lone Star Legal Aid Legal Aid of NorthWest Texas')
+for g_ in W.AG: add('Office',g_['name'],plain(g_['for']),W.OV+'#'+g_['id'],'Who can make them fix it',plain(g_['file']+' '+' '.join(g_['cannot'])))
+for r_ in W.BEN: add('Program',r_[2],r_[3],'/tools/benefits-finder/','Benefits finder',r_[4])
+add('Page','Other sites worth using','Outside sites for legal forms, benefits, records, elections and public money.','/get-help/other-sites/','Get help','211 TexasLawHelp MuckRock FOIA Ballotpedia Texas Tribune Open States OpenTheBooks USA.gov Texas.gov')
 for h in [h for x in M.HOLD.values() for h in x.values() if h['name'] and h['basis'] in('canvass','county')]: add('Person',quotes(h['name']),h['title']+', '+CO[h['county']]['name']+' County, from January 1, 2027.',M.curlc(h['county'])+('' if '#' in M.curlc(h['county']) else '#precincts' if '-' in h['office'] and h['office'][-1].isdigit() else '#'+{'both-clerks':'clerk'}.get(h['office'],h['office'])),'County offices')
 add('Tool','Problem finder','Answer a question or two and find the right office.','/get-help/find/','Tools')
 for c in M.COURSES: add('Course',c['title'],c['sum'],f'/learn/{c["slug"]}/','Courses',c['goal'])
