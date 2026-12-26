@@ -1,0 +1,6160 @@
+[
+ {
+  "id": "anderson",
+  "name": "Anderson",
+  "slug": "anderson",
+  "state": "TX",
+  "fips": "48001",
+  "comptroller_id": "001",
+  "website": "http://www.co.anderson.tx.us/",
+  "neighbors": [
+   "cherokee",
+   "freestone",
+   "henderson",
+   "houston",
+   "leon"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "andrews",
+  "name": "Andrews",
+  "slug": "andrews",
+  "state": "TX",
+  "fips": "48003",
+  "comptroller_id": "002",
+  "website": "https://www.co.andrews.tx.us/",
+  "neighbors": [
+   "ector",
+   "gaines",
+   "martin",
+   "midland",
+   "winkler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "angelina",
+  "name": "Angelina",
+  "slug": "angelina",
+  "state": "TX",
+  "fips": "48005",
+  "comptroller_id": "003",
+  "website": "http://www.angelinacounty.net/",
+  "neighbors": [
+   "cherokee",
+   "houston",
+   "jasper",
+   "nacogdoches",
+   "polk",
+   "san-augustine",
+   "trinity",
+   "tyler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "aransas",
+  "name": "Aransas",
+  "slug": "aransas",
+  "state": "TX",
+  "fips": "48007",
+  "comptroller_id": "004",
+  "website": "http://www.aransascountytx.gov/",
+  "neighbors": [
+   "calhoun",
+   "nueces",
+   "refugio",
+   "san-patricio"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "archer",
+  "name": "Archer",
+  "slug": "archer",
+  "state": "TX",
+  "fips": "48009",
+  "comptroller_id": "005",
+  "website": "http://www.co.archer.tx.us/",
+  "neighbors": [
+   "baylor",
+   "clay",
+   "jack",
+   "wichita",
+   "young"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/archer",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "armstrong",
+  "name": "Armstrong",
+  "slug": "armstrong",
+  "state": "TX",
+  "fips": "48011",
+  "comptroller_id": "006",
+  "website": "http://www.co.armstrong.tx.us/",
+  "neighbors": [
+   "briscoe",
+   "carson",
+   "donley",
+   "randall",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/armstrong",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "atascosa",
+  "name": "Atascosa",
+  "slug": "atascosa",
+  "state": "TX",
+  "fips": "48013",
+  "comptroller_id": "007",
+  "website": "https://co.atascosa.tx.us/",
+  "neighbors": [
+   "bexar",
+   "frio",
+   "karnes",
+   "la-salle",
+   "live-oak",
+   "mcmullen",
+   "medina",
+   "wilson"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "austin",
+  "name": "Austin",
+  "slug": "austin",
+  "state": "TX",
+  "fips": "48015",
+  "comptroller_id": "008",
+  "website": "http://www.austincounty.com/",
+  "neighbors": [
+   "colorado",
+   "fayette",
+   "fort-bend",
+   "waller",
+   "washington",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://texastaxtransparency.com/austin",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bailey",
+  "name": "Bailey",
+  "slug": "bailey",
+  "state": "TX",
+  "fips": "48017",
+  "comptroller_id": "009",
+  "website": "http://www.co.bailey.tx.us/",
+  "neighbors": [
+   "cochran",
+   "lamb",
+   "parmer"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bandera",
+  "name": "Bandera",
+  "slug": "bandera",
+  "state": "TX",
+  "fips": "48019",
+  "comptroller_id": "010",
+  "website": "https://www.banderacounty.org/",
+  "neighbors": [
+   "bexar",
+   "kendall",
+   "kerr",
+   "medina",
+   "real",
+   "uvalde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bastrop",
+  "name": "Bastrop",
+  "slug": "bastrop",
+  "state": "TX",
+  "fips": "48021",
+  "comptroller_id": "011",
+  "website": "http://www.co.bastrop.tx.us/",
+  "neighbors": [
+   "caldwell",
+   "fayette",
+   "lee",
+   "travis",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "baylor",
+  "name": "Baylor",
+  "slug": "baylor",
+  "state": "TX",
+  "fips": "48023",
+  "comptroller_id": "012",
+  "website": "https://www.co.baylor.tx.us/",
+  "neighbors": [
+   "archer",
+   "foard",
+   "knox",
+   "throckmorton",
+   "wilbarger"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bee",
+  "name": "Bee",
+  "slug": "bee",
+  "state": "TX",
+  "fips": "48025",
+  "comptroller_id": "013",
+  "website": "https://www.beecounty.gov/",
+  "neighbors": [
+   "goliad",
+   "karnes",
+   "live-oak",
+   "refugio",
+   "san-patricio"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "bell",
+  "name": "Bell",
+  "slug": "bell",
+  "state": "TX",
+  "fips": "48027",
+  "comptroller_id": "014",
+  "website": "http://www.bellcountytx.com/",
+  "neighbors": [
+   "burnet",
+   "coryell",
+   "falls",
+   "lampasas",
+   "mclennan",
+   "milam",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bexar",
+  "name": "Bexar",
+  "slug": "bexar",
+  "state": "TX",
+  "fips": "48029",
+  "comptroller_id": "015",
+  "website": "http://www.bexar.org/",
+  "neighbors": [
+   "atascosa",
+   "bandera",
+   "comal",
+   "guadalupe",
+   "kendall",
+   "medina",
+   "wilson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "blanco",
+  "name": "Blanco",
+  "slug": "blanco",
+  "state": "TX",
+  "fips": "48031",
+  "comptroller_id": "016",
+  "website": "http://www.co.blanco.tx.us/",
+  "neighbors": [
+   "burnet",
+   "comal",
+   "gillespie",
+   "hays",
+   "kendall",
+   "llano",
+   "travis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "borden",
+  "name": "Borden",
+  "slug": "borden",
+  "state": "TX",
+  "fips": "48033",
+  "comptroller_id": "017",
+  "website": "http://www.co.borden.tx.us/",
+  "neighbors": [
+   "dawson",
+   "garza",
+   "howard",
+   "lynn",
+   "mitchell",
+   "scurry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bosque",
+  "name": "Bosque",
+  "slug": "bosque",
+  "state": "TX",
+  "fips": "48035",
+  "comptroller_id": "018",
+  "website": "http://www.bosquecounty.us/",
+  "neighbors": [
+   "coryell",
+   "erath",
+   "hamilton",
+   "hill",
+   "johnson",
+   "mclennan",
+   "somervell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "bowie",
+  "name": "Bowie",
+  "slug": "bowie",
+  "state": "TX",
+  "fips": "48037",
+  "comptroller_id": "019",
+  "website": "http://www.co.bowie.tx.us/",
+  "neighbors": [
+   "bowie",
+   "cass",
+   "morris",
+   "red-river"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "brazoria",
+  "name": "Brazoria",
+  "slug": "brazoria",
+  "state": "TX",
+  "fips": "48039",
+  "comptroller_id": "020",
+  "website": "https://www.brazoriacountyclerktx.gov/",
+  "neighbors": [
+   "fort-bend",
+   "galveston",
+   "harris",
+   "matagorda",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "brazos",
+  "name": "Brazos",
+  "slug": "brazos",
+  "state": "TX",
+  "fips": "48041",
+  "comptroller_id": "021",
+  "website": "",
+  "neighbors": [
+   "burleson",
+   "grimes",
+   "madison",
+   "robertson",
+   "washington"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "brewster",
+  "name": "Brewster",
+  "slug": "brewster",
+  "state": "TX",
+  "fips": "48043",
+  "comptroller_id": "022",
+  "website": "https://www.brewstercounty.gov/",
+  "neighbors": [
+   "jeff-davis",
+   "pecos",
+   "presidio",
+   "terrell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "briscoe",
+  "name": "Briscoe",
+  "slug": "briscoe",
+  "state": "TX",
+  "fips": "48045",
+  "comptroller_id": "023",
+  "website": "http://www.co.briscoe.tx.us/",
+  "neighbors": [
+   "armstrong",
+   "donley",
+   "floyd",
+   "hall",
+   "motley",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Briscoe",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "brooks",
+  "name": "Brooks",
+  "slug": "brooks",
+  "state": "TX",
+  "fips": "48047",
+  "comptroller_id": "024",
+  "website": "http://www.co.brooks.tx.us/",
+  "neighbors": [
+   "duval",
+   "hidalgo",
+   "jim-hogg",
+   "jim-wells",
+   "kenedy",
+   "kleberg",
+   "starr"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "brown",
+  "name": "Brown",
+  "slug": "brown",
+  "state": "TX",
+  "fips": "48049",
+  "comptroller_id": "025",
+  "website": "http://www.browncountytx.org/",
+  "neighbors": [
+   "callahan",
+   "coleman",
+   "comanche",
+   "eastland",
+   "mcculloch",
+   "mills",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "burleson",
+  "name": "Burleson",
+  "slug": "burleson",
+  "state": "TX",
+  "fips": "48051",
+  "comptroller_id": "026",
+  "website": "http://co.burleson.tx.us/",
+  "neighbors": [
+   "brazos",
+   "lee",
+   "milam",
+   "robertson",
+   "washington"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "burnet",
+  "name": "Burnet",
+  "slug": "burnet",
+  "state": "TX",
+  "fips": "48053",
+  "comptroller_id": "027",
+  "website": "http://www.burnetcountytexas.org/",
+  "neighbors": [
+   "bell",
+   "blanco",
+   "lampasas",
+   "llano",
+   "san-saba",
+   "travis",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "caldwell",
+  "name": "Caldwell",
+  "slug": "caldwell",
+  "state": "TX",
+  "fips": "48055",
+  "comptroller_id": "028",
+  "website": "https://www.co.caldwell.tx.us/",
+  "neighbors": [
+   "bastrop",
+   "fayette",
+   "gonzales",
+   "guadalupe",
+   "hays",
+   "travis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "calhoun",
+  "name": "Calhoun",
+  "slug": "calhoun",
+  "state": "TX",
+  "fips": "48057",
+  "comptroller_id": "029",
+  "website": "https://www.calhouncotx.org/",
+  "neighbors": [
+   "aransas",
+   "jackson",
+   "matagorda",
+   "refugio",
+   "victoria"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "callahan",
+  "name": "Callahan",
+  "slug": "callahan",
+  "state": "TX",
+  "fips": "48059",
+  "comptroller_id": "030",
+  "website": "http://www.co.callahan.tx.us/",
+  "neighbors": [
+   "brown",
+   "coleman",
+   "eastland",
+   "jones",
+   "shackelford",
+   "taylor"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cameron",
+  "name": "Cameron",
+  "slug": "cameron",
+  "state": "TX",
+  "fips": "48061",
+  "comptroller_id": "031",
+  "website": "https://www.cameroncountytx.gov/",
+  "neighbors": [
+   "hidalgo",
+   "willacy"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://cameron.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "camp",
+  "name": "Camp",
+  "slug": "camp",
+  "state": "TX",
+  "fips": "48063",
+  "comptroller_id": "032",
+  "website": "http://www.co.camp.tx.us/",
+  "neighbors": [
+   "franklin",
+   "morris",
+   "titus",
+   "upshur",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "carson",
+  "name": "Carson",
+  "slug": "carson",
+  "state": "TX",
+  "fips": "48065",
+  "comptroller_id": "033",
+  "website": "http://www.co.carson.tx.us/",
+  "neighbors": [
+   "armstrong",
+   "gray",
+   "hutchinson",
+   "moore",
+   "potter",
+   "roberts"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Carson",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cass",
+  "name": "Cass",
+  "slug": "cass",
+  "state": "TX",
+  "fips": "48067",
+  "comptroller_id": "034",
+  "website": "http://www.co.cass.tx.us/",
+  "neighbors": [
+   "bowie",
+   "marion",
+   "morris"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "castro",
+  "name": "Castro",
+  "slug": "castro",
+  "state": "TX",
+  "fips": "48069",
+  "comptroller_id": "035",
+  "website": "http://www.co.castro.tx.us/",
+  "neighbors": [
+   "deaf-smith",
+   "hale",
+   "lamb",
+   "parmer",
+   "randall",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "chambers",
+  "name": "Chambers",
+  "slug": "chambers",
+  "state": "TX",
+  "fips": "48071",
+  "comptroller_id": "036",
+  "website": "http://co.chambers.tx.us/",
+  "neighbors": [
+   "galveston",
+   "harris",
+   "jefferson",
+   "liberty"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/chambers",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cherokee",
+  "name": "Cherokee",
+  "slug": "cherokee",
+  "state": "TX",
+  "fips": "48073",
+  "comptroller_id": "037",
+  "website": "http://www.co.cherokee.tx.us/",
+  "neighbors": [
+   "anderson",
+   "angelina",
+   "henderson",
+   "houston",
+   "nacogdoches",
+   "rusk",
+   "smith"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "childress",
+  "name": "Childress",
+  "slug": "childress",
+  "state": "TX",
+  "fips": "48075",
+  "comptroller_id": "038",
+  "website": "http://www.childresstx.us/",
+  "neighbors": [
+   "collingsworth",
+   "cottle",
+   "hall",
+   "hardeman"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Childress/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "clay",
+  "name": "Clay",
+  "slug": "clay",
+  "state": "TX",
+  "fips": "48077",
+  "comptroller_id": "039",
+  "website": "https://www.claycountytx.net/",
+  "neighbors": [
+   "archer",
+   "jack",
+   "montague",
+   "wichita"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Clay/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cochran",
+  "name": "Cochran",
+  "slug": "cochran",
+  "state": "TX",
+  "fips": "48079",
+  "comptroller_id": "040",
+  "website": "http://www.co.cochran.tx.us/",
+  "neighbors": [
+   "bailey",
+   "hockley",
+   "yoakum"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "coke",
+  "name": "Coke",
+  "slug": "coke",
+  "state": "TX",
+  "fips": "48081",
+  "comptroller_id": "041",
+  "website": "http://www.co.coke.tx.us/",
+  "neighbors": [
+   "mitchell",
+   "nolan",
+   "runnels",
+   "sterling",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "coleman",
+  "name": "Coleman",
+  "slug": "coleman",
+  "state": "TX",
+  "fips": "48083",
+  "comptroller_id": "042",
+  "website": "http://www.co.coleman.tx.us/",
+  "neighbors": [
+   "brown",
+   "callahan",
+   "concho",
+   "mcculloch",
+   "runnels",
+   "taylor"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Coleman",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "collin",
+  "name": "Collin",
+  "slug": "collin",
+  "state": "TX",
+  "fips": "48085",
+  "comptroller_id": "043",
+  "website": "http://www.collincountytx.gov/",
+  "neighbors": [
+   "dallas",
+   "denton",
+   "fannin",
+   "grayson",
+   "hunt",
+   "rockwall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "collingsworth",
+  "name": "Collingsworth",
+  "slug": "collingsworth",
+  "state": "TX",
+  "fips": "48087",
+  "comptroller_id": "044",
+  "website": "http://www.co.collingsworth.tx.us/",
+  "neighbors": [
+   "childress",
+   "donley",
+   "hall",
+   "wheeler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Collingsworth/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "colorado",
+  "name": "Colorado",
+  "slug": "colorado",
+  "state": "TX",
+  "fips": "48089",
+  "comptroller_id": "045",
+  "website": "http://www.co.colorado.tx.us/",
+  "neighbors": [
+   "austin",
+   "fayette",
+   "jackson",
+   "lavaca",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "comal",
+  "name": "Comal",
+  "slug": "comal",
+  "state": "TX",
+  "fips": "48091",
+  "comptroller_id": "046",
+  "website": "https://www.co.comal.tx.us/",
+  "neighbors": [
+   "bexar",
+   "blanco",
+   "guadalupe",
+   "hays",
+   "kendall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "comanche",
+  "name": "Comanche",
+  "slug": "comanche",
+  "state": "TX",
+  "fips": "48093",
+  "comptroller_id": "047",
+  "website": "http://www.co.comanche.tx.us/",
+  "neighbors": [
+   "brown",
+   "eastland",
+   "erath",
+   "hamilton",
+   "mills"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "concho",
+  "name": "Concho",
+  "slug": "concho",
+  "state": "TX",
+  "fips": "48095",
+  "comptroller_id": "048",
+  "website": "http://www.co.concho.tx.us/",
+  "neighbors": [
+   "coleman",
+   "mcculloch",
+   "menard",
+   "runnels",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cooke",
+  "name": "Cooke",
+  "slug": "cooke",
+  "state": "TX",
+  "fips": "48097",
+  "comptroller_id": "049",
+  "website": "http://www.co.cooke.tx.us/",
+  "neighbors": [
+   "denton",
+   "grayson",
+   "montague",
+   "wise"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "coryell",
+  "name": "Coryell",
+  "slug": "coryell",
+  "state": "TX",
+  "fips": "48099",
+  "comptroller_id": "050",
+  "website": "",
+  "neighbors": [
+   "bell",
+   "bosque",
+   "hamilton",
+   "lampasas",
+   "mclennan"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "cottle",
+  "name": "Cottle",
+  "slug": "cottle",
+  "state": "TX",
+  "fips": "48101",
+  "comptroller_id": "051",
+  "website": "http://www.co.cottle.tx.us/",
+  "neighbors": [
+   "childress",
+   "foard",
+   "hall",
+   "hardeman",
+   "king",
+   "motley"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Cottle/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "crane",
+  "name": "Crane",
+  "slug": "crane",
+  "state": "TX",
+  "fips": "48103",
+  "comptroller_id": "052",
+  "website": "http://www.co.crane.tx.us/",
+  "neighbors": [
+   "crockett",
+   "ector",
+   "pecos",
+   "upton",
+   "ward"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Crane",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "crockett",
+  "name": "Crockett",
+  "slug": "crockett",
+  "state": "TX",
+  "fips": "48105",
+  "comptroller_id": "053",
+  "website": "http://www.co.crockett.tx.us/",
+  "neighbors": [
+   "crane",
+   "irion",
+   "pecos",
+   "reagan",
+   "schleicher",
+   "sutton",
+   "terrell",
+   "upton",
+   "val-verde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/crockett",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "crosby",
+  "name": "Crosby",
+  "slug": "crosby",
+  "state": "TX",
+  "fips": "48107",
+  "comptroller_id": "054",
+  "website": "http://www.co.crosby.tx.us/",
+  "neighbors": [
+   "dickens",
+   "floyd",
+   "garza",
+   "lubbock"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Crosby",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "culberson",
+  "name": "Culberson",
+  "slug": "culberson",
+  "state": "TX",
+  "fips": "48109",
+  "comptroller_id": "055",
+  "website": "http://www.co.culberson.tx.us/",
+  "neighbors": [
+   "hudspeth",
+   "jeff-davis",
+   "reeves"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Culberson/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "dallam",
+  "name": "Dallam",
+  "slug": "dallam",
+  "state": "TX",
+  "fips": "48111",
+  "comptroller_id": "056",
+  "website": "http://www.dallam.org/",
+  "neighbors": [
+   "hartley",
+   "sherman"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "dallas",
+  "name": "Dallas",
+  "slug": "dallas",
+  "state": "TX",
+  "fips": "48113",
+  "comptroller_id": "057",
+  "website": "http://www.dallascounty.org/",
+  "neighbors": [
+   "collin",
+   "denton",
+   "ellis",
+   "kaufman",
+   "rockwall",
+   "tarrant"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "dawson",
+  "name": "Dawson",
+  "slug": "dawson",
+  "state": "TX",
+  "fips": "48115",
+  "comptroller_id": "058",
+  "website": "http://www.co.dawson.tx.us/",
+  "neighbors": [
+   "borden",
+   "gaines",
+   "lynn",
+   "martin",
+   "terry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Dawson/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "deaf-smith",
+  "name": "Deaf Smith",
+  "slug": "deaf-smith",
+  "state": "TX",
+  "fips": "48117",
+  "comptroller_id": "059",
+  "website": "http://www.co.deaf-smith.tx.us/",
+  "neighbors": [
+   "castro",
+   "oldham",
+   "parmer",
+   "randall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "delta",
+  "name": "Delta",
+  "slug": "delta",
+  "state": "TX",
+  "fips": "48119",
+  "comptroller_id": "060",
+  "website": "https://www.deltacountytx.com/",
+  "neighbors": [
+   "fannin",
+   "franklin",
+   "hopkins",
+   "hunt",
+   "lamar",
+   "red-river"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "denton",
+  "name": "Denton",
+  "slug": "denton",
+  "state": "TX",
+  "fips": "48121",
+  "comptroller_id": "061",
+  "website": "https://www.dentoncounty.gov/",
+  "neighbors": [
+   "collin",
+   "cooke",
+   "dallas",
+   "grayson",
+   "tarrant",
+   "wise"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://denton.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "dewitt",
+  "name": "DeWitt",
+  "slug": "dewitt",
+  "state": "TX",
+  "fips": "48123",
+  "comptroller_id": "062",
+  "website": "https://www.co.dewitt.tx.us/",
+  "neighbors": [
+   "goliad",
+   "gonzales",
+   "karnes",
+   "lavaca",
+   "victoria"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/dewitt",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "dickens",
+  "name": "Dickens",
+  "slug": "dickens",
+  "state": "TX",
+  "fips": "48125",
+  "comptroller_id": "063",
+  "website": "http://www.co.dickens.tx.us/",
+  "neighbors": [
+   "crosby",
+   "kent",
+   "king",
+   "motley"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/dickens",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "dimmit",
+  "name": "Dimmit",
+  "slug": "dimmit",
+  "state": "TX",
+  "fips": "48127",
+  "comptroller_id": "064",
+  "website": "http://www.dimmitcounty.org/",
+  "neighbors": [
+   "frio",
+   "la-salle",
+   "maverick",
+   "webb",
+   "zavala"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "donley",
+  "name": "Donley",
+  "slug": "donley",
+  "state": "TX",
+  "fips": "48129",
+  "comptroller_id": "065",
+  "website": "http://www.co.donley.tx.us/",
+  "neighbors": [
+   "armstrong",
+   "briscoe",
+   "collingsworth",
+   "gray",
+   "hall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/donley",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "duval",
+  "name": "Duval",
+  "slug": "duval",
+  "state": "TX",
+  "fips": "48131",
+  "comptroller_id": "066",
+  "website": "https://www.co.duval.tx.us/",
+  "neighbors": [
+   "brooks",
+   "jim-hogg",
+   "jim-wells",
+   "live-oak",
+   "mcmullen",
+   "webb"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "eastland",
+  "name": "Eastland",
+  "slug": "eastland",
+  "state": "TX",
+  "fips": "48133",
+  "comptroller_id": "067",
+  "website": "http://www.eastlandcountytexas.com/",
+  "neighbors": [
+   "brown",
+   "callahan",
+   "comanche",
+   "erath",
+   "palo-pinto",
+   "shackelford",
+   "stephens"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Eastland/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "ector",
+  "name": "Ector",
+  "slug": "ector",
+  "state": "TX",
+  "fips": "48135",
+  "comptroller_id": "068",
+  "website": "http://www.co.ector.tx.us/",
+  "neighbors": [
+   "andrews",
+   "crane",
+   "midland",
+   "upton",
+   "ward",
+   "winkler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "edwards",
+  "name": "Edwards",
+  "slug": "edwards",
+  "state": "TX",
+  "fips": "48137",
+  "comptroller_id": "069",
+  "website": "https://www.co.edwards.tx.us/",
+  "neighbors": [
+   "kerr",
+   "kimble",
+   "kinney",
+   "real",
+   "sutton",
+   "uvalde",
+   "val-verde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "ellis",
+  "name": "Ellis",
+  "slug": "ellis",
+  "state": "TX",
+  "fips": "48139",
+  "comptroller_id": "070",
+  "website": "http://co.ellis.tx.us/",
+  "neighbors": [
+   "dallas",
+   "henderson",
+   "hill",
+   "johnson",
+   "kaufman",
+   "navarro",
+   "tarrant"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://ellis.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "el-paso",
+  "name": "El Paso",
+  "slug": "el-paso",
+  "state": "TX",
+  "fips": "48141",
+  "comptroller_id": "071",
+  "website": "http://www.epcounty.com/",
+  "neighbors": [
+   "hudspeth"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "erath",
+  "name": "Erath",
+  "slug": "erath",
+  "state": "TX",
+  "fips": "48143",
+  "comptroller_id": "072",
+  "website": "https://www.co.erath.tx.us/",
+  "neighbors": [
+   "bosque",
+   "comanche",
+   "eastland",
+   "hamilton",
+   "hood",
+   "palo-pinto",
+   "somervell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "falls",
+  "name": "Falls",
+  "slug": "falls",
+  "state": "TX",
+  "fips": "48145",
+  "comptroller_id": "073",
+  "website": "http://www.co.falls.tx.us/",
+  "neighbors": [
+   "bell",
+   "limestone",
+   "mclennan",
+   "milam",
+   "robertson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "fannin",
+  "name": "Fannin",
+  "slug": "fannin",
+  "state": "TX",
+  "fips": "48147",
+  "comptroller_id": "074",
+  "website": "http://www.co.fannin.tx.us/",
+  "neighbors": [
+   "collin",
+   "delta",
+   "grayson",
+   "hunt",
+   "lamar"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "fayette",
+  "name": "Fayette",
+  "slug": "fayette",
+  "state": "TX",
+  "fips": "48149",
+  "comptroller_id": "075",
+  "website": "http://www.co.fayette.tx.us/",
+  "neighbors": [
+   "austin",
+   "bastrop",
+   "caldwell",
+   "colorado",
+   "gonzales",
+   "lavaca",
+   "lee",
+   "washington"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "fisher",
+  "name": "Fisher",
+  "slug": "fisher",
+  "state": "TX",
+  "fips": "48151",
+  "comptroller_id": "076",
+  "website": "http://www.co.fisher.tx.us/",
+  "neighbors": [
+   "jones",
+   "kent",
+   "nolan",
+   "scurry",
+   "stonewall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Fisher",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "floyd",
+  "name": "Floyd",
+  "slug": "floyd",
+  "state": "TX",
+  "fips": "48153",
+  "comptroller_id": "077",
+  "website": "http://co.floyd.tx.us/",
+  "neighbors": [
+   "briscoe",
+   "crosby",
+   "hale",
+   "motley",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "foard",
+  "name": "Foard",
+  "slug": "foard",
+  "state": "TX",
+  "fips": "48155",
+  "comptroller_id": "078",
+  "website": "http://www.foardcounty.texas.gov/",
+  "neighbors": [
+   "baylor",
+   "cottle",
+   "hardeman",
+   "king",
+   "knox",
+   "wilbarger"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Foard/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "fort-bend",
+  "name": "Fort Bend",
+  "slug": "fort-bend",
+  "state": "TX",
+  "fips": "48157",
+  "comptroller_id": "079",
+  "website": "https://www.fortbendcountytx.gov/",
+  "neighbors": [
+   "austin",
+   "brazoria",
+   "harris",
+   "waller",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://ftbend.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "franklin",
+  "name": "Franklin",
+  "slug": "franklin",
+  "state": "TX",
+  "fips": "48159",
+  "comptroller_id": "080",
+  "website": "https://www.co.franklin.tx.us/",
+  "neighbors": [
+   "camp",
+   "delta",
+   "hopkins",
+   "red-river",
+   "titus",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Franklin",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "freestone",
+  "name": "Freestone",
+  "slug": "freestone",
+  "state": "TX",
+  "fips": "48161",
+  "comptroller_id": "081",
+  "website": "http://www.co.freestone.tx.us/",
+  "neighbors": [
+   "anderson",
+   "henderson",
+   "leon",
+   "limestone",
+   "navarro"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Freestone",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "frio",
+  "name": "Frio",
+  "slug": "frio",
+  "state": "TX",
+  "fips": "48163",
+  "comptroller_id": "082",
+  "website": "http://www.co.frio.tx.us/",
+  "neighbors": [
+   "atascosa",
+   "dimmit",
+   "la-salle",
+   "medina",
+   "zavala"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Frio/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "gaines",
+  "name": "Gaines",
+  "slug": "gaines",
+  "state": "TX",
+  "fips": "48165",
+  "comptroller_id": "083",
+  "website": "https://www.co.gaines.tx.us/",
+  "neighbors": [
+   "andrews",
+   "dawson",
+   "martin",
+   "terry",
+   "yoakum"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "galveston",
+  "name": "Galveston",
+  "slug": "galveston",
+  "state": "TX",
+  "fips": "48167",
+  "comptroller_id": "084",
+  "website": "",
+  "neighbors": [
+   "brazoria",
+   "chambers",
+   "harris"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "garza",
+  "name": "Garza",
+  "slug": "garza",
+  "state": "TX",
+  "fips": "48169",
+  "comptroller_id": "085",
+  "website": "http://www.garzacounty.net/",
+  "neighbors": [
+   "borden",
+   "crosby",
+   "kent",
+   "lynn",
+   "scurry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "gillespie",
+  "name": "Gillespie",
+  "slug": "gillespie",
+  "state": "TX",
+  "fips": "48171",
+  "comptroller_id": "086",
+  "website": "http://www.gillespiecounty.org/",
+  "neighbors": [
+   "blanco",
+   "kendall",
+   "kerr",
+   "kimble",
+   "llano",
+   "mason"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "glasscock",
+  "name": "Glasscock",
+  "slug": "glasscock",
+  "state": "TX",
+  "fips": "48173",
+  "comptroller_id": "087",
+  "website": "http://www.co.glasscock.tx.us/",
+  "neighbors": [
+   "howard",
+   "martin",
+   "midland",
+   "reagan",
+   "sterling"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/glasscock",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "goliad",
+  "name": "Goliad",
+  "slug": "goliad",
+  "state": "TX",
+  "fips": "48175",
+  "comptroller_id": "088",
+  "website": "https://www.co.goliad.tx.us/",
+  "neighbors": [
+   "bee",
+   "dewitt",
+   "karnes",
+   "refugio",
+   "victoria"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/goliad",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "gonzales",
+  "name": "Gonzales",
+  "slug": "gonzales",
+  "state": "TX",
+  "fips": "48177",
+  "comptroller_id": "089",
+  "website": "http://www.co.gonzales.tx.us/",
+  "neighbors": [
+   "caldwell",
+   "dewitt",
+   "fayette",
+   "guadalupe",
+   "karnes",
+   "lavaca",
+   "wilson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/gonzales",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "gray",
+  "name": "Gray",
+  "slug": "gray",
+  "state": "TX",
+  "fips": "48179",
+  "comptroller_id": "090",
+  "website": "http://www.co.gray.tx.us/",
+  "neighbors": [
+   "carson",
+   "donley",
+   "roberts",
+   "wheeler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "grayson",
+  "name": "Grayson",
+  "slug": "grayson",
+  "state": "TX",
+  "fips": "48181",
+  "comptroller_id": "091",
+  "website": "http://www.co.grayson.tx.us/",
+  "neighbors": [
+   "collin",
+   "cooke",
+   "denton",
+   "fannin"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "gregg",
+  "name": "Gregg",
+  "slug": "gregg",
+  "state": "TX",
+  "fips": "48183",
+  "comptroller_id": "092",
+  "website": "http://www.co.gregg.tx.us/",
+  "neighbors": [
+   "harrison",
+   "rusk",
+   "smith",
+   "upshur"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "grimes",
+  "name": "Grimes",
+  "slug": "grimes",
+  "state": "TX",
+  "fips": "48185",
+  "comptroller_id": "093",
+  "website": "https://grimescountytexas.gov/",
+  "neighbors": [
+   "brazos",
+   "madison",
+   "montgomery",
+   "walker",
+   "waller",
+   "washington"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "guadalupe",
+  "name": "Guadalupe",
+  "slug": "guadalupe",
+  "state": "TX",
+  "fips": "48187",
+  "comptroller_id": "094",
+  "website": "https://www.guadalupetx.gov/",
+  "neighbors": [
+   "bexar",
+   "caldwell",
+   "comal",
+   "gonzales",
+   "hays",
+   "wilson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hale",
+  "name": "Hale",
+  "slug": "hale",
+  "state": "TX",
+  "fips": "48189",
+  "comptroller_id": "095",
+  "website": "http://www.halecounty.org/",
+  "neighbors": [
+   "castro",
+   "floyd",
+   "lamb",
+   "lubbock",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hall",
+  "name": "Hall",
+  "slug": "hall",
+  "state": "TX",
+  "fips": "48191",
+  "comptroller_id": "096",
+  "website": "https://www.co.hall.tx.us/",
+  "neighbors": [
+   "briscoe",
+   "childress",
+   "collingsworth",
+   "cottle",
+   "donley",
+   "motley"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/HALL",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hamilton",
+  "name": "Hamilton",
+  "slug": "hamilton",
+  "state": "TX",
+  "fips": "48193",
+  "comptroller_id": "097",
+  "website": "http://hamiltoncountytx.org/",
+  "neighbors": [
+   "bosque",
+   "comanche",
+   "coryell",
+   "erath",
+   "lampasas",
+   "mills"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hansford",
+  "name": "Hansford",
+  "slug": "hansford",
+  "state": "TX",
+  "fips": "48195",
+  "comptroller_id": "098",
+  "website": "http://www.co.hansford.tx.us/",
+  "neighbors": [
+   "hutchinson",
+   "ochiltree",
+   "roberts",
+   "sherman"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Hansford",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hardeman",
+  "name": "Hardeman",
+  "slug": "hardeman",
+  "state": "TX",
+  "fips": "48197",
+  "comptroller_id": "099",
+  "website": "https://www.co.hardeman.tx.us/",
+  "neighbors": [
+   "childress",
+   "cottle",
+   "foard",
+   "wilbarger"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/hardeman",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hardin",
+  "name": "Hardin",
+  "slug": "hardin",
+  "state": "TX",
+  "fips": "48199",
+  "comptroller_id": "100",
+  "website": "https://www.co.hardin.tx.us/",
+  "neighbors": [
+   "jasper",
+   "jefferson",
+   "liberty",
+   "orange",
+   "polk",
+   "tyler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "harris",
+  "name": "Harris",
+  "slug": "harris",
+  "state": "TX",
+  "fips": "48201",
+  "comptroller_id": "101",
+  "website": "",
+  "neighbors": [
+   "brazoria",
+   "chambers",
+   "fort-bend",
+   "galveston",
+   "liberty",
+   "montgomery",
+   "waller"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://harris.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "harrison",
+  "name": "Harrison",
+  "slug": "harrison",
+  "state": "TX",
+  "fips": "48203",
+  "comptroller_id": "102",
+  "website": "http://harrisoncountytexas.org/",
+  "neighbors": [
+   "gregg",
+   "marion",
+   "panola",
+   "rusk",
+   "upshur"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hartley",
+  "name": "Hartley",
+  "slug": "hartley",
+  "state": "TX",
+  "fips": "48205",
+  "comptroller_id": "103",
+  "website": "http://www.co.hartley.tx.us/",
+  "neighbors": [
+   "dallam",
+   "moore",
+   "oldham"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "haskell",
+  "name": "Haskell",
+  "slug": "haskell",
+  "state": "TX",
+  "fips": "48207",
+  "comptroller_id": "104",
+  "website": "http://www.co.haskell.tx.us/",
+  "neighbors": [
+   "jones",
+   "knox",
+   "shackelford",
+   "stonewall",
+   "throckmorton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/haskell",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hays",
+  "name": "Hays",
+  "slug": "hays",
+  "state": "TX",
+  "fips": "48209",
+  "comptroller_id": "105",
+  "website": "https://www.hayscountytx.gov/",
+  "neighbors": [
+   "blanco",
+   "caldwell",
+   "comal",
+   "guadalupe",
+   "travis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hemphill",
+  "name": "Hemphill",
+  "slug": "hemphill",
+  "state": "TX",
+  "fips": "48211",
+  "comptroller_id": "106",
+  "website": "http://www.co.hemphill.tx.us/",
+  "neighbors": [
+   "lipscomb",
+   "roberts",
+   "wheeler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Hemphill",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "henderson",
+  "name": "Henderson",
+  "slug": "henderson",
+  "state": "TX",
+  "fips": "48213",
+  "comptroller_id": "107",
+  "website": "https://www.henderson-county.com/",
+  "neighbors": [
+   "anderson",
+   "cherokee",
+   "ellis",
+   "freestone",
+   "kaufman",
+   "navarro",
+   "smith",
+   "van-zandt"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hidalgo",
+  "name": "Hidalgo",
+  "slug": "hidalgo",
+  "state": "TX",
+  "fips": "48215",
+  "comptroller_id": "108",
+  "website": "http://www.co.hidalgo.tx.us/",
+  "neighbors": [
+   "brooks",
+   "cameron",
+   "kenedy",
+   "starr",
+   "willacy"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hill",
+  "name": "Hill",
+  "slug": "hill",
+  "state": "TX",
+  "fips": "48217",
+  "comptroller_id": "109",
+  "website": "http://www.co.hill.tx.us/",
+  "neighbors": [
+   "bosque",
+   "ellis",
+   "johnson",
+   "limestone",
+   "mclennan",
+   "navarro"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hockley",
+  "name": "Hockley",
+  "slug": "hockley",
+  "state": "TX",
+  "fips": "48219",
+  "comptroller_id": "110",
+  "website": "http://www.co.hockley.tx.us/",
+  "neighbors": [
+   "cochran",
+   "lamb",
+   "lubbock",
+   "terry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hood",
+  "name": "Hood",
+  "slug": "hood",
+  "state": "TX",
+  "fips": "48221",
+  "comptroller_id": "111",
+  "website": "http://www.co.hood.tx.us/",
+  "neighbors": [
+   "erath",
+   "johnson",
+   "palo-pinto",
+   "parker",
+   "somervell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hopkins",
+  "name": "Hopkins",
+  "slug": "hopkins",
+  "state": "TX",
+  "fips": "48223",
+  "comptroller_id": "112",
+  "website": "http://www.hopkinscountytx.org/",
+  "neighbors": [
+   "delta",
+   "franklin",
+   "hunt",
+   "rains",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "houston",
+  "name": "Houston",
+  "slug": "houston",
+  "state": "TX",
+  "fips": "48225",
+  "comptroller_id": "113",
+  "website": "http://www.co.houston.tx.us/",
+  "neighbors": [
+   "anderson",
+   "angelina",
+   "cherokee",
+   "leon",
+   "madison",
+   "trinity",
+   "walker"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/houston",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "howard",
+  "name": "Howard",
+  "slug": "howard",
+  "state": "TX",
+  "fips": "48227",
+  "comptroller_id": "114",
+  "website": "http://www.co.howard.tx.us/",
+  "neighbors": [
+   "borden",
+   "glasscock",
+   "martin",
+   "mitchell",
+   "sterling"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hudspeth",
+  "name": "Hudspeth",
+  "slug": "hudspeth",
+  "state": "TX",
+  "fips": "48229",
+  "comptroller_id": "115",
+  "website": "http://www.co.hudspeth.tx.us/",
+  "neighbors": [
+   "culberson",
+   "el-paso",
+   "jeff-davis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hunt",
+  "name": "Hunt",
+  "slug": "hunt",
+  "state": "TX",
+  "fips": "48231",
+  "comptroller_id": "116",
+  "website": "http://www.huntcounty.net/",
+  "neighbors": [
+   "collin",
+   "delta",
+   "fannin",
+   "hopkins",
+   "kaufman",
+   "rains",
+   "rockwall",
+   "van-zandt"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "hutchinson",
+  "name": "Hutchinson",
+  "slug": "hutchinson",
+  "state": "TX",
+  "fips": "48233",
+  "comptroller_id": "117",
+  "website": "http://www.co.hutchinson.tx.us/",
+  "neighbors": [
+   "carson",
+   "hansford",
+   "moore",
+   "roberts"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Hutchinson",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "irion",
+  "name": "Irion",
+  "slug": "irion",
+  "state": "TX",
+  "fips": "48235",
+  "comptroller_id": "118",
+  "website": "http://www.co.irion.tx.us/",
+  "neighbors": [
+   "crockett",
+   "reagan",
+   "schleicher",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Irion/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jack",
+  "name": "Jack",
+  "slug": "jack",
+  "state": "TX",
+  "fips": "48237",
+  "comptroller_id": "119",
+  "website": "http://www.jackcounty.org/",
+  "neighbors": [
+   "archer",
+   "clay",
+   "montague",
+   "palo-pinto",
+   "parker",
+   "wise",
+   "young"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Jack/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jackson",
+  "name": "Jackson",
+  "slug": "jackson",
+  "state": "TX",
+  "fips": "48239",
+  "comptroller_id": "120",
+  "website": "http://www.co.jackson.tx.us/",
+  "neighbors": [
+   "calhoun",
+   "colorado",
+   "lavaca",
+   "matagorda",
+   "victoria",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jasper",
+  "name": "Jasper",
+  "slug": "jasper",
+  "state": "TX",
+  "fips": "48241",
+  "comptroller_id": "121",
+  "website": "http://www.co.jasper.tx.us/",
+  "neighbors": [
+   "angelina",
+   "hardin",
+   "newton",
+   "orange",
+   "sabine",
+   "san-augustine",
+   "tyler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jeff-davis",
+  "name": "Jeff Davis",
+  "slug": "jeff-davis",
+  "state": "TX",
+  "fips": "48243",
+  "comptroller_id": "122",
+  "website": "https://www.jeffdaviscounty.texas.gov/",
+  "neighbors": [
+   "brewster",
+   "culberson",
+   "hudspeth",
+   "pecos",
+   "presidio",
+   "reeves"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/JeffDavis",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jefferson",
+  "name": "Jefferson",
+  "slug": "jefferson",
+  "state": "TX",
+  "fips": "48245",
+  "comptroller_id": "123",
+  "website": "",
+  "neighbors": [
+   "chambers",
+   "hardin",
+   "liberty",
+   "orange"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jim-hogg",
+  "name": "Jim Hogg",
+  "slug": "jim-hogg",
+  "state": "TX",
+  "fips": "48247",
+  "comptroller_id": "124",
+  "website": "https://www.co.jim-hogg.tx.us/",
+  "neighbors": [
+   "brooks",
+   "duval",
+   "starr",
+   "webb",
+   "zapata"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/JimHogg",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jim-wells",
+  "name": "Jim Wells",
+  "slug": "jim-wells",
+  "state": "TX",
+  "fips": "48249",
+  "comptroller_id": "125",
+  "website": "http://www.co.jim-wells.tx.us/",
+  "neighbors": [
+   "brooks",
+   "duval",
+   "kleberg",
+   "live-oak",
+   "nueces",
+   "san-patricio"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "johnson",
+  "name": "Johnson",
+  "slug": "johnson",
+  "state": "TX",
+  "fips": "48251",
+  "comptroller_id": "126",
+  "website": "https://www.johnsoncountytx.org/",
+  "neighbors": [
+   "bosque",
+   "ellis",
+   "hill",
+   "hood",
+   "parker",
+   "somervell",
+   "tarrant"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "jones",
+  "name": "Jones",
+  "slug": "jones",
+  "state": "TX",
+  "fips": "48253",
+  "comptroller_id": "127",
+  "website": "http://www.co.jones.tx.us/",
+  "neighbors": [
+   "callahan",
+   "fisher",
+   "haskell",
+   "shackelford",
+   "stonewall",
+   "taylor"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Jones/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "karnes",
+  "name": "Karnes",
+  "slug": "karnes",
+  "state": "TX",
+  "fips": "48255",
+  "comptroller_id": "128",
+  "website": "https://www.co.karnes.tx.us/",
+  "neighbors": [
+   "atascosa",
+   "bee",
+   "dewitt",
+   "goliad",
+   "gonzales",
+   "live-oak",
+   "wilson"
+  ],
+  "coverage": "comprehensive",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/karnes",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "kaufman",
+  "name": "Kaufman",
+  "slug": "kaufman",
+  "state": "TX",
+  "fips": "48257",
+  "comptroller_id": "129",
+  "website": "https://www.kaufmancounty.net/",
+  "neighbors": [
+   "dallas",
+   "ellis",
+   "henderson",
+   "hunt",
+   "rockwall",
+   "van-zandt"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kendall",
+  "name": "Kendall",
+  "slug": "kendall",
+  "state": "TX",
+  "fips": "48259",
+  "comptroller_id": "130",
+  "website": "https://www.kendallcountytx.gov/",
+  "neighbors": [
+   "bandera",
+   "bexar",
+   "blanco",
+   "comal",
+   "gillespie",
+   "kerr"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kenedy",
+  "name": "Kenedy",
+  "slug": "kenedy",
+  "state": "TX",
+  "fips": "48261",
+  "comptroller_id": "131",
+  "website": "http://www.co.kenedy.tx.us/",
+  "neighbors": [
+   "brooks",
+   "hidalgo",
+   "kleberg",
+   "willacy"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kent",
+  "name": "Kent",
+  "slug": "kent",
+  "state": "TX",
+  "fips": "48263",
+  "comptroller_id": "132",
+  "website": "http://www.co.kent.tx.us/",
+  "neighbors": [
+   "dickens",
+   "fisher",
+   "garza",
+   "scurry",
+   "stonewall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/kent",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kerr",
+  "name": "Kerr",
+  "slug": "kerr",
+  "state": "TX",
+  "fips": "48265",
+  "comptroller_id": "133",
+  "website": "http://www.co.kerr.tx.us/",
+  "neighbors": [
+   "bandera",
+   "edwards",
+   "gillespie",
+   "kendall",
+   "kimble",
+   "real"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kimble",
+  "name": "Kimble",
+  "slug": "kimble",
+  "state": "TX",
+  "fips": "48267",
+  "comptroller_id": "134",
+  "website": "http://www.co.kimble.tx.us/",
+  "neighbors": [
+   "edwards",
+   "gillespie",
+   "kerr",
+   "mason",
+   "menard",
+   "sutton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "king",
+  "name": "King",
+  "slug": "king",
+  "state": "TX",
+  "fips": "48269",
+  "comptroller_id": "135",
+  "website": "http://www.co.king.tx.us/",
+  "neighbors": [
+   "cottle",
+   "dickens",
+   "foard",
+   "knox",
+   "stonewall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/King",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kinney",
+  "name": "Kinney",
+  "slug": "kinney",
+  "state": "TX",
+  "fips": "48271",
+  "comptroller_id": "136",
+  "website": "http://www.co.kinney.tx.us/",
+  "neighbors": [
+   "edwards",
+   "maverick",
+   "uvalde",
+   "val-verde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "kleberg",
+  "name": "Kleberg",
+  "slug": "kleberg",
+  "state": "TX",
+  "fips": "48273",
+  "comptroller_id": "137",
+  "website": "http://www.co.kleberg.tx.us/",
+  "neighbors": [
+   "brooks",
+   "jim-wells",
+   "kenedy",
+   "nueces"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "knox",
+  "name": "Knox",
+  "slug": "knox",
+  "state": "TX",
+  "fips": "48275",
+  "comptroller_id": "138",
+  "website": "http://www.knoxcountytexas.org/",
+  "neighbors": [
+   "baylor",
+   "foard",
+   "haskell",
+   "king"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lamar",
+  "name": "Lamar",
+  "slug": "lamar",
+  "state": "TX",
+  "fips": "48277",
+  "comptroller_id": "139",
+  "website": "http://www.co.lamar.tx.us/",
+  "neighbors": [
+   "delta",
+   "fannin",
+   "red-river"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lamb",
+  "name": "Lamb",
+  "slug": "lamb",
+  "state": "TX",
+  "fips": "48279",
+  "comptroller_id": "140",
+  "website": "https://www.co.lamb.tx.us/",
+  "neighbors": [
+   "bailey",
+   "castro",
+   "hale",
+   "hockley",
+   "parmer"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lampasas",
+  "name": "Lampasas",
+  "slug": "lampasas",
+  "state": "TX",
+  "fips": "48281",
+  "comptroller_id": "141",
+  "website": "https://www.co.lampasas.tx.us/",
+  "neighbors": [
+   "bell",
+   "burnet",
+   "coryell",
+   "hamilton",
+   "mills",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "la-salle",
+  "name": "La Salle",
+  "slug": "la-salle",
+  "state": "TX",
+  "fips": "48283",
+  "comptroller_id": "142",
+  "website": "http://www.co.la-salle.tx.us/",
+  "neighbors": [
+   "atascosa",
+   "dimmit",
+   "frio",
+   "mcmullen",
+   "webb"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://lasalle.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lavaca",
+  "name": "Lavaca",
+  "slug": "lavaca",
+  "state": "TX",
+  "fips": "48285",
+  "comptroller_id": "143",
+  "website": "http://www.co.lavaca.tx.us/",
+  "neighbors": [
+   "colorado",
+   "dewitt",
+   "fayette",
+   "gonzales",
+   "jackson",
+   "victoria"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lee",
+  "name": "Lee",
+  "slug": "lee",
+  "state": "TX",
+  "fips": "48287",
+  "comptroller_id": "144",
+  "website": "http://www.co.lee.tx.us/",
+  "neighbors": [
+   "bastrop",
+   "burleson",
+   "fayette",
+   "milam",
+   "washington",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "leon",
+  "name": "Leon",
+  "slug": "leon",
+  "state": "TX",
+  "fips": "48289",
+  "comptroller_id": "145",
+  "website": "https://www.co.leon.tx.us/",
+  "neighbors": [
+   "anderson",
+   "freestone",
+   "houston",
+   "limestone",
+   "madison",
+   "robertson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/leon",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "liberty",
+  "name": "Liberty",
+  "slug": "liberty",
+  "state": "TX",
+  "fips": "48291",
+  "comptroller_id": "146",
+  "website": "http://www.co.liberty.tx.us/",
+  "neighbors": [
+   "chambers",
+   "hardin",
+   "harris",
+   "jefferson",
+   "montgomery",
+   "polk",
+   "san-jacinto"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "limestone",
+  "name": "Limestone",
+  "slug": "limestone",
+  "state": "TX",
+  "fips": "48293",
+  "comptroller_id": "147",
+  "website": "http://www.co.limestone.tx.us/",
+  "neighbors": [
+   "falls",
+   "freestone",
+   "hill",
+   "leon",
+   "mclennan",
+   "navarro",
+   "robertson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lipscomb",
+  "name": "Lipscomb",
+  "slug": "lipscomb",
+  "state": "TX",
+  "fips": "48295",
+  "comptroller_id": "148",
+  "website": "http://www.co.lipscomb.tx.us/",
+  "neighbors": [
+   "hemphill",
+   "ochiltree",
+   "roberts"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "live-oak",
+  "name": "Live Oak",
+  "slug": "live-oak",
+  "state": "TX",
+  "fips": "48297",
+  "comptroller_id": "149",
+  "website": "https://www.co.live-oak.tx.us/",
+  "neighbors": [
+   "atascosa",
+   "bee",
+   "duval",
+   "jim-wells",
+   "karnes",
+   "mcmullen",
+   "san-patricio"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/LiveOak",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "llano",
+  "name": "Llano",
+  "slug": "llano",
+  "state": "TX",
+  "fips": "48299",
+  "comptroller_id": "150",
+  "website": "http://www.co.llano.tx.us/",
+  "neighbors": [
+   "blanco",
+   "burnet",
+   "gillespie",
+   "mason",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "loving",
+  "name": "Loving",
+  "slug": "loving",
+  "state": "TX",
+  "fips": "48301",
+  "comptroller_id": "151",
+  "website": "https://www.co.loving.tx.us/",
+  "neighbors": [
+   "reeves",
+   "ward",
+   "winkler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/loving",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lubbock",
+  "name": "Lubbock",
+  "slug": "lubbock",
+  "state": "TX",
+  "fips": "48303",
+  "comptroller_id": "152",
+  "website": "http://www.lubbockcounty.gov/",
+  "neighbors": [
+   "crosby",
+   "hale",
+   "hockley",
+   "lynn"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "lynn",
+  "name": "Lynn",
+  "slug": "lynn",
+  "state": "TX",
+  "fips": "48305",
+  "comptroller_id": "153",
+  "website": "http://www.co.lynn.tx.us/",
+  "neighbors": [
+   "borden",
+   "dawson",
+   "garza",
+   "lubbock",
+   "terry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Lynn/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "madison",
+  "name": "Madison",
+  "slug": "madison",
+  "state": "TX",
+  "fips": "48313",
+  "comptroller_id": "154",
+  "website": "http://www.co.madison.tx.us/",
+  "neighbors": [
+   "brazos",
+   "grimes",
+   "houston",
+   "leon",
+   "walker"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "marion",
+  "name": "Marion",
+  "slug": "marion",
+  "state": "TX",
+  "fips": "48315",
+  "comptroller_id": "155",
+  "website": "http://www.co.marion.tx.us/",
+  "neighbors": [
+   "cass",
+   "harrison",
+   "morris",
+   "upshur"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/marion",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "martin",
+  "name": "Martin",
+  "slug": "martin",
+  "state": "TX",
+  "fips": "48317",
+  "comptroller_id": "156",
+  "website": "http://www.co.martin.tx.us/",
+  "neighbors": [
+   "andrews",
+   "dawson",
+   "gaines",
+   "glasscock",
+   "howard",
+   "midland"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/martin",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mason",
+  "name": "Mason",
+  "slug": "mason",
+  "state": "TX",
+  "fips": "48319",
+  "comptroller_id": "157",
+  "website": "http://www.co.mason.tx.us/",
+  "neighbors": [
+   "gillespie",
+   "kimble",
+   "llano",
+   "mcculloch",
+   "menard",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "matagorda",
+  "name": "Matagorda",
+  "slug": "matagorda",
+  "state": "TX",
+  "fips": "48321",
+  "comptroller_id": "158",
+  "website": "http://www.co.matagorda.tx.us/",
+  "neighbors": [
+   "brazoria",
+   "calhoun",
+   "jackson",
+   "wharton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "maverick",
+  "name": "Maverick",
+  "slug": "maverick",
+  "state": "TX",
+  "fips": "48323",
+  "comptroller_id": "159",
+  "website": "https://co.maverick.tx.us/",
+  "neighbors": [
+   "dimmit",
+   "kinney",
+   "webb",
+   "zavala"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://maverick.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mcculloch",
+  "name": "McCulloch",
+  "slug": "mcculloch",
+  "state": "TX",
+  "fips": "48307",
+  "comptroller_id": "160",
+  "website": "http://www.co.mcculloch.tx.us/",
+  "neighbors": [
+   "brown",
+   "coleman",
+   "concho",
+   "mason",
+   "menard",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/mcculloch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mclennan",
+  "name": "McLennan",
+  "slug": "mclennan",
+  "state": "TX",
+  "fips": "48309",
+  "comptroller_id": "161",
+  "website": "http://www.co.mclennan.tx.us/",
+  "neighbors": [
+   "bell",
+   "bosque",
+   "coryell",
+   "falls",
+   "hill",
+   "limestone"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mcmullen",
+  "name": "McMullen",
+  "slug": "mcmullen",
+  "state": "TX",
+  "fips": "48311",
+  "comptroller_id": "162",
+  "website": "http://www.mcmullencounty.org/",
+  "neighbors": [
+   "atascosa",
+   "duval",
+   "la-salle",
+   "live-oak"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "medina",
+  "name": "Medina",
+  "slug": "medina",
+  "state": "TX",
+  "fips": "48325",
+  "comptroller_id": "163",
+  "website": "http://www.medinacountytexas.org/",
+  "neighbors": [
+   "atascosa",
+   "bandera",
+   "bexar",
+   "frio",
+   "uvalde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "menard",
+  "name": "Menard",
+  "slug": "menard",
+  "state": "TX",
+  "fips": "48327",
+  "comptroller_id": "164",
+  "website": "http://co.menard.tx.us/",
+  "neighbors": [
+   "concho",
+   "kimble",
+   "mason",
+   "mcculloch",
+   "schleicher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/menard",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "midland",
+  "name": "Midland",
+  "slug": "midland",
+  "state": "TX",
+  "fips": "48329",
+  "comptroller_id": "165",
+  "website": "https://www.co.midland.tx.us/",
+  "neighbors": [
+   "andrews",
+   "ector",
+   "glasscock",
+   "martin",
+   "upton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "milam",
+  "name": "Milam",
+  "slug": "milam",
+  "state": "TX",
+  "fips": "48331",
+  "comptroller_id": "166",
+  "website": "https://www.milamcounty.net/",
+  "neighbors": [
+   "bell",
+   "burleson",
+   "falls",
+   "lee",
+   "robertson",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mills",
+  "name": "Mills",
+  "slug": "mills",
+  "state": "TX",
+  "fips": "48333",
+  "comptroller_id": "167",
+  "website": "http://www.co.mills.tx.us/",
+  "neighbors": [
+   "brown",
+   "comanche",
+   "hamilton",
+   "lampasas",
+   "san-saba"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "mitchell",
+  "name": "Mitchell",
+  "slug": "mitchell",
+  "state": "TX",
+  "fips": "48335",
+  "comptroller_id": "168",
+  "website": "https://www.co.mitchell.tx.us/",
+  "neighbors": [
+   "borden",
+   "coke",
+   "howard",
+   "nolan",
+   "scurry",
+   "sterling"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "montague",
+  "name": "Montague",
+  "slug": "montague",
+  "state": "TX",
+  "fips": "48337",
+  "comptroller_id": "169",
+  "website": "http://www.co.montague.tx.us/",
+  "neighbors": [
+   "clay",
+   "cooke",
+   "jack",
+   "wise"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "montgomery",
+  "name": "Montgomery",
+  "slug": "montgomery",
+  "state": "TX",
+  "fips": "48339",
+  "comptroller_id": "170",
+  "website": "http://www.mctotx.org/",
+  "neighbors": [
+   "grimes",
+   "harris",
+   "liberty",
+   "san-jacinto",
+   "walker",
+   "waller"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "moore",
+  "name": "Moore",
+  "slug": "moore",
+  "state": "TX",
+  "fips": "48341",
+  "comptroller_id": "171",
+  "website": "http://www.co.moore.tx.us/",
+  "neighbors": [
+   "carson",
+   "hartley",
+   "hutchinson",
+   "oldham",
+   "potter",
+   "sherman"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "morris",
+  "name": "Morris",
+  "slug": "morris",
+  "state": "TX",
+  "fips": "48343",
+  "comptroller_id": "172",
+  "website": "http://www.co.morris.tx.us/",
+  "neighbors": [
+   "bowie",
+   "camp",
+   "cass",
+   "marion",
+   "red-river",
+   "titus",
+   "upshur"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Morris",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "motley",
+  "name": "Motley",
+  "slug": "motley",
+  "state": "TX",
+  "fips": "48345",
+  "comptroller_id": "173",
+  "website": "http://www.co.motley.tx.us/",
+  "neighbors": [
+   "briscoe",
+   "cottle",
+   "dickens",
+   "floyd",
+   "hall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "nacogdoches",
+  "name": "Nacogdoches",
+  "slug": "nacogdoches",
+  "state": "TX",
+  "fips": "48347",
+  "comptroller_id": "174",
+  "website": "http://www.co.nacogdoches.tx.us/",
+  "neighbors": [
+   "angelina",
+   "cherokee",
+   "rusk",
+   "san-augustine",
+   "shelby"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "navarro",
+  "name": "Navarro",
+  "slug": "navarro",
+  "state": "TX",
+  "fips": "48349",
+  "comptroller_id": "175",
+  "website": "http://www.co.navarro.tx.us/",
+  "neighbors": [
+   "ellis",
+   "freestone",
+   "henderson",
+   "hill",
+   "limestone"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/navarro",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "newton",
+  "name": "Newton",
+  "slug": "newton",
+  "state": "TX",
+  "fips": "48351",
+  "comptroller_id": "176",
+  "website": "http://www.co.newton.tx.us/",
+  "neighbors": [
+   "jasper",
+   "orange",
+   "sabine"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "nolan",
+  "name": "Nolan",
+  "slug": "nolan",
+  "state": "TX",
+  "fips": "48353",
+  "comptroller_id": "177",
+  "website": "http://www.co.nolan.tx.us/",
+  "neighbors": [
+   "coke",
+   "fisher",
+   "mitchell",
+   "runnels",
+   "taylor"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/nolan",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "nueces",
+  "name": "Nueces",
+  "slug": "nueces",
+  "state": "TX",
+  "fips": "48355",
+  "comptroller_id": "178",
+  "website": "http://www.co.nueces.tx.us/",
+  "neighbors": [
+   "aransas",
+   "jim-wells",
+   "kleberg",
+   "san-patricio"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "ochiltree",
+  "name": "Ochiltree",
+  "slug": "ochiltree",
+  "state": "TX",
+  "fips": "48357",
+  "comptroller_id": "179",
+  "website": "http://www.co.ochiltree.tx.us/",
+  "neighbors": [
+   "hansford",
+   "lipscomb",
+   "roberts"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "oldham",
+  "name": "Oldham",
+  "slug": "oldham",
+  "state": "TX",
+  "fips": "48359",
+  "comptroller_id": "180",
+  "website": "http://www.co.oldham.tx.us/",
+  "neighbors": [
+   "deaf-smith",
+   "hartley",
+   "moore",
+   "potter"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "slug": "orange",
+  "state": "TX",
+  "fips": "48361",
+  "comptroller_id": "181",
+  "website": "https://www.co.orange.tx.us/",
+  "neighbors": [
+   "hardin",
+   "jasper",
+   "jefferson",
+   "newton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "palo-pinto",
+  "name": "Palo Pinto",
+  "slug": "palo-pinto",
+  "state": "TX",
+  "fips": "48363",
+  "comptroller_id": "182",
+  "website": "https://www.co.palo-pinto.tx.us/",
+  "neighbors": [
+   "eastland",
+   "erath",
+   "hood",
+   "jack",
+   "parker",
+   "stephens",
+   "young"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "panola",
+  "name": "Panola",
+  "slug": "panola",
+  "state": "TX",
+  "fips": "48365",
+  "comptroller_id": "183",
+  "website": "http://www.co.panola.tx.us/",
+  "neighbors": [
+   "harrison",
+   "rusk",
+   "shelby"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Panola",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "parker",
+  "name": "Parker",
+  "slug": "parker",
+  "state": "TX",
+  "fips": "48367",
+  "comptroller_id": "184",
+  "website": "http://www.parkercountytx.com/",
+  "neighbors": [
+   "hood",
+   "jack",
+   "johnson",
+   "palo-pinto",
+   "tarrant",
+   "wise"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "parmer",
+  "name": "Parmer",
+  "slug": "parmer",
+  "state": "TX",
+  "fips": "48369",
+  "comptroller_id": "185",
+  "website": "https://parmercounty.texas.gov/",
+  "neighbors": [
+   "bailey",
+   "castro",
+   "deaf-smith",
+   "lamb"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "pecos",
+  "name": "Pecos",
+  "slug": "pecos",
+  "state": "TX",
+  "fips": "48371",
+  "comptroller_id": "186",
+  "website": "http://www.co.pecos.tx.us/",
+  "neighbors": [
+   "brewster",
+   "crane",
+   "crockett",
+   "jeff-davis",
+   "reeves",
+   "terrell",
+   "ward"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Pecos",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "polk",
+  "name": "Polk",
+  "slug": "polk",
+  "state": "TX",
+  "fips": "48373",
+  "comptroller_id": "187",
+  "website": "http://www.co.polk.tx.us/",
+  "neighbors": [
+   "angelina",
+   "hardin",
+   "liberty",
+   "san-jacinto",
+   "trinity",
+   "tyler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "potter",
+  "name": "Potter",
+  "slug": "potter",
+  "state": "TX",
+  "fips": "48375",
+  "comptroller_id": "188",
+  "website": "http://www.co.potter.tx.us/",
+  "neighbors": [
+   "carson",
+   "moore",
+   "oldham",
+   "randall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://potterrandall.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "presidio",
+  "name": "Presidio",
+  "slug": "presidio",
+  "state": "TX",
+  "fips": "48377",
+  "comptroller_id": "189",
+  "website": "http://www.co.presidio.tx.us/",
+  "neighbors": [
+   "brewster",
+   "jeff-davis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "rains",
+  "name": "Rains",
+  "slug": "rains",
+  "state": "TX",
+  "fips": "48379",
+  "comptroller_id": "190",
+  "website": "http://www.co.rains.tx.us/",
+  "neighbors": [
+   "hopkins",
+   "hunt",
+   "van-zandt",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "randall",
+  "name": "Randall",
+  "slug": "randall",
+  "state": "TX",
+  "fips": "48381",
+  "comptroller_id": "191",
+  "website": "https://www.randallcounty.com/",
+  "neighbors": [
+   "armstrong",
+   "castro",
+   "deaf-smith",
+   "potter",
+   "swisher"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "reagan",
+  "name": "Reagan",
+  "slug": "reagan",
+  "state": "TX",
+  "fips": "48383",
+  "comptroller_id": "192",
+  "website": "http://www.co.reagan.tx.us/",
+  "neighbors": [
+   "crockett",
+   "glasscock",
+   "irion",
+   "sterling",
+   "tom-green",
+   "upton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/reagan",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "real",
+  "name": "Real",
+  "slug": "real",
+  "state": "TX",
+  "fips": "48385",
+  "comptroller_id": "193",
+  "website": "http://www.co.real.tx.us/",
+  "neighbors": [
+   "bandera",
+   "edwards",
+   "kerr",
+   "uvalde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "red-river",
+  "name": "Red River",
+  "slug": "red-river",
+  "state": "TX",
+  "fips": "48387",
+  "comptroller_id": "194",
+  "website": "http://www.co.red-river.tx.us/",
+  "neighbors": [
+   "bowie",
+   "delta",
+   "franklin",
+   "lamar",
+   "morris",
+   "titus"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "reeves",
+  "name": "Reeves",
+  "slug": "reeves",
+  "state": "TX",
+  "fips": "48389",
+  "comptroller_id": "195",
+  "website": "https://www.reevescounty.org/",
+  "neighbors": [
+   "culberson",
+   "jeff-davis",
+   "loving",
+   "pecos",
+   "ward"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://reeves.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "refugio",
+  "name": "Refugio",
+  "slug": "refugio",
+  "state": "TX",
+  "fips": "48391",
+  "comptroller_id": "196",
+  "website": "http://www.co.refugio.tx.us/",
+  "neighbors": [
+   "aransas",
+   "bee",
+   "calhoun",
+   "goliad",
+   "san-patricio",
+   "victoria"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/refugio",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "roberts",
+  "name": "Roberts",
+  "slug": "roberts",
+  "state": "TX",
+  "fips": "48393",
+  "comptroller_id": "197",
+  "website": "http://www.co.roberts.tx.us/",
+  "neighbors": [
+   "carson",
+   "gray",
+   "hansford",
+   "hemphill",
+   "hutchinson",
+   "lipscomb",
+   "ochiltree"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "robertson",
+  "name": "Robertson",
+  "slug": "robertson",
+  "state": "TX",
+  "fips": "48395",
+  "comptroller_id": "198",
+  "website": "http://www.co.robertson.tx.us/",
+  "neighbors": [
+   "brazos",
+   "burleson",
+   "falls",
+   "leon",
+   "limestone",
+   "milam"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "rockwall",
+  "name": "Rockwall",
+  "slug": "rockwall",
+  "state": "TX",
+  "fips": "48397",
+  "comptroller_id": "199",
+  "website": "http://www.rockwallcountytexas.com/",
+  "neighbors": [
+   "collin",
+   "dallas",
+   "hunt",
+   "kaufman"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://rockwall.trueprodigy-taxtransparency.com/",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "runnels",
+  "name": "Runnels",
+  "slug": "runnels",
+  "state": "TX",
+  "fips": "48399",
+  "comptroller_id": "200",
+  "website": "http://www.co.runnels.tx.us/",
+  "neighbors": [
+   "coke",
+   "coleman",
+   "concho",
+   "nolan",
+   "taylor",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "rusk",
+  "name": "Rusk",
+  "slug": "rusk",
+  "state": "TX",
+  "fips": "48401",
+  "comptroller_id": "201",
+  "website": "https://www.ruskcountytx.gov/",
+  "neighbors": [
+   "cherokee",
+   "gregg",
+   "harrison",
+   "nacogdoches",
+   "panola",
+   "shelby",
+   "smith"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/rusk",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "sabine",
+  "name": "Sabine",
+  "slug": "sabine",
+  "state": "TX",
+  "fips": "48403",
+  "comptroller_id": "202",
+  "website": "http://www.co.sabine.tx.us/",
+  "neighbors": [
+   "jasper",
+   "newton",
+   "san-augustine",
+   "shelby"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "san-augustine",
+  "name": "San Augustine",
+  "slug": "san-augustine",
+  "state": "TX",
+  "fips": "48405",
+  "comptroller_id": "203",
+  "website": "https://www.co.san-augustine.tx.us/",
+  "neighbors": [
+   "angelina",
+   "jasper",
+   "nacogdoches",
+   "sabine",
+   "shelby"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/SanAugustine",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "san-jacinto",
+  "name": "San Jacinto",
+  "slug": "san-jacinto",
+  "state": "TX",
+  "fips": "48407",
+  "comptroller_id": "204",
+  "website": "http://www.co.san-jacinto.tx.us/",
+  "neighbors": [
+   "liberty",
+   "montgomery",
+   "polk",
+   "trinity",
+   "walker"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "san-patricio",
+  "name": "San Patricio",
+  "slug": "san-patricio",
+  "state": "TX",
+  "fips": "48409",
+  "comptroller_id": "205",
+  "website": "http://www.co.san-patricio.tx.us/",
+  "neighbors": [
+   "aransas",
+   "bee",
+   "jim-wells",
+   "live-oak",
+   "nueces",
+   "refugio"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "san-saba",
+  "name": "San Saba",
+  "slug": "san-saba",
+  "state": "TX",
+  "fips": "48411",
+  "comptroller_id": "206",
+  "website": "http://www.co.san-saba.tx.us/",
+  "neighbors": [
+   "brown",
+   "burnet",
+   "lampasas",
+   "llano",
+   "mason",
+   "mcculloch",
+   "mills"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/SanSaba",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "schleicher",
+  "name": "Schleicher",
+  "slug": "schleicher",
+  "state": "TX",
+  "fips": "48413",
+  "comptroller_id": "207",
+  "website": "http://www.schleichercounty.gov/",
+  "neighbors": [
+   "crockett",
+   "irion",
+   "menard",
+   "sutton",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "scurry",
+  "name": "Scurry",
+  "slug": "scurry",
+  "state": "TX",
+  "fips": "48415",
+  "comptroller_id": "208",
+  "website": "http://www.co.scurry.tx.us/",
+  "neighbors": [
+   "borden",
+   "fisher",
+   "garza",
+   "kent",
+   "mitchell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "shackelford",
+  "name": "Shackelford",
+  "slug": "shackelford",
+  "state": "TX",
+  "fips": "48417",
+  "comptroller_id": "209",
+  "website": "http://www.shackelfordcounty.org/",
+  "neighbors": [
+   "callahan",
+   "eastland",
+   "haskell",
+   "jones",
+   "stephens",
+   "throckmorton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "shelby",
+  "name": "Shelby",
+  "slug": "shelby",
+  "state": "TX",
+  "fips": "48419",
+  "comptroller_id": "210",
+  "website": "http://www.co.shelby.tx.us/",
+  "neighbors": [
+   "nacogdoches",
+   "panola",
+   "rusk",
+   "sabine",
+   "san-augustine"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "sherman",
+  "name": "Sherman",
+  "slug": "sherman",
+  "state": "TX",
+  "fips": "48421",
+  "comptroller_id": "211",
+  "website": "http://www.co.sherman.tx.us/",
+  "neighbors": [
+   "dallam",
+   "hansford",
+   "moore"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/sherman",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "smith",
+  "name": "Smith",
+  "slug": "smith",
+  "state": "TX",
+  "fips": "48423",
+  "comptroller_id": "212",
+  "website": "https://www.smith-county.com/",
+  "neighbors": [
+   "cherokee",
+   "gregg",
+   "henderson",
+   "rusk",
+   "smith",
+   "upshur",
+   "van-zandt",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "somervell",
+  "name": "Somervell",
+  "slug": "somervell",
+  "state": "TX",
+  "fips": "48425",
+  "comptroller_id": "213",
+  "website": "http://www.somervell.co/",
+  "neighbors": [
+   "bosque",
+   "erath",
+   "hood",
+   "johnson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "starr",
+  "name": "Starr",
+  "slug": "starr",
+  "state": "TX",
+  "fips": "48427",
+  "comptroller_id": "214",
+  "website": "http://www.co.starr.tx.us/",
+  "neighbors": [
+   "brooks",
+   "hidalgo",
+   "jim-hogg",
+   "zapata"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "stephens",
+  "name": "Stephens",
+  "slug": "stephens",
+  "state": "TX",
+  "fips": "48429",
+  "comptroller_id": "215",
+  "website": "http://www.co.stephens.tx.us/",
+  "neighbors": [
+   "eastland",
+   "palo-pinto",
+   "shackelford",
+   "throckmorton",
+   "young"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "sterling",
+  "name": "Sterling",
+  "slug": "sterling",
+  "state": "TX",
+  "fips": "48431",
+  "comptroller_id": "216",
+  "website": "http://www.co.sterling.tx.us/",
+  "neighbors": [
+   "coke",
+   "glasscock",
+   "howard",
+   "mitchell",
+   "reagan",
+   "tom-green"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Sterling",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "stonewall",
+  "name": "Stonewall",
+  "slug": "stonewall",
+  "state": "TX",
+  "fips": "48433",
+  "comptroller_id": "217",
+  "website": "https://www.stonewallcounty.org/",
+  "neighbors": [
+   "fisher",
+   "haskell",
+   "jones",
+   "kent",
+   "king"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/stonewall",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "sutton",
+  "name": "Sutton",
+  "slug": "sutton",
+  "state": "TX",
+  "fips": "48435",
+  "comptroller_id": "218",
+  "website": "https://www.co.sutton.tx.us/",
+  "neighbors": [
+   "crockett",
+   "edwards",
+   "kimble",
+   "schleicher",
+   "val-verde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "swisher",
+  "name": "Swisher",
+  "slug": "swisher",
+  "state": "TX",
+  "fips": "48437",
+  "comptroller_id": "219",
+  "website": "http://www.co.swisher.tx.us/",
+  "neighbors": [
+   "armstrong",
+   "briscoe",
+   "castro",
+   "floyd",
+   "hale",
+   "randall"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "tarrant",
+  "name": "Tarrant",
+  "slug": "tarrant",
+  "state": "TX",
+  "fips": "48439",
+  "comptroller_id": "220",
+  "website": "http://www.tarrantcounty.com/",
+  "neighbors": [
+   "dallas",
+   "denton",
+   "ellis",
+   "johnson",
+   "parker",
+   "wise"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "taylor",
+  "name": "Taylor",
+  "slug": "taylor",
+  "state": "TX",
+  "fips": "48441",
+  "comptroller_id": "221",
+  "website": "https://www.taylorcounty.texas.gov/",
+  "neighbors": [
+   "callahan",
+   "coleman",
+   "jones",
+   "nolan",
+   "runnels"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "terrell",
+  "name": "Terrell",
+  "slug": "terrell",
+  "state": "TX",
+  "fips": "48443",
+  "comptroller_id": "222",
+  "website": "http://www.co.terrell.tx.us/",
+  "neighbors": [
+   "brewster",
+   "crockett",
+   "pecos",
+   "val-verde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "terry",
+  "name": "Terry",
+  "slug": "terry",
+  "state": "TX",
+  "fips": "48445",
+  "comptroller_id": "223",
+  "website": "http://www.co.terry.tx.us/",
+  "neighbors": [
+   "dawson",
+   "gaines",
+   "hockley",
+   "lynn",
+   "yoakum"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "throckmorton",
+  "name": "Throckmorton",
+  "slug": "throckmorton",
+  "state": "TX",
+  "fips": "48447",
+  "comptroller_id": "224",
+  "website": "http://www.throckmortoncounty.org/",
+  "neighbors": [
+   "baylor",
+   "haskell",
+   "shackelford",
+   "stephens",
+   "young"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/throckmorton",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "titus",
+  "name": "Titus",
+  "slug": "titus",
+  "state": "TX",
+  "fips": "48449",
+  "comptroller_id": "225",
+  "website": "https://www.co.titus.tx.us/",
+  "neighbors": [
+   "camp",
+   "franklin",
+   "morris",
+   "red-river"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "tom-green",
+  "name": "Tom Green",
+  "slug": "tom-green",
+  "state": "TX",
+  "fips": "48451",
+  "comptroller_id": "226",
+  "website": "http://www.co.tom-green.tx.us/",
+  "neighbors": [
+   "coke",
+   "concho",
+   "irion",
+   "reagan",
+   "runnels",
+   "schleicher",
+   "sterling"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "travis",
+  "name": "Travis",
+  "slug": "travis",
+  "state": "TX",
+  "fips": "48453",
+  "comptroller_id": "227",
+  "website": "",
+  "neighbors": [
+   "bastrop",
+   "blanco",
+   "burnet",
+   "caldwell",
+   "hays",
+   "williamson"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://travis.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "trinity",
+  "name": "Trinity",
+  "slug": "trinity",
+  "state": "TX",
+  "fips": "48455",
+  "comptroller_id": "228",
+  "website": "http://www.co.trinity.tx.us/",
+  "neighbors": [
+   "angelina",
+   "houston",
+   "polk",
+   "san-jacinto",
+   "walker"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "tyler",
+  "name": "Tyler",
+  "slug": "tyler",
+  "state": "TX",
+  "fips": "48457",
+  "comptroller_id": "229",
+  "website": "https://www.co.tyler.tx.us/",
+  "neighbors": [
+   "angelina",
+   "hardin",
+   "jasper",
+   "polk"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "upshur",
+  "name": "Upshur",
+  "slug": "upshur",
+  "state": "TX",
+  "fips": "48459",
+  "comptroller_id": "230",
+  "website": "https://www.countyofupshur.com/",
+  "neighbors": [
+   "camp",
+   "gregg",
+   "harrison",
+   "marion",
+   "morris",
+   "smith",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "upton",
+  "name": "Upton",
+  "slug": "upton",
+  "state": "TX",
+  "fips": "48461",
+  "comptroller_id": "231",
+  "website": "http://www.co.upton.tx.us/",
+  "neighbors": [
+   "crane",
+   "crockett",
+   "ector",
+   "midland",
+   "reagan"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/upton",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "uvalde",
+  "name": "Uvalde",
+  "slug": "uvalde",
+  "state": "TX",
+  "fips": "48463",
+  "comptroller_id": "232",
+  "website": "http://www.uvaldecounty.com/",
+  "neighbors": [
+   "bandera",
+   "edwards",
+   "kinney",
+   "medina",
+   "real",
+   "zavala"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "val-verde",
+  "name": "Val Verde",
+  "slug": "val-verde",
+  "state": "TX",
+  "fips": "48465",
+  "comptroller_id": "233",
+  "website": "http://www.valverdecounty.org/",
+  "neighbors": [
+   "crockett",
+   "edwards",
+   "kinney",
+   "sutton",
+   "terrell"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "van-zandt",
+  "name": "Van Zandt",
+  "slug": "van-zandt",
+  "state": "TX",
+  "fips": "48467",
+  "comptroller_id": "234",
+  "website": "http://www.vanzandtcounty.org/",
+  "neighbors": [
+   "henderson",
+   "hunt",
+   "kaufman",
+   "rains",
+   "smith",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "victoria",
+  "name": "Victoria",
+  "slug": "victoria",
+  "state": "TX",
+  "fips": "48469",
+  "comptroller_id": "235",
+  "website": "http://www.vctx.org/",
+  "neighbors": [
+   "calhoun",
+   "dewitt",
+   "goliad",
+   "jackson",
+   "lavaca",
+   "refugio"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "walker",
+  "name": "Walker",
+  "slug": "walker",
+  "state": "TX",
+  "fips": "48471",
+  "comptroller_id": "236",
+  "website": "https://www.co.walker.tx.us/",
+  "neighbors": [
+   "grimes",
+   "houston",
+   "madison",
+   "montgomery",
+   "san-jacinto",
+   "trinity"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "waller",
+  "name": "Waller",
+  "slug": "waller",
+  "state": "TX",
+  "fips": "48473",
+  "comptroller_id": "237",
+  "website": "https://www.co.waller.tx.us/",
+  "neighbors": [
+   "austin",
+   "fort-bend",
+   "grimes",
+   "harris",
+   "montgomery",
+   "washington"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "ward",
+  "name": "Ward",
+  "slug": "ward",
+  "state": "TX",
+  "fips": "48475",
+  "comptroller_id": "238",
+  "website": "http://www.co.ward.tx.us/",
+  "neighbors": [
+   "crane",
+   "ector",
+   "loving",
+   "pecos",
+   "reeves",
+   "winkler"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/ward",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "washington",
+  "name": "Washington",
+  "slug": "washington",
+  "state": "TX",
+  "fips": "48477",
+  "comptroller_id": "239",
+  "website": "http://www.co.washington.tx.us/",
+  "neighbors": [
+   "austin",
+   "brazos",
+   "burleson",
+   "fayette",
+   "grimes",
+   "lee",
+   "waller"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "webb",
+  "name": "Webb",
+  "slug": "webb",
+  "state": "TX",
+  "fips": "48479",
+  "comptroller_id": "240",
+  "website": "http://www.webbcountytx.gov/",
+  "neighbors": [
+   "dimmit",
+   "duval",
+   "jim-hogg",
+   "la-salle",
+   "maverick",
+   "zapata"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://webb.trueprodigy-taxtransparency.com/taxTransparency/propertySearch",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wharton",
+  "name": "Wharton",
+  "slug": "wharton",
+  "state": "TX",
+  "fips": "48481",
+  "comptroller_id": "241",
+  "website": "http://www.co.wharton.tx.us/",
+  "neighbors": [
+   "austin",
+   "brazoria",
+   "colorado",
+   "fort-bend",
+   "jackson",
+   "matagorda"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wheeler",
+  "name": "Wheeler",
+  "slug": "wheeler",
+  "state": "TX",
+  "fips": "48483",
+  "comptroller_id": "242",
+  "website": "http://www.co.wheeler.tx.us/",
+  "neighbors": [
+   "collingsworth",
+   "gray",
+   "hemphill"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/wheeler",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wichita",
+  "name": "Wichita",
+  "slug": "wichita",
+  "state": "TX",
+  "fips": "48485",
+  "comptroller_id": "243",
+  "website": "https://wichitacountytx.com/",
+  "neighbors": [
+   "archer",
+   "clay",
+   "wilbarger"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wilbarger",
+  "name": "Wilbarger",
+  "slug": "wilbarger",
+  "state": "TX",
+  "fips": "48487",
+  "comptroller_id": "244",
+  "website": "http://www.co.wilbarger.tx.us/",
+  "neighbors": [
+   "baylor",
+   "foard",
+   "hardeman",
+   "wichita"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "willacy",
+  "name": "Willacy",
+  "slug": "willacy",
+  "state": "TX",
+  "fips": "48489",
+  "comptroller_id": "245",
+  "website": "http://www.co.willacy.tx.us/",
+  "neighbors": [
+   "cameron",
+   "hidalgo",
+   "kenedy"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "williamson",
+  "name": "Williamson",
+  "slug": "williamson",
+  "state": "TX",
+  "fips": "48491",
+  "comptroller_id": "246",
+  "website": "https://www.wilco.org/",
+  "neighbors": [
+   "bastrop",
+   "bell",
+   "burnet",
+   "lee",
+   "milam",
+   "travis"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wilson",
+  "name": "Wilson",
+  "slug": "wilson",
+  "state": "TX",
+  "fips": "48493",
+  "comptroller_id": "247",
+  "website": "https://www.wilsoncountytx.gov/",
+  "neighbors": [
+   "atascosa",
+   "bexar",
+   "gonzales",
+   "guadalupe",
+   "karnes"
+  ],
+  "coverage": "partial",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes",
+   "county-site"
+  ]
+ },
+ {
+  "id": "winkler",
+  "name": "Winkler",
+  "slug": "winkler",
+  "state": "TX",
+  "fips": "48495",
+  "comptroller_id": "248",
+  "website": "http://www.co.winkler.tx.us/",
+  "neighbors": [
+   "andrews",
+   "ector",
+   "loving",
+   "ward"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "https://www.texastaxtransparency.com/Winkler",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wise",
+  "name": "Wise",
+  "slug": "wise",
+  "state": "TX",
+  "fips": "48497",
+  "comptroller_id": "249",
+  "website": "http://co.wise.tx.us/",
+  "neighbors": [
+   "cooke",
+   "denton",
+   "jack",
+   "montague",
+   "parker",
+   "tarrant"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "wood",
+  "name": "Wood",
+  "slug": "wood",
+  "state": "TX",
+  "fips": "48499",
+  "comptroller_id": "250",
+  "website": "",
+  "neighbors": [
+   "camp",
+   "franklin",
+   "hopkins",
+   "rains",
+   "smith",
+   "upshur",
+   "van-zandt",
+   "wood"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "yoakum",
+  "name": "Yoakum",
+  "slug": "yoakum",
+  "state": "TX",
+  "fips": "48501",
+  "comptroller_id": "251",
+  "website": "http://www.co.yoakum.tx.us/",
+  "neighbors": [
+   "cochran",
+   "gaines",
+   "terry"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "young",
+  "name": "Young",
+  "slug": "young",
+  "state": "TX",
+  "fips": "48503",
+  "comptroller_id": "252",
+  "website": "http://www.co.young.tx.us/",
+  "neighbors": [
+   "archer",
+   "jack",
+   "palo-pinto",
+   "stephens",
+   "throckmorton"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "zapata",
+  "name": "Zapata",
+  "slug": "zapata",
+  "state": "TX",
+  "fips": "48505",
+  "comptroller_id": "253",
+  "website": "http://www.co.zapata.tx.us/",
+  "neighbors": [
+   "jim-hogg",
+   "starr",
+   "webb"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ },
+ {
+  "id": "zavala",
+  "name": "Zavala",
+  "slug": "zavala",
+  "state": "TX",
+  "fips": "48507",
+  "comptroller_id": "254",
+  "website": "http://www.co.zavala.tx.us/",
+  "neighbors": [
+   "dimmit",
+   "frio",
+   "maverick",
+   "uvalde"
+  ],
+  "coverage": "directory",
+  "verified": "2026-12-23",
+  "tax_notices": "",
+  "sources": [
+   "comptroller-directory",
+   "sos-officials",
+   "census-shapes"
+  ]
+ }
+]

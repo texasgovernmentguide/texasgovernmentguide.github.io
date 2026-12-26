@@ -1,0 +1,123 @@
+slug: how-government-works
+group: government
+nav: How Texas government works
+title: Five kinds of government may tax you and make rules for you.
+dek: Most people in Texas live under a city, a county, a school district and a few special districts, plus the state and the United States. This guide explains what each one can do.
+tools: jurisdiction-finder
+seealso: who-runs-what,check-a-claim,property-taxes
+---
+## Why are there so many governments?
+> Texas splits power up on purpose. Each government has its own job, its own board and its own budget.
+The Texas Constitution divides the state into three parts. The Legislature writes laws, the governor and state agencies carry them out, and the courts settle disputes. Below the state are counties, cities, school districts and thousands of special districts. Your address decides which ones you live in.
+A city council cannot tell a school board what to do. The county cannot order a city to fix a street. That is why it matters to know who owns a problem.
+@ CN 2 1 = three departments with separate powers; CN 9 1 = the Legislature creates counties; CN 11 4 = cities of 5,000 or fewer; URL Comptroller, county directory | https://comptroller.texas.gov/taxes/property-tax/county-directory/
+## What does the federal government do that the state does not?
+> It handles things like Social Security, Medicare, the VA, immigration, taxes on income and civil rights. Its laws come first when they conflict with state law.
+Many programs are shared. The federal government pays part of the cost of Medicaid and food benefits, and Texas runs the office you apply to. If you have a problem with a benefit, look at the letter to see which agency sent it.
+Your member of Congress can help with a federal agency. Your state representative can help with a state agency.
+@ URL U.S. Constitution, Article VI | https://constitution.congress.gov/constitution/article-6/; USA 10 = powers left to the states or the people; HR 32.024 = the state runs Medicaid
+## What can a county do?
+> A county runs elections, courts, the jail, county roads, property records and the tax office. It has only the powers the state gives it.
+Four commissioners and the county judge make up the commissioners court. It is not a court for trials, even with that name. It sets the county budget and the tax rate. Other county officers, such as the sheriff and the clerks, are elected on their own and answer to voters.
+Texas counties have no general zoning power. Outside a city, most land use rules come from the state, a deed or a special district.
+@ CN 5 18 = commissioners court; LG 81.001 = who sits on it; LG 232.001 = subdivision rules
+## What is the difference between a general-law city and a home-rule city?
+> A general-law city can do only what state law allows. A home-rule city has a charter and can do almost anything state law does not forbid.
+A city needs more than 5,000 people to adopt a charter. The charter is the city's own basic law. It can give voters extra powers, such as recall elections and petitions for new ordinances. A general-law city cannot have those.
+Ask the city secretary for the charter. If there is none, ask whether the city is Type A, B or C, because the rules are a little different for each one.
+@ LG 5.001 = Type A; LG 5.002 = Type B; LG 5.003 = Type C; LG 5.004 = home rule; LG 51.072 = home-rule power; CN 11 5 = more than 5,000 people
+## Who runs the schools?
+> An elected board of trustees sets policy and hires the superintendent. The superintendent runs the district from day to day.
+A school district is a separate government. The city and the county have no power over it. One trustee cannot give orders alone, because the board acts as a group in a public meeting.
+@ ED 11.051 = trustees govern the district; ED 11.151 = powers of the board; ED 11.201 = the superintendent
+## What does an appraisal district do?
+> It decides what your property is worth for taxes. It does not set tax rates and does not spend the tax money.
+There is one appraisal district in each county. The governments that tax you choose most of its board. If you think your value is wrong, you protest to a separate group called the appraisal review board.
+@ TX 6.01 = one district in each county; TX 6.03 = the board of directors; TX 41.41 = your right to protest
+## What is a special district?
+> It is a small government with one main job, such as water, fire protection, a hospital or drainage. Many of them can tax your property.
+Texas has thousands. An emergency services district pays for fire and ambulance service. A municipal utility district runs water and sewer for a neighborhood. A groundwater district limits pumping.
+Each one has a board, a budget and public meetings. Your tax bill lists the ones that cover your home. Our [county pages](/texas/) list the taxing governments in every Texas county.
+@ HS 775.031 = powers of an emergency services district; HS 775.034 = who appoints its board; WA 36.0015 = purpose of groundwater districts; TX 26.05 = each unit adopts its own rate
+## What is an economic development corporation?
+> It is a nonprofit company that a city creates to spend a special sales tax on jobs and projects. Voters have to approve the tax first.
+The city council appoints its board. It has to follow the open meetings and public records laws. A Type B corporation has to hold a public hearing before it spends money on most projects.
+@ LG 501.072 = open meetings; LG 505.051 = Type B board; LG 505.159 = public hearing before spending
+## Can governments work together?
+> Yes. They can sign a contract called an interlocal agreement to share a jail, a dispatcher, a road crew or a shelter.
+Cities and counties in a region can also form a council of governments. It plans things like 911 service and senior programs. It cannot tax you or pass laws.
+If two governments each say the other is in charge, ask both for the agreement.
+@ GV 791.011 = interlocal contracts; LG 391.003 = regional planning commissions
+## Can I have a say in state agency rules?
+> Yes. Before a state agency adopts a rule, it has to give the public a fair chance to comment. You can also ask an agency to adopt a new rule.
+Proposed rules are printed each week in the Texas Register. Each one says how to comment and when the time runs out. Say how the rule would affect you, and suggest better words if you can.
+@ GV 2001.029 = public comment before a rule; GV 2001.021 = you can petition for a rule; URL Texas Register | https://www.sos.texas.gov/texreg/index.shtml
+=====
+slug: check-a-claim
+group: government
+nav: Check a claim
+title: How to check what someone tells you about the government.
+dek: You will hear a lot of claims about local government at meetings and online. This guide shows you how to read the law and the records behind them.
+tools: evidence-log,worksheets
+seealso: public-records,investigate,follow-the-money
+---
+## How do I look up a Texas law?
+> Go to the Texas Legislature's website. Every statute is there for free. You need the code and the section number.
+Our answers list the law on the right side of the page. "Tex. Gov't Code § 552.221(a)" means the Government Code, section 552.221, part (a). The first number is the chapter. When you read a section, read the ones around it too. Definitions are often near the start of the chapter.
+Old copies of laws are all over the internet. Use the Legislature's site, because it shows the current text.
+@ URL Texas Constitution and Statutes | https://statutes.capitol.texas.gov/; GV 311.005 = general definitions; GV 311.011 = how to read words in a law
+## What is the difference between "may" and "shall" in a law?
+> "May" means someone has a choice or permission. "Shall" and "must" mean it has to be done.
+This small word can decide a dispute. If the law says a city "may" hold a hearing, it can skip one. If the law says it "shall" hold a hearing, it cannot.
+Also look for words like "unless" and "except." They tell you when the rule does not apply.
+@ GV 311.016 = what "may," "shall" and "must" mean
+## How do I count days in a deadline?
+> In most Texas laws, you skip the first day and count the last one. If the last day is a weekend or a legal holiday, the deadline moves to the next day that is not.
+Some laws use their own rules. The public records law counts business days and has its own list of days to skip. Read the section to see which kind of day it means.
+@ GV 311.014 = how to count time; GV 552.0031 = business days under the records law
+## How do I read a city ordinance?
+> Start with the definitions, then find the rule, the exceptions and the penalty. Check the date it was passed.
+Ask the city secretary for the signed copy if the online version looks old. Online codes can be months behind. In a Type A city, an ordinance with a penalty has to be published before it takes effect, so you can ask for proof that it was.
+An ordinance cannot go against state law. If you think it does, ask the city which state law allows it.
+@ LG 51.001 = general-law cities can pass ordinances; LG 51.012 = cannot conflict with state law; LG 52.011 = publication
+## What do meeting minutes prove?
+> They prove what was decided and how the vote came out. They do not have to show everything people said.
+Minutes have to state the subject of each discussion and show each vote or decision. If you need the exact words, ask for the recording. Boards that keep a recording have to let you inspect or copy it.
+Compare the minutes with the agenda. An item that shows up in the minutes should have been on the agenda first.
+@ GV 551.021 = what minutes must show; GV 551.022 = minutes are public
+## How do I tell a fact from an allegation?
+> A fact has a record or a witness behind it that you can check. An allegation is a claim that no one has proved yet.
+| What you hear | Ask |
+| "The city spent $80,000 on a truck." | Is there an invoice or a check register entry? |
+| "The mayor's cousin got the contract." | Is the cousin named in the bid file? Is there a disclosure form? |
+| "They fired her for speaking up." | What dates are in the record? What reason did the city give? |
+| "Everybody knows he lied." | Who heard it, and what were the words? |
+Say which one it is when you repeat it. Say "the invoice shows" for a fact. Say "she told us" for something you have not checked.
+@ CP 73.001 = when a false statement is libel; URL Our standards for reports | /about/standards/
+## Two people read the same record and disagree. Who is right?
+> Read the record yourself, then check what each one left out. Look for the date, the full sentence and the page before and after.
+Try to state the other side's best point in your own words. If you cannot do that yet, you do not know enough to decide. Sometimes a record has two fair readings. Say so when that happens.
+@ GV 311.011 = words are read in context; URL Attorney General opinions | https://www.texasattorneygeneral.gov/opinions
+## Is an attorney general opinion the law?
+> No. It is the attorney general's written view of what the law means. Courts give it weight, but they can disagree.
+Only certain officials can ask for one. The rulings on public records requests are different. Those decide whether an agency can hold back a record, and the agency has to follow the ruling or go to court.
+@ GV 402.042 = who can ask for an opinion; GV 552.306 = records rulings; GV 552.353 = duty to follow a records ruling
+## One thing happened after another. Did the first one cause the second?
+> Not always. Two events can be close in time and have nothing to do with each other.
+Say a company gave to a campaign in March and won a contract in May. That is worth a question. Before you say one caused the other, look at the bid file. Did other companies bid? Was this the lowest price? Who scored the bids, and did they write down why?
+Look for the same pattern in other cases. One case can be chance.
+@ LG 252.041 = notice of bids; LG 252.022 = when bids are not required; URL Texas Ethics Commission | https://www.ethics.texas.gov/
+## How do I spot a fake or misleading post?
+> Look for the source. A real claim about a law or a record will tell you where to find it.
+- Search for the document by name and read it.
+- Check the date. Old stories often come back as new ones.
+- Look at the whole photo or video. A short clip can hide what came before it.
+- See if the account is really the agency. Go to the agency's website and follow its link.
+- Be careful with a post that wants you angry right now.
+If you shared something that turned out to be wrong, say so in the same place.
+@ URL FTC consumer advice | https://consumer.ftc.gov/; PE 32.51 = using someone else's identity
+## How should I save what I find?
+> Keep the original and work from a copy. Write down where you got it and when.
+Save web pages as a PDF, because pages change. Name your files with the date first, such as 2027-01-14-council-agenda. Do not write on or crop the original. Never change a government record, even to fix a mistake. That can be a crime.
+Our [evidence log](evidence-log) gives you a table to fill in.
+@ PE 37.10 = tampering with a governmental record; LG 202.001 = when local records can be destroyed; GV 441.158 = how long local records are kept

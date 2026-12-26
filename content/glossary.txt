@@ -1,0 +1,94 @@
+Accommodation | A change that lets a person with a disability take part, such as an interpreter or large print. | disability-rights
+ADA | The Americans with Disabilities Act. It is the federal law that bars unfair treatment because of a disability. | disability-rights
+Affidavit | A written statement that you swear is true in front of a notary or other officer. |
+Affidavit of heirship | A sworn form that says who inherited property when there was no will. | vital-records
+Agenda | The posted list of what a board will talk about at a meeting. | open-meetings
+Annexation | When a city moves its limits to take in more land. | permits-land
+Appeal | Asking a higher person, board or court to change a decision. | escalate
+Appraisal district | The office in each county that decides what property is worth for taxes. | property-taxes
+Appraisal review board | The group that hears protests about property values. People call it the ARB. | property-taxes
+Appraised value | The market value of your property after any yearly cap. | property-taxes
+ARD committee | The school group, including you, that writes a special education plan. | school-rights
+At-will | A job that either side can end at any time, for any legal reason. | work-rights
+Audit | A check of a government's money records by an outside accountant. | follow-the-money
+Bid | A company's offer to do work or sell something for a set price. | follow-the-money
+Bond | Money a government borrows and pays back over time with interest. | follow-the-money
+Budget amendment | A change to the budget after it was approved. | follow-the-money
+Business day | A weekday that is not a holiday. Some laws have their own list of days that do not count. | public-records
+Certificate of obligation | A kind of debt a city or county can take on without an election, unless enough voters sign a petition. | follow-the-money
+Change order | A change to a contract after it was signed, often with a higher price. | follow-the-money
+Charter | The basic law of a home-rule city, approved by its voters. | how-government-works
+Check register | A list of every payment a government made. | follow-the-money
+City manager | The person a council hires to run the city each day. | who-runs-what
+Class C misdemeanor | The lowest level of crime in Texas. It is punished by a fine. | courts
+Closed session | The part of a meeting the public cannot attend. The law lists the few reasons for it. | open-meetings
+Commissioners court | The five-member board that runs county business. It is not a trial court. | how-government-works
+Conflict of interest | When an official could gain from a decision, or a close relative could. | ethics-misconduct
+Contested case | A formal hearing before a state agency decides something, such as a permit. | oilfield-environment
+Council of governments | A group of cities and counties that plan together. It cannot tax you. | how-government-works
+County attorney | A lawyer for the county. This office often handles lower-level crimes. | who-runs-what
+De minimis rate | A tax rate that lets a small city or county raise about $500,000 more than last year. | property-taxes
+Deferral | Putting off a tax. The tax and interest still have to be paid later. | property-taxes
+Deferred disposition | A deal in which a judge dismisses a ticket if you follow the rules for a while. | courts
+Deed | The paper that moves ownership of land from one person to another. | vital-records
+Due process | Your right to notice and a fair chance to be heard before the government takes something from you. | code-enforcement
+Easement | A right to use someone else's land for one purpose, such as a road or a pipe. | ranch-rural
+Economic development corporation | A nonprofit company that a city sets up to spend a special sales tax on jobs and projects. | how-government-works
+Emergency services district | A small government that pays for fire or ambulance service. People call it an ESD. | how-government-works
+Eminent domain | The power to take private land for public use after paying for it. | permits-land
+Executive session | Another name for a closed session. | open-meetings
+Exemption | Part of your property's value that is not taxed. | exemptions
+Expunction | A court order that destroys the record of an arrest. | courts
+Extraterritorial jurisdiction | The area just outside city limits where the city has some power. People call it the ETJ. | permits-land
+Fair hearing | A meeting where you can challenge a decision about your benefits. | assistance
+Fiscal year | The 12 months a government uses for its budget. It may not start in January. | follow-the-money
+Fund balance | Money left over in a government's account. It works like savings. | follow-the-money
+General fund | The main account a government uses for everyday costs. | follow-the-money
+General-law city | A city that has only the powers state law gives it. | how-government-works
+Governmental body | The law's name for a city, county, school district, board or agency. | public-records
+Grievance | A formal written complaint to a school or a public employer. | school-rights
+Heir property | A home that passed to family members without a new deed. | exemptions
+Home-rule city | A city with its own charter. It has more than 5,000 people. | how-government-works
+Homestead | The home you own and live in. | exemptions
+Indigent health care | Medical help a county or hospital district gives to people with very low income. | health-care
+Injunction | A court order to stop doing something. | open-meetings
+Interlocal agreement | A contract between two governments to share work or costs. | how-government-works
+Jurisdiction | The power to act on a matter, or the area where that power applies. | who-runs-what
+Justice of the peace | An elected judge who handles small claims, evictions and minor crimes. | courts
+Lien | A legal claim on property because of a debt. | code-enforcement
+Market value | The price your property would likely sell for. | property-taxes
+Minutes | The written record of what a board did at a meeting. | open-meetings
+Misdemeanor | A crime that is less serious than a felony. | courts
+MUD | A municipal utility district. It is a small government that runs water, sewer or drainage. | how-government-works
+No-new-revenue rate | The tax rate that would raise the same total from the same properties as last year. | property-taxes
+Notice of claim | A letter that tells a government it hurt you or damaged your property. | work-orders
+Nuisance | Something on a property that harms the health or safety of others. | code-enforcement
+Ombudsman | A person whose job is to help the public with complaints. | seniors
+Order | A decision by a court, a commissioners court or an agency that has to be followed. |
+Ordinance | A law passed by a city council. | who-runs-what
+Plat | A map of how land is divided into lots. | permits-land
+Precinct | A part of a county. It can be for voting, a commissioner or a justice of the peace. |
+Preponderance of the evidence | Proof that something is more likely true than not. |
+Protective order | A court order that tells someone to stay away from you. | family
+Provisional ballot | A ballot you can use when there is a question about your registration or ID. | voting
+Public information | The law's name for public records. | public-records
+Quorum | The number of members who have to be there before a board can act. It is usually more than half. | open-meetings
+Record vote | A vote that shows how each member voted by name. | open-meetings
+Redaction | Blacking out part of a record that is private. | public-records
+Resolution | A formal statement or decision by a board. | who-runs-what
+Retention schedule | A list of how long each kind of record has to be kept. | public-records
+Rollback tax | Extra tax you may owe when farm land is changed to another use. | exemptions
+Special district | A government with one main job, such as water or fire protection. | how-government-works
+Statute | A law passed by the Legislature. | check-a-claim
+Supplemental claim | A way to ask the VA to look again when you have new evidence. | veterans
+Taxable value | What is left of your property's value after caps and exemptions. | property-taxes
+Taxing unit | Any government that can tax your property. | property-taxes
+Taxpayer impact statement | A notice that shows how a proposed budget would change the tax bill on a typical home. | open-meetings
+Unequal appraisal | When your value is higher than the value of similar property. | property-taxes
+Variance | Permission to break a zoning rule because of a hardship with the land. | permits-land
+Voter-approval rate | The highest tax rate a government can set before an election may be needed. | property-taxes
+Walking quorum | Private talks between members, one after another, that add up to a secret meeting. | open-meetings
+Whistleblower | A person who reports that an employer broke the law. | work-rights
+Work order | The form that sends a crew to fix something. | work-orders
+Writ of mandamus | A court order that tells an official to do a duty the law requires. | public-records
+Zoning | City rules about how land can be used. | permits-land

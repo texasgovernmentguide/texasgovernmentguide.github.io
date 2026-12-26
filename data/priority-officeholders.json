@@ -1,0 +1,36 @@
+{
+ "_note": "Names for the seven closer counties. 2026 names were read in each county's official canvass report. 2024 names were read on the county's own website and match the 2024 certified ballot. Format: kind or title, name, year elected, optional 'unexpired'.",
+ "karnes": {"canvass": "https://www.co.karnes.tx.us/upload/page/1033/Official%20Results%20with%20Reconciliation%2011.3.2026.pdf", "roster": "https://www.co.karnes.tx.us/page/karnes.contact", "people": [
+  ["judge","Wade J. Hedtke",2026],["clerk","Jamie Leal",2026],["district-clerk","Denise Rodriguez",2026],["treasurer","Rebecca \"Becky\" Bartosch",2026],["tax","Tammy Braudaway",2024],["sheriff","Steven Bailey",2024],["county-attorney","Jennifer R. Tapia",2024],["district-attorney","Audrey Gossett Louis",2024],
+  ["commissioner 1","David Wiatrek",2024],["commissioner 2","Tyler Witte",2026],["commissioner 3","James Rosales",2024],["commissioner 4","Robert \"Robbie\" Busselman",2026],["jp 1","Rachel V. Garcia",2026],["jp 2","Caroline Korzekwa",2026],["jp 3","Delmiro Ray Villanueva Jr.",2026],["jp 4","David Sotelo",2026]]},
+ "bee": {"canvass": "https://www.beecounty.gov/DocumentCenter/View/3505/Official-Cumulative-Results-w-Reconciliation-PDF", "roster": "https://www.beecounty.gov/m/directory", "people": [
+  ["judge","Kristofer Linney",2026],["clerk","Michele Bridge",2026],["district-clerk","Zenaida Silva",2026],["tax","Michelle Matus",2024],["sheriff","Randy Aguirre",2024],["county-attorney","Mike Knight",2024],["district-attorney","Tiffany McWilliams",2024],
+  ["commissioner 1","Michael Montez",2026,"unexpired"],["commissioner 2","Robert J. Bridge",2026],["commissioner 3","Jeffrey Sylva",2026,"unexpired"],["commissioner 4","David Cave",2026],["jp 1","Susana Salazar Contreras",2026],["jp 2","Mike Showalter",2026],["jp 3","Abel Suniga",2026],["jp 4","Gay Lynn Olivares",2026]]},
+ "atascosa": {"canvass": "https://co.atascosa.tx.us/wp-content/uploads/2026/11/261103or.pdf", "roster": "https://co.atascosa.tx.us/commissioners/", "people": [
+  ["judge","Weldon P. Cude",2026],["clerk","Theresa Carrasco",2026],["district-clerk","Margaret E. Littleton",2026],["treasurer","Laura Pawelek",2026],["tax","Loretta Holley",2024],["sheriff","Jake Guerra",2024],["county-attorney","Molly Groesbeck Solis",2024],["district-attorney","Audrey Gossett Louis",2024],
+  ["commissioner 1","Mark Gillespie",2024],["commissioner 2","Mark L. Bowen",2026],["commissioner 3","George \"Butch\" Pawelek",2024],["commissioner 4","Randy Watt",2026],["jp 1","Felix Herrera III",2026],["jp 2","Wayne S. Vaughn",2026],["jp 3","Willie Leal Jr.",2026],["jp 4","Roger Pawelek",2026]]},
+ "wilson": {"canvass": "https://www.wilsoncountytx.gov/upload/page/0101/docs/Elections/11.03.2026%20General/Official%20summary.pdf", "roster": "https://www.wilsoncountytx.gov/page/Commissioners.Court", "people": [
+  ["judge","Michael Monreal",2026],["clerk","Genevieve Martinez",2026],["district-clerk","Deborah Bryan",2026],["treasurer","Christina Mutz",2026],["tax","Dawn Polasek Barnett",2024],["sheriff","Jim Stewart",2024],["county-attorney","Theresa D. Nettles",2024],["district-attorney","Audrey Gossett Louis",2024],
+  ["commissioner 1","Gary Martin",2024],["commissioner 2","Russell A. King",2026],["commissioner 3","Jeffery Pierdolla",2024],["commissioner 4","John \"Scott\" Akin",2026],["jp 1","Jared Shaw",2026],["jp 2","Kenneth Buck Griffin",2026],["jp 3","Joel Bellinger",2026],["jp 4","Monica Lambeck Gutierrez",2026]]},
+ "goliad": {"canvass": "https://www.co.goliad.tx.us/upload/page/2545/2026/Nov032026/Canvass/OFFICIAL%20CANVASS%20Nov032026.pdf", "roster": "https://www.co.goliad.tx.us/page/goliad.Commissioners.Court", "people": [
+  ["judge","Corey Pedeville",2026],["clerk","Sylvia Valdez",2026],["treasurer","Pete Elizondo Jr.",2026],["tax","Michelle Garcia",2024],["sheriff","Roy Boyd",2024],["county-attorney","Terry Breen",0],["district-attorney","Brian Michael Cromeens",2024],
+  ["commissioner 1","Kenneth Edwards",2024],["commissioner 2","David Young",2026],["commissioner 3","Kirby Brumby",2024],["commissioner 4","Kevin Fagg",2026],["jp 1","Herman Roe",2026],["jp 2","John Creech",2026]]},
+ "live-oak": {"canvass": "https://www.co.live-oak.tx.us/upload/page/11666/Official%20Precinct%20Results-11-16-2026%2011-04-21%20AM.pdf", "roster": "https://www.co.live-oak.tx.us/", "people": [
+  ["judge","James L. Liska",2026],["clerk","Donna Bednorz VanWay",2026],["district-clerk","Sara Lindsey",2026],["treasurer","Kitley Moffatt-Wasicek",2026],["tax","Deanna Atkinson",2024],["sheriff","Larry R. Busby",2024],["county-attorney","Robert McWilliams",2024],["district-attorney","Tiffany McWilliams",2024],
+  ["commissioner 1","Richard Lee",2024,"ballot"],["commissioner 2","Randy H. Kopplin",2026],["commissioner 3","Mitchell Williams",2024,"ballot"],["commissioner 4","Lucio Morin",2026],["jp 1","Elizabeth Ellis",2026],["jp 2","Geneva Guerra Garcia",2026],["jp 3","Donnie Watkins",2026],["jp 4","Robert \"Bob\" Baker",2026]]},
+ "dewitt": {"canvass": "https://www.co.dewitt.tx.us/upload/page/0091/November%203%202026%20General/Official%20Canvassed%20Results-11-16-2026%2003-40-42%20PM.pdf", "roster": "https://www.co.dewitt.tx.us/", "people": [
+  ["judge","Ben Zimmerman",2026],["clerk","Natalie Carson",2026],["district-clerk","Esther M. Ruiz",2026],["treasurer","Desirae Poth-Garibay",2026],["tax","Ashley D. Mraz",2024],["sheriff","Carl R. Bowen",2024],["county-attorney","A. Jay Condie",2024],["district-attorney","Brian Michael Cromeens",2024],
+  ["commissioner 1","Ryan Varela",2024],["commissioner 2","Brenda Lopez",2026],["commissioner 3","James Kaiser",2024],["commissioner 4","Brian Carson",2026],["jp 1","John V. Garoni",2026],["jp 2","Blanca S. McBride",2026]]},
+ "_reported": [
+  ["harris","judge","Letitia Plummer","ABC13 Houston","https://abc13.com/live-updates/texas-midterm-elections-2026-election-day-arrives-record-breaking-turnout-during-early-voting-period/19981970/entry/20014944/"],
+  ["tarrant","judge","Alisa Simmons","Fort Worth Report","https://fortworthreport.org/2026/11/03/voters-choose-between-ohare-and-simmons-for-tarrant-county-judge-nov-3/"],
+  ["dallas","judge","Clay Jenkins","Community Impact","https://communityimpact.com/richardson/election/early-voting-results-show-clay-jenkins-damarcus-l-offord-ahead-in-dallas-county-judge-clerk-races/"],
+  ["dallas","clerk","Damarcus L. Offord","Community Impact","https://communityimpact.com/richardson/election/early-voting-results-show-clay-jenkins-damarcus-l-offord-ahead-in-dallas-county-judge-clerk-races/"],
+  ["williamson","judge","Heather Jefts","KUT","https://www.kut.org/text/politics/2026-11-03/williamson-county-tx-election-results-2026"],
+  ["williamson","tax","Eric Hanke","KUT","https://www.kut.org/text/politics/2026-11-03/williamson-county-tx-election-results-2026"],
+  ["cameron","judge","Esteban \"Steve\" Guerra","KEDT","https://www.kedt.org/2026-election-results"],
+  ["cameron","clerk","Sylvia Garza","KEDT","https://www.kedt.org/2026-election-results"],
+  ["cameron","treasurer","Jonathan Gracia","KEDT","https://www.kedt.org/2026-election-results"],
+  ["calhoun","judge","Vern Lyssy","KEDT","https://www.kedt.org/2026-election-results"]
+ ]
+}

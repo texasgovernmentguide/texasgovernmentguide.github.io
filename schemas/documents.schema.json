@@ -1,0 +1,95 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "documents",
+ "description": "Official papers we link to.",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "county",
+   "entity",
+   "type",
+   "title",
+   "url",
+   "source_page",
+   "link_seen",
+   "status",
+   "redaction"
+  ],
+  "properties": {
+   "id": {
+    "type": "string"
+   },
+   "county": {
+    "type": "string"
+   },
+   "entity": {
+    "type": "string"
+   },
+   "type": {
+    "enum": [
+     "Adopted budget",
+     "Proposed budget",
+     "Budget amendment",
+     "Budget page",
+     "Audit",
+     "Tax rate",
+     "Taxpayer impact",
+     "Treasurer reports",
+     "Check register",
+     "Financial statement",
+     "Bids",
+     "Bid result",
+     "Policy",
+     "Agendas and minutes",
+     "Ordinance",
+     "Resolution",
+     "Contract",
+     "Records response",
+     "Correspondence",
+     "Court document",
+     "Election document"
+    ]
+   },
+   "title": {
+    "type": "string"
+   },
+   "year": {
+    "type": "string",
+    "pattern": "^(\\d{4})?$"
+   },
+   "url": {
+    "type": "string",
+    "pattern": "^https?://"
+   },
+   "source_page": {
+    "type": "string",
+    "pattern": "^https?://"
+   },
+   "link_seen": {
+    "type": "string",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   },
+   "status": {
+    "enum": [
+     "listed",
+     "reviewed",
+     "archived"
+    ]
+   },
+   "sha256": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "redaction": {
+    "type": "string"
+   },
+   "investigations": {
+    "type": "array"
+   }
+  }
+ }
+}

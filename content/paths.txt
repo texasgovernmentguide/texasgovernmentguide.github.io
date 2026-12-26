@@ -1,0 +1,143 @@
+slug: local-government
+title: Understanding your local government
+sum: Find out which governments you live under and who can fix a problem.
+goal: By the end, you can name every government that taxes your home and pick the right one for five common problems.
+time: About 45 minutes
+domain: A
+lesson: Learn why there are so many | how-government-works.html#why-are-there-so-many-governments | Texas gives each government its own job. Read this first so the rest makes sense.
+lesson: Tell a county from a city | how-government-works.html#what-can-a-county-do | Notice what the county cannot do. Most wrong turns start here.
+lesson: Learn who decides and who carries it out | who-runs-what.html#who-is-in-charge-the-mayor-or-the-city-manager | A council makes policy as a group. A manager or an elected officer runs the work.
+lesson: Meet the small districts on your tax bill | how-government-works.html#what-is-a-special-district | These boards get less attention, but many of them can tax you.
+practice: Map your own governments
+do: Find your county on our [county pages](/texas/) and open the list of taxing governments. | Get out your last property tax bill, or look up your address on the state tax site. | Write down each government on the bill, what it does and who runs it. | Mark one that you had never heard of. Find its next meeting date.
+done: Your list matches the lines on the tax bill, and you have a meeting date for at least one board.
+example: A family near Falls City pays the county, a school district, a hospital district, a river authority and a groundwater district. The school district crosses into Wilson County, so some of its voters live there.
+q: A pothole is on a road marked FM 81, inside a city. Who fixes it? | The city | The county | *The state | FM roads belong to the state, even inside a town. Report it to TxDOT.
+q: One city council member tells a clerk to waive your fee. Does the clerk have to do it? | Yes, council members run the city | *No, one member cannot give that order alone | A council acts as a group at a posted meeting. One member has no power to order staff.
+q: Who decides what your house is worth for taxes? | The city council | The county tax office | *The appraisal district | The appraisal district sets the value. Each government then sets its own rate.
+=====
+slug: your-rights
+title: Understanding your rights in Texas
+sum: Learn the basic rights that apply when you deal with police, a court, a school or a city office.
+goal: By the end, you can say what an official can ask of you in four common settings and what to do if they go too far.
+time: About an hour
+domain: B
+lesson: Know what you can say and film | free-speech.html#what-does-the-first-amendment-stop-the-city-from-doing | The First Amendment limits the government. It does not cover a private boss or a store.
+lesson: Practice a traffic stop | police-encounters.html#what-should-i-do-when-i-am-pulled-over | Read it out loud with someone in your family.
+lesson: Learn what notice means | code-enforcement.html#i-got-a-notice-what-should-i-do-first | Before the government fines you or takes something, it usually owes you notice and a chance to respond.
+lesson: Ask for equal access | disability-rights.html#how-do-i-ask-for-an-accommodation | You do not need a form or a lawyer to ask.
+practice: Write your two-sentence script
+do: Pick one setting: a traffic stop, a code inspection, a school meeting or a front counter. | Write one sentence that asks for what you need. | Write one sentence that says no politely. | Say both out loud three times.
+done: You can say both sentences without reading them, and neither one insults or threatens anyone.
+example: For an inspector at the gate: "Please show me your ID and tell me which ordinance this is about. I do not agree to an inspection today, but I will call your office to set a time."
+q: An officer asks to search your car. You have done nothing wrong. What can you do? | You have to agree | *You can say no | Drive away | You can say no clearly and calmly. If they search anyway, do not resist. Raise it in court.
+q: A store manager deletes your comment on the store's Facebook page. Is that a First Amendment violation? | Yes | *No | The First Amendment limits the government. A private store can run its own page.
+q: You get a code notice with a date on it. What is the best first step? | Wait for the ticket | *Call and ask for the photos, the rule and more time if you need it | Pay a fine right away | A notice is not a ticket yet. This is the best time to work something out.
+=====
+slug: public-information
+title: Requesting public information
+sum: Write a request that gets results and keep it moving when an office stalls.
+goal: By the end, you can write a request for named records, count the deadline and choose the right next step.
+time: About an hour
+domain: B
+lesson: Learn what counts as a record | public-records.html#what-counts-as-a-public-record | Texts and emails can count, even on a private phone.
+lesson: Word it so they can find it | public-records.html#how-do-i-word-it-so-i-get-what-i-need | Compare the weak and strong requests in the table.
+lesson: Count the days | public-records.html#how-do-i-count-ten-business-days | Then check your work with the [deadline calculator](/tools/deadline-calculator/).
+lesson: Know what to do on day eleven | public-records.html#nobody-answered-what-do-i-do-now | The state complaint is free.
+practice: Turn a question into a request
+do: Write a question you have about local spending, such as "Why did the fire truck cost so much?" | List three records that would hold the answer. | Add a date range and the name of a department. | Paste it into the [request builder](/tools/records-request/) and read the letter. | Decide if you want to send it.
+done: A stranger could read your request and know exactly which files to pull.
+example: The question "Who is getting paid to mow the parks?" becomes "The mowing contract in effect on January 1, 2026, all bids received for it, and all invoices paid since that date."
+q: Which request is better? | "Everything about the water plant" | *"All inspection reports for the water plant, January 1 to June 30, 2026" | "Why is the water bad?" | Name the record and the dates. A question does not name a record.
+q: A city gets your request on a Monday with no holidays that month. When is the tenth business day? | Wednesday of the next week | *Monday two weeks later | Friday of the next week | Start with the first business day after they got it. Ten business days later is the Monday two weeks out.
+q: They say your texts request is no good because the phone is private. Are they right? | Yes | *No, if the texts are about public business | The law looks at what the message is about. It does not matter who owns the phone.
+=====
+slug: property-tax
+title: Understanding property taxes
+sum: Read your bill, check for exemptions and decide if a protest makes sense.
+goal: By the end, you can explain why your bill changed and gather what you need for a protest.
+time: About an hour
+domain: E
+lesson: Learn the three values | property-taxes.html#what-is-the-difference-between-market-appraised-and-taxable-value | Market, appraised and taxable value are not the same number.
+lesson: Check your exemptions | exemptions.html#what-exemptions-am-i-missing | Many people miss one. Late filing can still help.
+lesson: See how a protest works | property-taxes.html#how-do-i-protest-my-value | It is free, and you do not need a lawyer.
+lesson: Find out who sets the rate | property-taxes.html#who-decides-the-rate-and-how-do-i-influence-it | You protest the value in spring. You speak on the rate in late summer.
+practice: Compare five homes
+do: Look up your home on your appraisal district's website. | Find five homes like yours in size, age and area. | Divide each value by its square feet. | Use the [comparison sheet](/tools/worksheets/#comparable-values) to find the middle number. | Decide if your home is above or below it.
+done: You have six numbers in the last column, and you can say in one sentence if a protest is worth your time.
+example: Homes nearby are appraised at $92, $95, $97, $101 and $104 per square foot. The middle is $97. Your home is at $118. That gap is a good reason to protest for unequal value.
+q: Your value went up 25 percent, but you have had a homestead exemption for years. How much can your appraised value rise this year if you did not add on? | 25 percent | *10 percent | It cannot rise | A homestead's appraised value can go up only 10 percent a year, plus the value of anything new you built.
+q: You think the tax rate is too high. Where do you go? | The appraisal review board | *The meeting where the board votes on the rate | The county tax office | The review board hears value protests only. Each government votes on its own rate.
+q: The deadline to protest is usually when? | January 31 | April 1 | *May 15, or 30 days after your notice, whichever is later | Mark both dates, because the later one controls.
+=====
+slug: public-meetings
+title: Taking part in public meetings
+sum: Read an agenda, speak in three minutes and follow up on a vote.
+goal: By the end, you can give a three-minute comment with a clear request and find out how each member voted.
+time: About an hour, plus one meeting
+domain: F
+lesson: Read an agenda | open-meetings.html#what-does-the-agenda-have-to-tell-me | Circle the words that tell you what they might vote on.
+lesson: Know your right to speak | open-meetings.html#do-i-have-a-right-to-speak | You can speak on an agenda item before the vote.
+lesson: Plan your three minutes | open-meetings.html#how-do-i-use-three-minutes-well | Start with what you want.
+lesson: Learn why they may not answer you | open-meetings.html#why-do-they-just-stare-at-me-when-i-ask-a-question | The law limits what they can say about items that are not on the agenda.
+practice: The one-ask comment
+do: Pick a real item from the next agenda. | Write one sentence that says what you want them to do. | Add two facts and the page each one is on. | End by asking again. | Time it with the [comment timer](/tools/comment-timer/).
+done: Your comment fits the time limit, and someone who hears it can repeat what you asked for.
+example: "My name is Ana Ruiz, and I live on Elm Street. Please vote no on item 6. Page 12 says the new fee is $18 a month. Page 14 says the fund ended last year with $90,000 left over. Please vote no on item 6 and look at that money first."
+q: The board says you cannot speak because you plan to criticize the manager. Is that allowed? | Yes | *No | The law bars a board from stopping public criticism of its acts, policies and services. It can limit your time.
+q: You ask about something that is not on the agenda. What can they do? | Debate it and vote | *State a fact, read a policy or offer to put it on a later agenda | They cannot decide something the public was not told about.
+q: Where do you find out how each member voted? | The newspaper only | *The minutes or the recording | You cannot find out | Minutes have to show each vote. They are public records.
+=====
+slug: read-a-budget
+title: Reading a government budget
+sum: Find the four papers that show where the money went and ask one good question about them.
+goal: By the end, you can compare what a government planned to spend with what it spent and ask about the biggest gap.
+time: About 90 minutes
+domain: E
+lesson: Know the four papers | follow-the-money.html#where-do-i-start | The budget, the year-end report, the audit and the check register each show something different.
+lesson: Tell one fund from another | follow-the-money.html#what-are-these-different-funds | A government can have plenty in one fund and very little in another.
+lesson: Read an audit in ten minutes | follow-the-money.html#how-do-i-read-an-audit-in-ten-minutes | Start with the opinion letter, then the findings.
+lesson: Compare fairly | follow-the-money.html#how-do-i-compare-my-town-with-others | Towns differ in size and in what they have to pay for.
+practice: Find the biggest gap
+do: Open a budget from the [document library](/library/) or your own city. | Pick one department. Write down what it planned to spend. | Find what it spent in the year-end report or the audit. | Subtract one from the other. Divide by the plan to get a percent. | Write one neutral question about the biggest gap you find.
+done: You have a percent and a question that does not accuse anyone.
+example: Streets planned $400,000 and spent $520,000. That is $120,000 over, or 30 percent. A neutral question is, "What caused street costs to go over the budget, and did the council approve the change before or after?"
+q: The auditor's opinion is "unmodified." What does that mean? | The auditor found fraud | *The financial statements look right to the auditor | No audit was done | "Unmodified" is the clean result. Still read the findings.
+q: The water fund moves $300,000 to the general fund each year. What should you ask? | Nothing, because all the money is the city's | *What the transfer pays for and who approved it | Who stole it | It can be legal. The question is what water customers are paying for.
+q: City A spends $600 per person and City B spends $900. What can you say? | City B wastes money | *You need to know what each city pays for first | City A is better run | One city may run an airport or an ambulance service. Compare the same kind of cost in the same year.
+=====
+slug: complaints
+title: Making a complaint that gets an answer
+sum: Write one page of facts, send it to the right person and move it up a step on time.
+goal: By the end, you can write a one-page complaint and plan the next two steps before you send the first one.
+time: About an hour
+domain: C
+lesson: Pick the right office | escalate.html#which-state-agency-should-i-call | The [problem finder](/get-help/find/) can help you choose.
+lesson: Write one page | escalate.html#how-do-i-write-a-complaint-that-works | Facts first, then what you want.
+lesson: Learn the steps | escalate.html#what-is-the-ladder | Most offices will send you back if you skip one.
+lesson: Watch the clock | escalate.html#which-deadlines-will-end-my-case-if-i-miss-them | Some deadlines keep running while you wait for an answer.
+practice: Plan three steps
+do: Write what happened in three sentences with dates. | Write the one thing you want. | Name the person who gets it first, second and third. | Put a date next to each step, ten business days apart. | Check the deadline table and circle any date that comes first.
+done: You have one page, three names and three dates, and none of them falls after a legal deadline.
+example: Step one is the water billing clerk on March 3. Step two is the city manager on March 17. Step three is the council meeting on April 7. The shutoff date is March 20, so the call to the manager moves up to March 10.
+q: Which sentence belongs in a complaint? | "Your staff are lazy and corrupt." | *"I called on March 3 and March 10, and no one called back." | "Everyone knows this office is a mess." | Dates and facts are hard to ignore. Insults give them a reason to stop reading.
+q: You are told no at the counter. What should you ask for? | The clerk's home address | *The decision in writing, with the rule they used and how to appeal | A refund | It is easier to appeal a decision when you have it in writing.
+q: The city is still looking into your ADA complaint. Does the 180-day federal deadline stop? | Yes | *No | The days keep running. File the federal complaint before the time runs out.
+=====
+slug: evidence
+title: Checking claims and evidence
+sum: Tell a fact from a claim and be fair to the people involved.
+goal: By the end, you can test a claim about local government and say how sure you are and why.
+time: About an hour
+domain: H
+lesson: Tell facts from allegations | check-a-claim.html#how-do-i-tell-a-fact-from-an-allegation | Use the table as a model.
+lesson: Look up the law yourself | check-a-claim.html#how-do-i-look-up-a-texas-law | It takes about two minutes once you know the code and section.
+lesson: Rank your evidence | investigate.html#what-counts-as-evidence | A record made at the time is stronger than a memory.
+lesson: Watch for false causes | check-a-claim.html#one-thing-happened-after-another-did-the-first-one-cause-the-second | Two events can be close in time and not be linked.
+practice: Rate three claims
+do: Pick three claims about local government from a meeting or a post. | For each one, write what record would prove it. | Look for that record or note that you could not find it. | Label each claim: shown by a record, disputed, or not known yet. | Write the best reason someone might disagree with you.
+done: Each claim has a label and a record, and you wrote at least one fair point for the other side.
+example: "The council gave itself a raise." The minutes from August 12 show a 4 to 1 vote on council pay, so the record shows it. A fair point for the other side is that the pay had not changed in 11 years.
+q: Which is the strongest evidence that a meeting was not posted on time? | A neighbor says she did not see it | *A dated photo of the empty notice board and the city's own posting record | A Facebook comment | A record made at the time is best. Two separate sources are even better.
+q: A company gave to a campaign in March and won a contract in May. What have you shown? | A bribe | *A reason to look at the bid file | Nothing at all | It is worth a question. It does not prove one caused the other.
+q: You find out part of your post was wrong. What should you do? | Delete it and say nothing | *Correct it in the same place | Wait to see if anyone notices | People who saw the mistake should be able to see the fix.

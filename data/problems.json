@@ -1,0 +1,2208 @@
+{
+ "problems": [
+  {
+   "id": "taxes",
+   "l": "My property taxes went up",
+   "to": "tax1",
+   "k": "property tax bill appraisal value higher"
+  },
+  {
+   "id": "road",
+   "l": "A road, ditch or streetlight needs repair",
+   "to": "road1",
+   "k": "pothole street drainage flood sign light"
+  },
+  {
+   "id": "water",
+   "l": "My water bill looks wrong, or they may shut me off",
+   "to": "water1",
+   "k": "utility leak meter disconnect sewer"
+  },
+  {
+   "id": "records",
+   "l": "They will not give me public records",
+   "to": "rec1",
+   "k": "open records tpia foia request ignored denied"
+  },
+  {
+   "id": "meeting",
+   "l": "I want to speak at a public meeting",
+   "to": "meet1",
+   "k": "council commissioners court comment agenda"
+  },
+  {
+   "id": "rights",
+   "l": "I think my rights were violated",
+   "to": "rt1",
+   "k": "police discrimination ada disability speech arrest"
+  },
+  {
+   "id": "veteran",
+   "l": "I need help with veteran benefits",
+   "to": "vet1",
+   "k": "va claim disability dd214"
+  },
+  {
+   "id": "bills",
+   "l": "I need help with food, rent or medical bills",
+   "to": "ben1",
+   "k": "snap medicaid assistance hospital utility food stamps"
+  },
+  {
+   "id": "spending",
+   "l": "I want to know how they spent public money",
+   "to": "mon1",
+   "k": "budget audit contract expenditure salary"
+  },
+  {
+   "id": "misconduct",
+   "l": "I want to report suspected misconduct",
+   "to": "mis1",
+   "k": "corruption bribe theft ethics nepotism conflict"
+  },
+  {
+   "id": "notice",
+   "l": "I got a notice about my property",
+   "to": "not1",
+   "k": "code violation junk car condemn zoning permit lien"
+  },
+  {
+   "id": "vote",
+   "l": "I want to vote or run for office",
+   "to": "vote1",
+   "k": "election register candidate ballot"
+  },
+  {
+   "id": "storm",
+   "l": "A storm or fire damaged my home",
+   "to": "r-storm",
+   "k": "fema disaster flood hurricane"
+  },
+  {
+   "id": "smell",
+   "l": "I smell gas, or something was spilled",
+   "to": "smell1",
+   "k": "oil h2s odor pollution flare dumping"
+  },
+  {
+   "id": "dog",
+   "l": "I have a problem with an animal",
+   "to": "dog1",
+   "k": "dog bite stray cattle bark shelter"
+  },
+  {
+   "id": "unsure",
+   "l": "I do not know which office to call",
+   "to": "uns1",
+   "k": "who handles jurisdiction"
+  }
+ ],
+ "steps": {
+  "tax1": {
+   "q": "What changed on your bill?",
+   "o": [
+    {
+     "l": "The value of my home went up",
+     "to": "r-value"
+    },
+    {
+     "l": "The tax rate went up",
+     "to": "r-rate"
+    },
+    {
+     "l": "I lost an exemption, or never had one",
+     "to": "r-exempt"
+    },
+    {
+     "l": "I cannot pay it",
+     "to": "r-paytax"
+    },
+    {
+     "l": "I am not sure",
+     "to": "r-taxread"
+    }
+   ]
+  },
+  "road1": {
+   "q": "Who owns the road?",
+   "o": [
+    {
+     "l": "It is a street inside a city",
+     "to": "r-street"
+    },
+    {
+     "l": "It has a county road (CR) sign",
+     "to": "r-cr"
+    },
+    {
+     "l": "It has an FM, SH, US or Loop sign",
+     "to": "r-txdot"
+    },
+    {
+     "l": "I reported it and nothing happened",
+     "to": "r-stalled"
+    },
+    {
+     "l": "It damaged my car or my house",
+     "to": "r-claim"
+    },
+    {
+     "l": "I do not know",
+     "to": "r-whoroad"
+    }
+   ]
+  },
+  "water1": {
+   "q": "What is happening?",
+   "o": [
+    {
+     "l": "The bill is too high",
+     "to": "r-bill"
+    },
+    {
+     "l": "I got a shutoff notice",
+     "to": "r-shutoff"
+    },
+    {
+     "l": "The water is brown or smells bad",
+     "to": "r-badwater"
+    },
+    {
+     "l": "Sewage is coming up",
+     "to": "r-sewage"
+    }
+   ]
+  },
+  "rec1": {
+   "q": "Where does your request stand?",
+   "o": [
+    {
+     "l": "I have not sent one yet",
+     "to": "r-newreq"
+    },
+    {
+     "l": "They never answered",
+     "to": "r-noanswer"
+    },
+    {
+     "l": "They want too much money",
+     "to": "r-overcharge"
+    },
+    {
+     "l": "They sent it to the Attorney General",
+     "to": "r-agruling"
+    },
+    {
+     "l": "They asked me to clarify",
+     "to": "r-clarify"
+    }
+   ]
+  },
+  "meet1": {
+   "q": "What do you want to do?",
+   "o": [
+    {
+     "l": "Speak on something already on the agenda",
+     "to": "r-speak"
+    },
+    {
+     "l": "Get something put on the agenda",
+     "to": "r-agenda"
+    },
+    {
+     "l": "Report a meeting that broke the rules",
+     "to": "r-badmeeting"
+    }
+   ]
+  },
+  "rt1": {
+   "q": "Which one fits best?",
+   "o": [
+    {
+     "l": "By a police officer or deputy",
+     "to": "r-police"
+    },
+    {
+     "l": "I was turned away because of a disability",
+     "to": "r-ada"
+    },
+    {
+     "l": "I was punished for speaking up",
+     "to": "r-retal"
+    },
+    {
+     "l": "At work",
+     "to": "r-work"
+    },
+    {
+     "l": "By a landlord",
+     "to": "r-land"
+    },
+    {
+     "l": "By a school",
+     "to": "r-school"
+    },
+    {
+     "l": "I need an interpreter",
+     "to": "r-lang"
+    }
+   ]
+  },
+  "vet1": {
+   "q": "What do you need?",
+   "o": [
+    {
+     "l": "File a first claim",
+     "to": "r-vafile"
+    },
+    {
+     "l": "Appeal a denial or a low rating",
+     "to": "r-vaappeal"
+    },
+    {
+     "l": "Lower my property taxes",
+     "to": "r-vatax"
+    },
+    {
+     "l": "Get my records or plan a funeral",
+     "to": "r-dd214"
+    }
+   ]
+  },
+  "ben1": {
+   "q": "What do you need most?",
+   "o": [
+    {
+     "l": "Food or medical coverage",
+     "to": "r-snap"
+    },
+    {
+     "l": "Rent or utilities",
+     "to": "r-rent"
+    },
+    {
+     "l": "A hospital bill I cannot pay",
+     "to": "r-hosp"
+    },
+    {
+     "l": "They denied me or cut me off",
+     "to": "r-denied"
+    }
+   ]
+  },
+  "mon1": {
+   "q": "What are you looking for?",
+   "o": [
+    {
+     "l": "The budget or an audit",
+     "to": "r-budget"
+    },
+    {
+     "l": "One payment or contract",
+     "to": "r-contract"
+    },
+    {
+     "l": "Pay and travel",
+     "to": "r-pay"
+    },
+    {
+     "l": "A deal with a company",
+     "to": "r-edc"
+    }
+   ]
+  },
+  "mis1": {
+   "q": "What did you see?",
+   "o": [
+    {
+     "l": "Someone was rude or would not help",
+     "to": "r-rude"
+    },
+    {
+     "l": "A vote or contract that helped a relative or business",
+     "to": "r-conflict"
+    },
+    {
+     "l": "Public money or equipment used for private gain",
+     "to": "r-theft"
+    },
+    {
+     "l": "A hidden campaign donation",
+     "to": "r-campaign"
+    },
+    {
+     "l": "I work there and I am afraid",
+     "to": "r-whistle"
+    }
+   ]
+  },
+  "not1": {
+   "q": "What does it say?",
+   "o": [
+    {
+     "l": "Tall grass, trash or a junk car",
+     "to": "r-code"
+    },
+    {
+     "l": "They want to tear down a building",
+     "to": "r-demo"
+    },
+    {
+     "l": "A zoning change near me",
+     "to": "r-zone"
+    },
+    {
+     "l": "They want to take my land",
+     "to": "r-condemn"
+    }
+   ]
+  },
+  "vote1": {
+   "q": "What do you want to do?",
+   "o": [
+    {
+     "l": "Register or check my registration",
+     "to": "r-register"
+    },
+    {
+     "l": "Vote by mail or get help voting",
+     "to": "r-help-vote"
+    },
+    {
+     "l": "Run for a local office",
+     "to": "r-run"
+    }
+   ]
+  },
+  "smell1": {
+   "q": "What is it?",
+   "o": [
+    {
+     "l": "Gas, rotten eggs or a leak right now",
+     "to": "r-gas"
+    },
+    {
+     "l": "Smoke, dust or a chemical smell",
+     "to": "r-air"
+    },
+    {
+     "l": "A spill or old oil well",
+     "to": "r-well"
+    },
+    {
+     "l": "Trash or tires dumped on a road",
+     "to": "r-dump"
+    }
+   ]
+  },
+  "dog1": {
+   "q": "What happened?",
+   "o": [
+    {
+     "l": "A dog bit someone",
+     "to": "r-bite"
+    },
+    {
+     "l": "A stray or a barking dog",
+     "to": "r-stray"
+    },
+    {
+     "l": "Cattle or horses are loose",
+     "to": "r-cattle"
+    }
+   ]
+  },
+  "uns1": {
+   "q": "Where is the problem?",
+   "o": [
+    {
+     "l": "On a street, in a park or at city hall",
+     "to": "r-street"
+    },
+    {
+     "l": "Outside city limits",
+     "to": "uns2"
+    },
+    {
+     "l": "In a school",
+     "to": "r-school"
+    },
+    {
+     "l": "With a state benefit or license",
+     "to": "r-state"
+    },
+    {
+     "l": "With a federal benefit, such as the VA or Social Security",
+     "to": "r-fed"
+    }
+   ]
+  },
+  "uns2": {
+   "q": "What is it about?",
+   "o": [
+    {
+     "l": "A county road",
+     "to": "r-cr"
+    },
+    {
+     "l": "Septic, flood zones or building",
+     "to": "r-permits"
+    },
+    {
+     "l": "Crime or loose animals",
+     "to": "r-cattle"
+    },
+    {
+     "l": "Deeds, wills or birth records",
+     "to": "r-clerk"
+    }
+   ]
+  }
+ },
+ "results": {
+  "r-value": {
+   "t": "You can protest the value",
+   "x": "The appraisal district sets the value of your home. You have the right to protest it every year, and it is free.",
+   "who": "The appraisal district in the county where the home is",
+   "office": "appraisal",
+   "level": "County",
+   "rights": "You can see the evidence the district will use. It has to be ready at least 14 days before your hearing.",
+   "first": "File a notice of protest. Check both reasons: the value is too high, and it is unequal to similar homes.",
+   "bring": [
+    "Your notice of value",
+    "Photos of problems with the house",
+    "Values of five to ten similar homes"
+   ],
+   "due": "May 15, or 30 days after your notice was delivered, whichever is later.",
+   "alt": "If you missed the date, you may still have a few ways to act.",
+   "up": "You have 60 days to appeal the review board to arbitration or district court.",
+   "letter": "protest-evidence",
+   "links": [
+    [
+     "Protest your value",
+     "property-taxes.html#how-do-i-protest-my-value"
+    ],
+    [
+     "I missed the deadline",
+     "property-taxes.html#i-missed-the-deadline-is-it-too-late"
+    ]
+   ]
+  },
+  "r-rate": {
+   "t": "You can speak before they set the rate",
+   "x": "The city, the county, the school district and special districts each vote on a rate. The appraisal district does not.",
+   "who": "Each taxing unit listed on your bill",
+   "office": "judge",
+   "level": "City, county, school or district",
+   "rights": "You can speak on the rate before the board votes.",
+   "first": "Find the hearing dates for your address on the state property tax site.",
+   "bring": [
+    "Last year's bill",
+    "This year's bill",
+    "The proposed rate and the no-new-revenue rate"
+   ],
+   "due": "Most votes are in August and September.",
+   "alt": "Some petitions can force a vote on tax breaks for older homeowners.",
+   "up": "Vote in the next election for that board.",
+   "letter": "agenda-item",
+   "links": [
+    [
+     "Who sets the rate",
+     "property-taxes.html#who-decides-the-rate-and-how-do-i-influence-it"
+    ],
+    [
+     "Compare two tax rates",
+     "/tools/tax-rate-comparison/"
+    ]
+   ]
+  },
+  "r-exempt": {
+   "t": "You may be missing an exemption",
+   "x": "A homestead exemption takes $140,000 off the value of your home for school taxes. You have to apply for it.",
+   "who": "The appraisal district",
+   "office": "appraisal",
+   "level": "County",
+   "rights": "If you live in the home and own it, you can apply. Some heirs can too, even without a deed in their name.",
+   "first": "Use the exemption screener, then file the form with the appraisal district.",
+   "bring": [
+    "A driver's license with the home's address",
+    "A death certificate if the home was passed down",
+    "A VA letter if you are a disabled veteran"
+   ],
+   "due": "April 30 is the regular deadline. Late filing goes back two years for a homestead and five for a disabled veteran.",
+   "alt": "Ask about payment plans while you wait.",
+   "up": "If they deny you, protest within 30 days.",
+   "letter": "",
+   "links": [
+    [
+     "What exemptions am I missing?",
+     "exemptions.html#what-exemptions-am-i-missing"
+    ],
+    [
+     "Exemption screener",
+     "/tools/exemption-screener/"
+    ]
+   ]
+  },
+  "r-paytax": {
+   "t": "Ask for a payment plan before the deadline",
+   "x": "People with a homestead exemption have a right to a payment agreement. People who are 65 or older or disabled can put off the tax on their home.",
+   "who": "The county tax office",
+   "office": "tax",
+   "level": "County",
+   "rights": "If you are 65 or older, disabled or a disabled veteran, you can ask to pay in four parts.",
+   "first": "Call the tax office and ask for a payment agreement in writing.",
+   "bring": [
+    "Your tax bill",
+    "Proof of age or disability"
+   ],
+   "due": "January 31 is the last day to pay without a penalty. In 2027 it moves to Monday, February 1.",
+   "alt": "Think hard before you sign with a property tax lender.",
+   "up": "Call legal aid if you are served with a tax lawsuit.",
+   "letter": "",
+   "links": [
+    [
+     "I can't pay the bill",
+     "property-taxes.html#i-cant-pay-the-bill"
+    ],
+    [
+     "Can they take my house?",
+     "property-taxes.html#can-they-take-my-house"
+    ]
+   ]
+  },
+  "r-taxread": {
+   "t": "Compare this year's bill with last year's",
+   "x": "Look at three things in order: the taxable value, each rate and the exemptions. One of them changed.",
+   "who": "The county tax office can explain the bill",
+   "office": "tax",
+   "level": "County",
+   "rights": "Tax records are public, and you can ask for a line by line explanation.",
+   "first": "Put the two bills side by side and circle what changed.",
+   "bring": [
+    "This year's bill",
+    "Last year's bill"
+   ],
+   "due": "None for asking. January 31 to pay.",
+   "alt": "Use the tax rate comparison tool.",
+   "up": "Come back and choose the reason you found.",
+   "letter": "",
+   "links": [
+    [
+     "Why did my property taxes go up?",
+     "property-taxes.html#why-did-my-property-taxes-go-up"
+    ],
+    [
+     "Compare two tax rates",
+     "/tools/tax-rate-comparison/"
+    ]
+   ]
+  },
+  "r-street": {
+   "t": "Report it to city public works",
+   "x": "Most streets with a name inside city limits belong to the city.",
+   "who": "City hall, public works",
+   "office": "city",
+   "level": "City",
+   "rights": "You can ask for the work order records. They are public.",
+   "first": "Send the exact place, the size and a photo. Ask for the service request number.",
+   "bring": [
+    "The address or cross streets",
+    "A photo",
+    "The date you saw it"
+   ],
+   "due": "Check back after five business days.",
+   "alt": "If it is dangerous, call police dispatch now.",
+   "up": "Go to the public works director, the city manager and then the council.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Report something so it gets logged",
+     "work-orders.html#how-do-i-report-something-so-it-gets-logged"
+    ],
+    [
+     "Track it",
+     "work-orders.html#i-have-a-number-how-do-i-track-it"
+    ]
+   ]
+  },
+  "r-cr": {
+   "t": "Report it to the county",
+   "x": "The county maintains county roads. Each commissioner looks after the roads in one part of the county.",
+   "who": "The county road and bridge office, or your commissioner",
+   "office": "roads",
+   "level": "County",
+   "rights": "You can ask for the work order records. They are public.",
+   "first": "Call the road office. Then send the same facts in writing.",
+   "bring": [
+    "The road number and nearest landmark",
+    "A photo",
+    "The date you saw it"
+   ],
+   "due": "Check back after five business days.",
+   "alt": "If trucks are tearing it up, send the company names and USDOT numbers too.",
+   "up": "Speak at commissioners court.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Who owns this road?",
+     "work-orders.html#who-owns-this-road"
+    ],
+    [
+     "Oilfield trucks and roads",
+     "work-orders.html#the-road-is-wrecked-by-oilfield-trucks-who-pays"
+    ]
+   ]
+  },
+  "r-txdot": {
+   "t": "Report it to TxDOT",
+   "x": "The state owns these roads, even inside a town.",
+   "who": "Texas Department of Transportation, (800) 558-9368",
+   "office": "",
+   "level": "State",
+   "rights": "You can ask TxDOT for its records on the road.",
+   "first": "Call or use the TxDOT form. Give the highway number and the nearest mile marker.",
+   "bring": [
+    "The highway number",
+    "The nearest cross road",
+    "A photo"
+   ],
+   "due": "Check back after five business days.",
+   "alt": "The city may handle signals or sidewalks on the same road.",
+   "up": "Ask your state representative to help.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Who owns this road?",
+     "work-orders.html#who-owns-this-road"
+    ],
+    [
+     "TxDOT form",
+     "https://www.txdot.gov/about/contact-us/ask-a-general-question.html"
+    ]
+   ]
+  },
+  "r-stalled": {
+   "t": "Ask for the work order record",
+   "x": "If you have a number, ask for its status. If you do not, your report may never have been logged.",
+   "who": "The same office you reported it to",
+   "office": "city",
+   "level": "City or county",
+   "rights": "Work orders are public records.",
+   "first": "Send the letter that asks them to reopen it or give you a date.",
+   "bring": [
+    "Your request number",
+    "A new photo with today's date",
+    "The dates of each call"
+   ],
+   "due": "Give them ten business days.",
+   "alt": "Ask a council member or commissioner to put it on an agenda.",
+   "up": "Move up one step at a time, in writing.",
+   "letter": "reopen",
+   "links": [
+    [
+     "They closed it, but it isn't fixed",
+     "work-orders.html#they-closed-it-but-it-isnt-fixed"
+    ],
+    [
+     "The ladder",
+     "escalate.html#what-is-the-ladder"
+    ]
+   ]
+  },
+  "r-claim": {
+   "t": "Send a notice of claim right away",
+   "x": "You can ask a government to pay for some kinds of damage. State law is strict about the notice and the deadline.",
+   "who": "The city or county that owns the road or vehicle",
+   "office": "judge",
+   "level": "City, county or state",
+   "rights": "A notice has to say what happened, when, where and what it cost you.",
+   "first": "Send the notice of claim by certified mail.",
+   "bring": [
+    "Photos",
+    "Repair estimates",
+    "The police report, if there is one"
+   ],
+   "due": "Six months. Some cities give you less.",
+   "alt": "Tell your own insurance company too.",
+   "up": "Talk to a lawyer if anyone was hurt.",
+   "letter": "claim",
+   "links": [
+    [
+     "Damage from a road, sewer or city truck",
+     "work-orders.html#my-car-or-house-was-damaged-by-a-bad-road-a-sewer-backup-or-a-city-truck"
+    ]
+   ]
+  },
+  "r-whoroad": {
+   "t": "Look at the sign, then ask",
+   "x": "FM, SH, US and Loop signs mean the state. CR signs mean the county. A named street in town is usually the city's.",
+   "who": "The city secretary or the county road office can tell you",
+   "office": "roads",
+   "level": "City, county or state",
+   "rights": "The vote that accepted a road is a public record.",
+   "first": "Call the county road office and give them the location.",
+   "bring": [
+    "The location",
+    "A photo of the nearest sign"
+   ],
+   "due": "None",
+   "alt": "A private road belongs to the owners along it.",
+   "up": "Ask for the plat or the vote that accepted the road.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Who owns this road?",
+     "work-orders.html#who-owns-this-road"
+    ]
+   ]
+  },
+  "r-bill": {
+   "t": "Test for a leak, then dispute the bill",
+   "x": "Turn off all the water and watch the meter for ten minutes. If it moves, you have a leak.",
+   "who": "Utility billing at the city or water company",
+   "office": "city",
+   "level": "City or utility",
+   "rights": "You have a right to see your own account records.",
+   "first": "Send a written dispute before the due date. Pay the part you agree with.",
+   "bring": [
+    "Your last few bills",
+    "A photo of the meter",
+    "Plumber receipts"
+   ],
+   "due": "The due date on the bill.",
+   "alt": "Ask for a leak adjustment.",
+   "up": "Ask for a hearing, then go to the council.",
+   "letter": "water-bill",
+   "links": [
+    [
+     "Why is my bill so high?",
+     "utilities.html#why-is-my-bill-so-high"
+    ],
+    [
+     "How do I dispute it?",
+     "utilities.html#how-do-i-dispute-it"
+    ]
+   ]
+  },
+  "r-shutoff": {
+   "t": "Ask for a hearing and a payment plan today",
+   "x": "The city has to give you notice and a chance to dispute the bill before it shuts off your water.",
+   "who": "Utility billing",
+   "office": "city",
+   "level": "City or utility",
+   "rights": "You have a right to notice and a chance to be heard.",
+   "first": "Call before the date on the notice, then send it in writing. Say so if someone at home is sick or there is a baby.",
+   "bring": [
+    "The shutoff notice",
+    "What you can pay now"
+   ],
+   "due": "The date on the notice.",
+   "alt": "Dial 211 and ask who helps with water bills.",
+   "up": "Call the city manager and legal aid.",
+   "letter": "water-bill",
+   "links": [
+    [
+     "Can the city shut off my water?",
+     "utilities.html#can-the-city-shut-off-my-water"
+    ],
+    [
+     "Help with bills",
+     "assistance.html#im-about-to-lose-my-electricity-or-water"
+    ]
+   ]
+  },
+  "r-badwater": {
+   "t": "Do not drink it until you know it is safe",
+   "x": "Call the utility and ask if there is a boil water notice. You can report it to the state at the same time.",
+   "who": "The utility, then TCEQ at (888) 777-3186",
+   "office": "city",
+   "level": "City and state",
+   "rights": "Every community water system has to publish a yearly water quality report.",
+   "first": "Save a sample in a clean jar and call both offices.",
+   "bring": [
+    "Photos",
+    "The time it started",
+    "Names of neighbors with the same problem"
+   ],
+   "due": "Report it the same day.",
+   "alt": "If you have your own well, have it tested.",
+   "up": "Ask TCEQ for the investigation report.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Is the water safe?",
+     "utilities.html#is-the-water-safe"
+    ],
+    [
+     "I think my well is contaminated",
+     "oilfield-environment.html#i-think-my-water-well-is-contaminated"
+    ]
+   ]
+  },
+  "r-sewage": {
+   "t": "Call the city before you call a plumber",
+   "x": "If the clog is in the city main, the city has to clear it.",
+   "who": "The city's emergency number, or police dispatch after hours",
+   "office": "city",
+   "level": "City or utility",
+   "rights": "You can send a claim for damage to your home.",
+   "first": "Take photos before you clean up. Stay out of the water.",
+   "bring": [
+    "Photos and video",
+    "A list of what was ruined",
+    "Plumber's report"
+   ],
+   "due": "Call now. Send a notice of claim soon after.",
+   "alt": "Tell your insurance company.",
+   "up": "Send a notice of claim to the mayor or city secretary.",
+   "letter": "claim",
+   "links": [
+    [
+     "Sewage is coming up in my house",
+     "utilities.html#sewage-is-coming-up-in-my-house"
+    ]
+   ]
+  },
+  "r-newreq": {
+   "t": "Write a request that names the records",
+   "x": "You can ask for any public record. You do not have to say why.",
+   "who": "The records officer at that agency",
+   "office": "records",
+   "level": "Any government",
+   "rights": "They have to give you the records promptly.",
+   "first": "Use the request builder. Send it to the address the agency lists for records.",
+   "bring": [
+    "The names of the records",
+    "A date range"
+   ],
+   "due": "They have ten business days to give you the records or explain in writing.",
+   "alt": "Ask to look at the records in person for free.",
+   "up": "If you hear nothing, come back and choose \"They never answered.\"",
+   "letter": "",
+   "links": [
+    [
+     "Build a records request",
+     "/tools/records-request/"
+    ],
+    [
+     "How to send one they have to answer",
+     "public-records.html#how-do-i-send-a-request-they-have-to-answer"
+    ]
+   ]
+  },
+  "r-noanswer": {
+   "t": "Send a follow-up, then file a complaint",
+   "x": "The law gives them ten business days to respond. After that you can use a free state complaint process.",
+   "who": "The Attorney General, or your county or district attorney",
+   "office": "county-attorney",
+   "level": "State and county",
+   "rights": "If the Attorney General agrees with you, the agency cannot charge you for the records.",
+   "first": "Send the follow-up letter the day after the tenth business day.",
+   "bring": [
+    "Your request",
+    "Proof of the date you sent it",
+    "Anything they sent you"
+   ],
+   "due": "The day after the tenth business day is the time to follow up.",
+   "alt": "File a signed complaint with the county or district attorney.",
+   "up": "You can also sue in district court.",
+   "letter": "records-follow-up",
+   "links": [
+    [
+     "Nobody answered",
+     "public-records.html#nobody-answered-what-do-i-do-now"
+    ],
+    [
+     "Count the days",
+     "/tools/deadline-calculator/"
+    ]
+   ]
+  },
+  "r-overcharge": {
+   "t": "Answer the estimate in writing",
+   "x": "You can accept it, change your request or complain about the price. If you say nothing, they can drop your request.",
+   "who": "The agency, then the Attorney General",
+   "office": "",
+   "level": "State",
+   "rights": "You can ask for a bill that shows how long the work took.",
+   "first": "Reply within ten business days.",
+   "bring": [
+    "The cost estimate",
+    "Your request"
+   ],
+   "due": "Ten business days from the date they sent the estimate.",
+   "alt": "Ask to look at the records in person.",
+   "up": "Send an overcharge complaint to the Attorney General.",
+   "letter": "overcharge",
+   "links": [
+    [
+     "How do I knock the bill down?",
+     "public-records.html#how-do-i-knock-the-bill-down"
+    ],
+    [
+     "What can they charge me?",
+     "public-records.html#what-can-they-charge-me"
+    ]
+   ]
+  },
+  "r-agruling": {
+   "t": "You can tell the Attorney General why the records are public",
+   "x": "The agency thinks it can hold something back. The Attorney General will decide.",
+   "who": "The Attorney General's Open Records Division",
+   "office": "",
+   "level": "State",
+   "rights": "They have to send you a copy of what they filed.",
+   "first": "Send written comments. Point out missed dates or facts they left out.",
+   "bring": [
+    "Their letter to the Attorney General",
+    "Your request"
+   ],
+   "due": "Send comments soon. The ruling is due in 45 business days.",
+   "alt": "Ask them to release the parts they are not disputing.",
+   "up": "You can sue if you think the ruling is wrong.",
+   "letter": "",
+   "links": [
+    [
+     "They sent my request to the Attorney General",
+     "public-records.html#they-sent-my-request-to-the-attorney-general-did-i-lose"
+    ]
+   ]
+  },
+  "r-clarify": {
+   "t": "Answer the same day if you can",
+   "x": "They can ask what you mean if your request is unclear or very large. They cannot ask why you want it.",
+   "who": "The records officer who wrote to you",
+   "office": "records",
+   "level": "Any government",
+   "rights": "They can ask you to narrow it, but they cannot make you say what it is for.",
+   "first": "Reply in writing with names, dates and record types.",
+   "bring": [
+    "Their letter",
+    "A shorter date range"
+   ],
+   "due": "They can drop your request if you have not answered by the 61st day.",
+   "alt": "Split it into two smaller requests.",
+   "up": "Ask which records they do have.",
+   "letter": "clarify-reply",
+   "links": [
+    [
+     "They asked me to clarify",
+     "public-records.html#they-asked-me-to-clarify-what-happens-if-i-let-it-sit"
+    ]
+   ]
+  },
+  "r-speak": {
+   "t": "You have a right to speak before the vote",
+   "x": "You can speak on any item on the agenda. They can set a time limit.",
+   "who": "The city secretary, county clerk or school board secretary",
+   "office": "clerk",
+   "level": "City, county or school",
+   "rights": "They cannot stop you because you criticize them.",
+   "first": "Sign up before the item comes up. Start with what you want them to do.",
+   "bring": [
+    "The agenda item number",
+    "Two facts",
+    "A written copy for the clerk"
+   ],
+   "due": "Many boards close sign-up when the meeting starts.",
+   "alt": "Send your comment in writing if you cannot go.",
+   "up": "Ask a member to put it back on a later agenda.",
+   "letter": "",
+   "links": [
+    [
+     "Use three minutes well",
+     "open-meetings.html#how-do-i-use-three-minutes-well"
+    ],
+    [
+     "Practice with the timer",
+     "/tools/comment-timer/"
+    ]
+   ]
+  },
+  "r-agenda": {
+   "t": "Ask a member to sponsor it",
+   "x": "Residents cannot add an item on their own. You need a member of the board to do it.",
+   "who": "Each member of the council, court or board",
+   "office": "judge",
+   "level": "City, county or school",
+   "rights": "You can write to every member, and your letter is a public record.",
+   "first": "Send one page with the exact words you want on the agenda.",
+   "bring": [
+    "The wording of the item",
+    "What you want them to do",
+    "Who it affects"
+   ],
+   "due": "Ask at least two weeks before the meeting.",
+   "alt": "Speak in the open comment period, if there is one.",
+   "up": "Say at the next meeting that you asked, and give the date.",
+   "letter": "agenda-item",
+   "links": [
+    [
+     "Get something on the agenda",
+     "open-meetings.html#how-do-i-get-something-on-the-agenda"
+    ]
+   ]
+  },
+  "r-badmeeting": {
+   "t": "Write to the board and ask it to fix the vote",
+   "x": "A court can undo a decision that broke the open meetings law. Many boards will vote again if you ask.",
+   "who": "The board first, then the county or district attorney",
+   "office": "county-attorney",
+   "level": "County",
+   "rights": "The notice, the agenda and the minutes are public records.",
+   "first": "Get the notice, the agenda and the minutes. Then send the letter.",
+   "bring": [
+    "The posted notice",
+    "The agenda and minutes",
+    "Your own notes"
+   ],
+   "due": "Act fast. The decision stands until a court undoes it.",
+   "alt": "Take a signed statement to the county or district attorney.",
+   "up": "Ask a lawyer about a lawsuit.",
+   "letter": "open-meetings",
+   "links": [
+    [
+     "They broke the law. What can I do?",
+     "open-meetings.html#they-broke-the-law-what-can-i-do-about-it"
+    ],
+    [
+     "How much notice do they have to give?",
+     "open-meetings.html#how-much-notice-do-they-have-to-give"
+    ]
+   ]
+  },
+  "r-police": {
+   "t": "Put the complaint in writing and sign it",
+   "x": "A complaint against an officer has to be written and signed before the department can act on it.",
+   "who": "The police chief for a city officer. The sheriff for a deputy.",
+   "office": "sheriff",
+   "level": "City or county",
+   "rights": "You can ask for body camera video.",
+   "first": "Write down everything today. Ask for the video right away.",
+   "bring": [
+    "The officer's name or badge number",
+    "Time and place",
+    "Names of witnesses"
+   ],
+   "due": "Agencies have to keep the video for only 90 days.",
+   "alt": "Take a civil rights complaint to the U.S. Justice Department.",
+   "up": "Talk to a lawyer if you were hurt or jailed.",
+   "letter": "police",
+   "links": [
+    [
+     "File a complaint against an officer",
+     "police-encounters.html#how-do-i-file-a-complaint-against-an-officer"
+    ],
+    [
+     "Can I sue?",
+     "police-encounters.html#can-i-sue"
+    ]
+   ]
+  },
+  "r-ada": {
+   "t": "Ask for what you need in writing",
+   "x": "Every city, county and school has to give people with disabilities equal access.",
+   "who": "The ADA coordinator, or the head of the agency",
+   "office": "judge",
+   "level": "Any government",
+   "rights": "They cannot charge you for the change.",
+   "first": "Send the request. Say what gets in your way and what would fix it.",
+   "bring": [
+    "What you need",
+    "The date of the meeting or visit"
+   ],
+   "due": "180 days to file a federal complaint.",
+   "alt": "Call Disability Rights Texas at (800) 252-9108.",
+   "up": "File a complaint with the U.S. Justice Department.",
+   "letter": "ada-request",
+   "links": [
+    [
+     "Ask for an accommodation",
+     "disability-rights.html#how-do-i-ask-for-an-accommodation"
+    ],
+    [
+     "They refused",
+     "disability-rights.html#they-refused-where-do-i-complain"
+    ]
+   ]
+  },
+  "r-retal": {
+   "t": "Write down the dates",
+   "x": "The government cannot punish you for speech the law protects. You will need to show why they did it.",
+   "who": "The county or district attorney for a crime. A civil rights lawyer for a lawsuit.",
+   "office": "county-attorney",
+   "level": "Depends on what happened",
+   "rights": "Your emails and complaints to the government are protected speech in most cases.",
+   "first": "Make a timeline: what you said, when, and what happened next.",
+   "bring": [
+    "Your complaint",
+    "The ticket, notice or letter you got after it",
+    "How others were treated"
+   ],
+   "due": "Public workers have 90 days under the Whistleblower Act.",
+   "alt": "Ask for records that show how others were treated.",
+   "up": "Talk to a lawyer.",
+   "letter": "preserve",
+   "links": [
+    [
+     "Can I be punished for complaining?",
+     "free-speech.html#can-i-be-punished-for-complaining-about-an-official"
+    ],
+    [
+     "An official is punishing me",
+     "ethics-misconduct.html#an-official-is-punishing-me-for-speaking-up"
+    ]
+   ]
+  },
+  "r-work": {
+   "t": "File with the right agency before the deadline",
+   "x": "Different agencies handle pay, bias and safety. The clock keeps running while your boss looks into it.",
+   "who": "The Texas Workforce Commission, the EEOC or OSHA",
+   "office": "",
+   "level": "State or federal",
+   "rights": "Your boss cannot punish you for filing.",
+   "first": "Write down what happened and when. Then file.",
+   "bring": [
+    "Pay stubs",
+    "Messages",
+    "Names of witnesses"
+   ],
+   "due": "180 days for unpaid wages or a state bias claim. 30 days to tell OSHA you were punished.",
+   "alt": "Report it to HR in writing too.",
+   "up": "Talk to an employment lawyer or legal aid.",
+   "letter": "",
+   "links": [
+    [
+     "I wasn't paid",
+     "work-rights.html#i-wasnt-paid-what-do-i-do"
+    ],
+    [
+     "Report discrimination",
+     "work-rights.html#how-do-i-report-discrimination-or-harassment"
+    ]
+   ]
+  },
+  "r-land": {
+   "t": "A landlord needs a court order to put you out",
+   "x": "You have rights on repairs, lockouts, deposits and evictions.",
+   "who": "The justice of the peace for your part of the county",
+   "office": "",
+   "level": "County",
+   "rights": "A landlord cannot shut off your power or change the locks to make you leave.",
+   "first": "Keep paying rent, and put your complaint in writing.",
+   "bring": [
+    "Your lease",
+    "Rent receipts",
+    "Photos"
+   ],
+   "due": "Five days to appeal an eviction.",
+   "alt": "Call 211 for rent help.",
+   "up": "Call legal aid the day you get court papers.",
+   "letter": "repairs",
+   "links": [
+    [
+     "My landlord won't fix it",
+     "housing.html#my-landlord-wont-fix-it-what-do-i-do"
+    ],
+    [
+     "Locked out or shut off",
+     "housing.html#can-my-landlord-lock-me-out-or-shut-off-my-utilities"
+    ]
+   ]
+  },
+  "r-school": {
+   "t": "Use the school's grievance process",
+   "x": "Start with the principal. If that does not work, file a written grievance.",
+   "who": "The campus, then the superintendent and the board",
+   "office": "",
+   "level": "School district",
+   "rights": "You can see all of the school's written records about your child.",
+   "first": "Write down what happened and what you want them to do.",
+   "bring": [
+    "Dates and names",
+    "Emails and letters"
+   ],
+   "due": "At least 60 days from when you learned about it.",
+   "alt": "For special education, call an ARD meeting.",
+   "up": "Appeal to the commissioner of education.",
+   "letter": "school-grievance",
+   "links": [
+    [
+     "File a grievance",
+     "school-rights.html#how-do-i-file-a-grievance"
+    ],
+    [
+     "My child is being bullied",
+     "school-rights.html#my-child-is-being-bullied-what-must-the-school-do"
+    ]
+   ]
+  },
+  "r-lang": {
+   "t": "Ask for a trained interpreter",
+   "x": "Agencies that get federal money have to take fair steps to help you understand.",
+   "who": "The clerk or front desk of that office",
+   "office": "clerk",
+   "level": "Any government or court",
+   "rights": "They should not tell you to bring your own interpreter.",
+   "first": "Ask before your hearing or visit, and write down who you asked.",
+   "bring": [
+    "The language you need",
+    "The date and time"
+   ],
+   "due": "Before the hearing.",
+   "alt": "Ask for key papers in your language.",
+   "up": "File a complaint with the U.S. Justice Department.",
+   "letter": "",
+   "links": [
+    [
+     "Can I get an interpreter in court?",
+     "language-access.html#can-i-get-an-interpreter-in-court"
+    ],
+    [
+     "Do agencies have to help me?",
+     "language-access.html#do-agencies-have-to-help-me-in-my-language"
+    ]
+   ]
+  },
+  "r-vafile": {
+   "t": "Get free help from your county",
+   "x": "A county veteran services officer can help you file. You should never pay for a first claim.",
+   "who": "Your county veteran services office, or the Texas Veterans Commission at (800) 252-8387",
+   "office": "veterans",
+   "level": "County and federal",
+   "rights": "It is against the law to charge you for a first claim.",
+   "first": "File an intent to file today. It holds your date for one year.",
+   "bring": [
+    "Your DD-214",
+    "Medical records",
+    "Names of people who served with you"
+   ],
+   "due": "One year to finish the claim.",
+   "alt": "You can file online or call the VA at (800) 827-1000.",
+   "up": "Ask about an appeal if you are denied.",
+   "letter": "",
+   "links": [
+    [
+     "File for disability compensation",
+     "veterans.html#how-do-i-file-for-disability-compensation"
+    ],
+    [
+     "Do I need a claims company?",
+     "veterans.html#do-i-need-a-claims-company"
+    ]
+   ]
+  },
+  "r-vaappeal": {
+   "t": "You have one year to appeal",
+   "x": "You can send new evidence, ask for a new review or go to a judge.",
+   "who": "Your county veteran services office",
+   "office": "veterans",
+   "level": "Federal",
+   "rights": "You can switch from one kind of appeal to another.",
+   "first": "Read the letter to see what was missing. Pick the path that fits.",
+   "bring": [
+    "The decision letter",
+    "New medical evidence"
+   ],
+   "due": "One year from the decision to keep your original date.",
+   "alt": "Ask the Texas Veterans Commission for help.",
+   "up": "After the Board, you have 120 days to go to court.",
+   "letter": "",
+   "links": [
+    [
+     "The VA denied me or rated me too low",
+     "veterans.html#the-va-denied-me-or-rated-me-too-low"
+    ]
+   ]
+  },
+  "r-vatax": {
+   "t": "File for the disabled veteran exemption",
+   "x": "A 100 percent rating can take away the whole tax on your home. A lower rating still helps.",
+   "who": "The appraisal district",
+   "office": "appraisal",
+   "level": "County",
+   "rights": "A surviving spouse may be able to keep the exemption.",
+   "first": "Take your VA letter to the appraisal district.",
+   "bring": [
+    "Your VA award letter",
+    "Your driver's license"
+   ],
+   "due": "You can file up to five years late.",
+   "alt": "Ask about the homestead exemption too.",
+   "up": "Protest a denial within 30 days.",
+   "letter": "",
+   "links": [
+    [
+     "How much property tax can I save?",
+     "veterans.html#how-much-property-tax-can-i-save"
+    ],
+    [
+     "Exemption screener",
+     "/tools/exemption-screener/"
+    ]
+   ]
+  },
+  "r-dd214": {
+   "t": "Order records free from the National Archives",
+   "x": "You can also record your DD-214 with the county clerk so your family can find it.",
+   "who": "The National Archives. For burial, call (800) 535-1117.",
+   "office": "clerk",
+   "level": "Federal and county",
+   "rights": "Eligible veterans get a burial plot, marker and flag at no cost.",
+   "first": "Request the records online.",
+   "bring": [
+    "Full name used in service",
+    "Dates of service"
+   ],
+   "due": "None",
+   "alt": "The county veteran services office can help.",
+   "up": "Call the Texas Veterans Commission.",
+   "letter": "",
+   "links": [
+    [
+     "Get my DD-214, or help with a funeral",
+     "veterans.html#how-do-i-get-my-dd-214-or-help-with-a-funeral"
+    ]
+   ]
+  },
+  "r-snap": {
+   "t": "One form covers food and medical benefits",
+   "x": "You can apply online, by phone or on paper. Turn it in now, even if it is not finished.",
+   "who": "Texas Health and Human Services. Dial 211.",
+   "office": "",
+   "level": "State",
+   "rights": "Your start date is the day you turn it in.",
+   "first": "Apply at YourTexasBenefits.com or dial 211.",
+   "bring": [
+    "Photo ID",
+    "Proof of income",
+    "Rent and utility bills"
+   ],
+   "due": "They have 30 days to decide on food benefits, or 7 if you have almost no money.",
+   "alt": "Ask 211 about food banks near you this week.",
+   "up": "If they are slow, call the HHS Ombudsman at (877) 787-8999.",
+   "letter": "",
+   "links": [
+    [
+     "How do I apply?",
+     "assistance.html#how-do-i-apply-for-snap-medicaid-chip-or-tanf"
+    ]
+   ]
+  },
+  "r-rent": {
+   "t": "Call 211 first",
+   "x": "It is free and open all day and night. It lists the help that is open near you right now.",
+   "who": "211 Texas",
+   "office": "",
+   "level": "Local agencies",
+   "rights": "You can ask for the reason in writing if a housing program turns you down.",
+   "first": "Dial 211 and give your ZIP code. Then call your landlord or power company and ask for a plan.",
+   "bring": [
+    "Your lease",
+    "The late notice or shutoff notice"
+   ],
+   "due": "The date on the notice.",
+   "alt": "Ask your church or the community action agency.",
+   "up": "Call legal aid if you get eviction papers.",
+   "letter": "",
+   "links": [
+    [
+     "I need help this week",
+     "assistance.html#i-need-help-this-week-who-do-i-call"
+    ],
+    [
+     "Housing help",
+     "housing.html#where-do-i-apply-for-housing-help"
+    ]
+   ]
+  },
+  "r-hosp": {
+   "t": "Ask for an itemized bill and a charity care form",
+   "x": "A Texas hospital has to send you an itemized bill before it tries to collect.",
+   "who": "The hospital billing office",
+   "office": "assistance",
+   "level": "Hospital",
+   "rights": "A nonprofit hospital must have a financial aid policy.",
+   "first": "Ask for both papers in writing. Do not pay until you check the bill.",
+   "bring": [
+    "The bill",
+    "Proof of income"
+   ],
+   "due": "120 days to dispute a bill that is $400 or more over a good-faith estimate.",
+   "alt": "Ask the county about indigent health care.",
+   "up": "Complain to the Department of Insurance about a surprise bill.",
+   "letter": "",
+   "links": [
+    [
+     "Fight a hospital bill",
+     "health-care.html#how-do-i-fight-a-hospital-bill"
+    ],
+    [
+     "I have no insurance",
+     "health-care.html#i-need-care-and-have-no-insurance"
+    ]
+   ]
+  },
+  "r-denied": {
+   "t": "Ask for a fair hearing",
+   "x": "You can appeal almost any benefits decision. Hearings are usually by phone.",
+   "who": "Texas Health and Human Services, the office on your letter",
+   "office": "",
+   "level": "State",
+   "rights": "You can see your whole case file for free.",
+   "first": "Ask before the date your benefits stop, so they can keep going.",
+   "bring": [
+    "The letter",
+    "Your case number"
+   ],
+   "due": "90 days from the date of the letter.",
+   "alt": "Call the HHS Ombudsman at (877) 787-8999.",
+   "up": "Call legal aid before the hearing.",
+   "letter": "fair-hearing",
+   "links": [
+    [
+     "They denied me or cut me off",
+     "assistance.html#they-denied-me-or-cut-me-off"
+    ]
+   ]
+  },
+  "r-budget": {
+   "t": "Look online first, then ask",
+   "x": "Budgets and audits are public. Many counties and cities post them.",
+   "who": "The finance office or the county auditor",
+   "office": "auditor",
+   "level": "City, county or school",
+   "rights": "A city has to keep its budget and audit open to the public.",
+   "first": "Check your county page for posted documents.",
+   "bring": [
+    "The fiscal year",
+    "The name of the fund"
+   ],
+   "due": "A city's audited statement is due 180 days after its fiscal year ends.",
+   "alt": "Ask for the year-end budget report too.",
+   "up": "Send a records request.",
+   "letter": "",
+   "links": [
+    [
+     "Where do I start?",
+     "follow-the-money.html#where-do-i-start"
+    ],
+    [
+     "Read an audit in ten minutes",
+     "follow-the-money.html#how-do-i-read-an-audit-in-ten-minutes"
+    ],
+    [
+     "Document library",
+     "/library/"
+    ]
+   ]
+  },
+  "r-contract": {
+   "t": "Ask for the whole bid file",
+   "x": "The file shows who bid, how they were scored and what the government paid.",
+   "who": "The purchasing office, city secretary or county auditor",
+   "office": "auditor",
+   "level": "City, county or school",
+   "rights": "Once a contract is signed, the price and terms are usually public.",
+   "first": "Ask for the bids, the score sheets, the contract, the change orders and the invoices.",
+   "bring": [
+    "The vendor or project name",
+    "The dates"
+   ],
+   "due": "They have ten business days to give you the records or explain.",
+   "alt": "Look at the check register for payments to that vendor.",
+   "up": "Take signs of split purchases to the county or district attorney.",
+   "letter": "",
+   "links": [
+    [
+     "How did this contractor get picked?",
+     "follow-the-money.html#how-did-this-contractor-get-picked"
+    ],
+    [
+     "When do they have to take bids?",
+     "follow-the-money.html#when-do-they-have-to-take-bids"
+    ],
+    [
+     "Contract review sheet",
+     "/tools/worksheets/#contract-review"
+    ]
+   ]
+  },
+  "r-pay": {
+   "t": "Pay records are public",
+   "x": "You can see the name, title, pay and work dates of every public employee.",
+   "who": "The payroll or finance office",
+   "office": "auditor",
+   "level": "City, county or school",
+   "rights": "They have to black out home addresses and Social Security numbers.",
+   "first": "Ask for the pay register by employee and pay code for one year, as a spreadsheet.",
+   "bring": [
+    "The year",
+    "The department"
+   ],
+   "due": "They have ten business days to give you the records or explain.",
+   "alt": "Ask for travel requests and receipts too.",
+   "up": "File a complaint with the Attorney General if they refuse.",
+   "letter": "",
+   "links": [
+    [
+     "Look at payroll and travel",
+     "follow-the-money.html#how-do-i-look-at-payroll-and-travel"
+    ],
+    [
+     "Salaries and personnel files",
+     "public-records.html#can-i-see-salaries-and-personnel-files"
+    ]
+   ]
+  },
+  "r-edc": {
+   "t": "Ask for the agreement and the compliance report",
+   "x": "A deal should say what the company promised and what happens if it does not deliver.",
+   "who": "The economic development corporation or the city",
+   "office": "city",
+   "level": "City or county",
+   "rights": "A Type B corporation has to hold a hearing before it spends on most projects.",
+   "first": "Ask for the agreement, the promised jobs and the latest report.",
+   "bring": [
+    "The company's name"
+   ],
+   "due": "60 days from the first notice to petition for a vote on some projects.",
+   "alt": "Go to the corporation's public meeting.",
+   "up": "Ask the council to enforce the agreement.",
+   "letter": "",
+   "links": [
+    [
+     "Check an economic development deal",
+     "follow-the-money.html#how-do-i-check-an-economic-development-deal"
+    ]
+   ]
+  },
+  "r-rude": {
+   "t": "This is a service complaint",
+   "x": "Bad service is frustrating, but it does not break the law. You can still ask for better.",
+   "who": "The supervisor, then the manager",
+   "office": "city",
+   "level": "City, county or school",
+   "rights": "You can ask for the written policy.",
+   "first": "Send a short complaint with the date and what you want.",
+   "bring": [
+    "The date and time",
+    "The person's name or job"
+   ],
+   "due": "Give them ten business days.",
+   "alt": "Speak at a public meeting.",
+   "up": "Go up one step at a time.",
+   "letter": "supervisor-review",
+   "links": [
+    [
+     "Write a complaint that works",
+     "escalate.html#how-do-i-write-a-complaint-that-works"
+    ]
+   ]
+  },
+  "r-conflict": {
+   "t": "Check the disclosure forms first",
+   "x": "Officials have to file a form and stay out of votes that help them or a close relative.",
+   "who": "The county or district attorney",
+   "office": "county-attorney",
+   "level": "County",
+   "rights": "The forms are public records.",
+   "first": "Ask for the affidavits, Form CIS and Form CIQ for that official and vendor.",
+   "bring": [
+    "The official's name",
+    "The vendor",
+    "The date of the vote"
+   ],
+   "due": "None for the request. Talk to a prosecutor soon if you find something.",
+   "alt": "Ask the question at a public meeting.",
+   "up": "Take the records to the county or district attorney.",
+   "letter": "",
+   "links": [
+    [
+     "Can an official vote on something that helps a relative?",
+     "ethics-misconduct.html#can-an-official-vote-on-something-that-helps-a-business-or-a-relative"
+    ],
+    [
+     "What should be on file?",
+     "ethics-misconduct.html#what-disclosures-should-already-be-on-file"
+    ]
+   ]
+  },
+  "r-theft": {
+   "t": "Take facts to a prosecutor or the Texas Rangers",
+   "x": "It can be a crime to use public property or workers for private gain.",
+   "who": "The district attorney, or the Texas Rangers",
+   "office": "district-attorney",
+   "level": "County and state",
+   "rights": "You do not have to prove it. Tell them what you saw.",
+   "first": "Write one page of facts. Keep what you saw apart from what you suspect.",
+   "bring": [
+    "Dates and times",
+    "Photos taken from a legal place",
+    "Names of witnesses"
+   ],
+   "due": "Report it soon, while records still exist.",
+   "alt": "Ask for fuel cards, vehicle logs and time sheets.",
+   "up": "For state or federal money, call the State Auditor at (800) 892-8348.",
+   "letter": "preserve",
+   "links": [
+    [
+     "Who investigates what?",
+     "ethics-misconduct.html#who-investigates-what"
+    ],
+    [
+     "City truck or crew for personal use",
+     "ethics-misconduct.html#is-it-a-crime-to-use-a-city-truck-or-crew-for-personal-business"
+    ]
+   ]
+  },
+  "r-campaign": {
+   "t": "File a sworn complaint with the Ethics Commission",
+   "x": "The Texas Ethics Commission handles campaign money and some disclosure forms.",
+   "who": "Texas Ethics Commission, (512) 463-5800",
+   "office": "",
+   "level": "State",
+   "rights": "Campaign reports for local offices are public. Ask the filing office for them.",
+   "first": "Get the candidate's reports first. Then compare.",
+   "bring": [
+    "The reports",
+    "Proof of the donation"
+   ],
+   "due": "Check the Ethics Commission's site before you file.",
+   "alt": "Ask the city secretary for the reports.",
+   "up": "Take a crime to the district attorney.",
+   "letter": "",
+   "links": [
+    [
+     "Who investigates what?",
+     "ethics-misconduct.html#who-investigates-what"
+    ],
+    [
+     "When does campaign finance law kick in?",
+     "run-for-office.html#when-does-campaign-finance-law-kick-in"
+    ]
+   ]
+  },
+  "r-whistle": {
+   "t": "Get advice before you report",
+   "x": "The Whistleblower Act protects public workers who report a broken law to the right agency.",
+   "who": "A lawyer first. Then a law enforcement agency that covers that law.",
+   "office": "",
+   "level": "State",
+   "rights": "They cannot fire or punish you for an honest report to the right agency.",
+   "first": "Read the rules on who counts as the right agency. Telling us does not count.",
+   "bring": [
+    "What law was broken",
+    "Dates",
+    "Names of witnesses"
+   ],
+   "due": "90 days to act if they punish you.",
+   "alt": "Call legal aid or the State Bar referral line at (800) 252-9690.",
+   "up": "Sue after 60 days if the grievance is not decided.",
+   "letter": "",
+   "links": [
+    [
+     "How does the Whistleblower Act work?",
+     "work-rights.html#how-does-the-whistleblower-act-work"
+    ]
+   ]
+  },
+  "r-code": {
+   "t": "Answer before the date on the notice",
+   "x": "You have a right to notice and a chance to respond. Many cases end once you fix it or ask for time.",
+   "who": "The city's code office",
+   "office": "city",
+   "level": "City",
+   "rights": "An inspector needs your OK or a warrant to go inside.",
+   "first": "Ask for the photos and the rule. Give them a real date you can finish by.",
+   "bring": [
+    "The notice",
+    "Photos of what you fixed"
+   ],
+   "due": "The date on the notice.",
+   "alt": "Ask for a hearing if they plan to tow a vehicle.",
+   "up": "Go to the city manager, then the council.",
+   "letter": "code-notice",
+   "links": [
+    [
+     "I got a notice",
+     "code-enforcement.html#i-got-a-notice-what-should-i-do-first"
+    ],
+    [
+     "They say my truck is junk",
+     "code-enforcement.html#they-say-my-truck-is-junk"
+    ]
+   ]
+  },
+  "r-demo": {
+   "t": "Go to the hearing",
+   "x": "The city has to prove the building breaks its standards. Tearing it down is only one choice.",
+   "who": "The city board or judge named in the notice",
+   "office": "city",
+   "level": "City",
+   "rights": "You have a right to a public hearing.",
+   "first": "Bring photos, repair estimates and a schedule. Ask for time to fix it.",
+   "bring": [
+    "Photos",
+    "Estimates",
+    "Names of other owners or heirs"
+   ],
+   "due": "30 days to appeal the order to district court.",
+   "alt": "Ask about help with repairs.",
+   "up": "See a lawyer the same week you get the order.",
+   "letter": "code-notice",
+   "links": [
+    [
+     "They want to condemn or tear down a building",
+     "code-enforcement.html#they-want-to-condemn-or-tear-down-a-building"
+    ]
+   ]
+  },
+  "r-zone": {
+   "t": "Neighbors can make the change harder to pass",
+   "x": "If owners of enough nearby land sign a protest, the council needs a three-fourths vote.",
+   "who": "The city planning office and the council",
+   "office": "city",
+   "level": "City",
+   "rights": "Owners within 200 feet should get written notice of the hearing.",
+   "first": "Get the application and the owner list. Collect signatures.",
+   "bring": [
+    "The hearing notice",
+    "A map",
+    "Signatures of owners"
+   ],
+   "due": "File the protest before the hearing.",
+   "alt": "Speak at the hearing about traffic, drainage or noise.",
+   "up": "Ask a lawyer about a court challenge.",
+   "letter": "",
+   "links": [
+    [
+     "Fight a zoning change next door",
+     "permits-land.html#how-do-i-fight-a-zoning-change-next-door"
+    ]
+   ]
+  },
+  "r-condemn": {
+   "t": "You do not have to take the first offer",
+   "x": "They have to give you a written offer, an appraisal and the Landowner's Bill of Rights.",
+   "who": "The agency or company that wants the land",
+   "office": "",
+   "level": "State law",
+   "rights": "You can make them prove what the land is worth.",
+   "first": "Ask for proof that they have the power to take it.",
+   "bring": [
+    "Their offer",
+    "Your deed and survey",
+    "Your own appraisal"
+   ],
+   "due": "At least 30 days to think about the first offer and 14 for the last one.",
+   "alt": "Ask for better terms, such as depth and cleanup.",
+   "up": "You can object to the first value and ask for a trial.",
+   "letter": "",
+   "links": [
+    [
+     "They want my land",
+     "permits-land.html#they-want-my-land-for-a-pipeline-a-road-or-a-power-line"
+    ]
+   ]
+  },
+  "r-register": {
+   "t": "Register at least 30 days before the election",
+   "x": "Texas uses a paper form. You can check your registration online.",
+   "who": "Your county voter registrar",
+   "office": "voter",
+   "level": "County",
+   "rights": "If your name is missing, they must give you a provisional ballot.",
+   "first": "Fill out the form and get it to the county.",
+   "bring": [
+    "Your driver's license number or the last four of your Social Security number"
+   ],
+   "due": "April 1, 2027 for the May 1 election.",
+   "alt": "If you moved in the same county, update your address online.",
+   "up": "Call the Secretary of State at (800) 252-8683.",
+   "letter": "",
+   "links": [
+    [
+     "How do I register?",
+     "voting.html#how-do-i-register"
+    ],
+    [
+     "What ID do I need?",
+     "voting.html#what-id-do-i-need"
+    ]
+   ]
+  },
+  "r-help-vote": {
+   "t": "You can get help or vote from your car",
+   "x": "You can also vote by mail if you are 65 or older, sick or disabled, or away for all of the voting days.",
+   "who": "Your county elections office",
+   "office": "voter",
+   "level": "County",
+   "rights": "You can bring almost anyone you want to help you.",
+   "first": "Call the elections office and tell them what you need.",
+   "bring": [
+    "Your ID number for the mail ballot form"
+   ],
+   "due": "April 20, 2027 for them to get a mail ballot request for the May 1 election.",
+   "alt": "Vote early, when lines are shorter.",
+   "up": "Call the Secretary of State at (800) 252-8683.",
+   "letter": "",
+   "links": [
+    [
+     "Can I vote by mail?",
+     "voting.html#can-i-vote-by-mail"
+    ],
+    [
+     "I need help to vote",
+     "voting.html#i-need-help-to-vote"
+    ]
+   ]
+  },
+  "r-run": {
+   "t": "File between January 13 and February 12, 2027",
+   "x": "Those are the dates for most city and school races on May 1.",
+   "who": "The city secretary, or the school district",
+   "office": "city",
+   "level": "City or school",
+   "rights": "A general-law city usually charges no filing fee.",
+   "first": "Ask for the candidate packet. Name a treasurer before you spend any money.",
+   "bring": [
+    "Your voter registration",
+    "Proof of where you live",
+    "A notary"
+   ],
+   "due": "5 p.m. on February 12, 2027.",
+   "alt": "Ask about boards that need members.",
+   "up": "Call the Secretary of State or the Ethics Commission.",
+   "letter": "",
+   "links": [
+    [
+     "What are the exact dates?",
+     "run-for-office.html#what-are-the-exact-dates-for-may-1-2027"
+    ],
+    [
+     "Am I eligible?",
+     "run-for-office.html#am-i-eligible"
+    ],
+    [
+     "Candidate checklist",
+     "/tools/worksheets/#candidate-checklist"
+    ]
+   ]
+  },
+  "r-storm": {
+   "t": "Take photos before you clean up",
+   "x": "Call your insurance company, make only the repairs that stop more damage and keep every receipt.",
+   "who": "Your county emergency office, then FEMA if there is a federal disaster",
+   "office": "emergency",
+   "level": "County, state and federal",
+   "rights": "You can appeal if FEMA turns you down.",
+   "first": "Report the damage to the state at damage.tdem.texas.gov.",
+   "bring": [
+    "Photos of each room",
+    "Your insurance policy",
+    "Proof that you live there"
+   ],
+   "due": "60 days to register with FEMA and 60 days to appeal.",
+   "alt": "Ask the appraisal district about a tax break for damaged property.",
+   "up": "Legal aid can handle a FEMA appeal for free.",
+   "letter": "",
+   "links": [
+    [
+     "My house was damaged",
+     "emergencies.html#my-house-was-damaged-what-do-i-do-first"
+    ],
+    [
+     "FEMA said no",
+     "emergencies.html#fema-said-no"
+    ]
+   ]
+  },
+  "r-gas": {
+   "t": "Leave and call 911",
+   "x": "Go upwind and uphill. If the smell goes away all of a sudden, you may be in more danger.",
+   "who": "911, then the Railroad Commission at (844) 773-0305",
+   "office": "",
+   "level": "State",
+   "rights": "You can ask for the emergency plan for the site.",
+   "first": "Get everyone out. Do not look for the source.",
+   "bring": [
+    "Where you were",
+    "Which way the wind was blowing"
+   ],
+   "due": "Now",
+   "alt": "Call the number on the pipeline marker if you can see it safely.",
+   "up": "Ask for the investigation report later.",
+   "letter": "",
+   "links": [
+    [
+     "Something smells like rotten eggs",
+     "oilfield-environment.html#something-smells-like-rotten-eggs-what-do-i-do"
+    ]
+   ]
+  },
+  "r-air": {
+   "t": "Report it to TCEQ while it is happening",
+   "x": "TCEQ handles air, dust and smoke.",
+   "who": "TCEQ, (888) 777-3186",
+   "office": "",
+   "level": "State",
+   "rights": "The investigation report is a public record.",
+   "first": "Call and get a complaint number. Keep a log.",
+   "bring": [
+    "Start and stop times",
+    "Wind direction",
+    "Video with a landmark"
+   ],
+   "due": "Report it while you can still smell or see it.",
+   "alt": "Ask the county about a burn ban.",
+   "up": "Ask your state representative to help.",
+   "letter": "",
+   "links": [
+    [
+     "Make a complaint that gets investigated",
+     "oilfield-environment.html#how-do-i-make-a-complaint-that-gets-investigated"
+    ]
+   ]
+  },
+  "r-well": {
+   "t": "Report it to the Railroad Commission",
+   "x": "This agency handles oil and gas wells, tanks and pipelines.",
+   "who": "Railroad Commission. Emergencies, (844) 773-0305",
+   "office": "",
+   "level": "State",
+   "rights": "The state can plug some old wells with money from the industry.",
+   "first": "Give the well name and number from the sign.",
+   "bring": [
+    "Photos",
+    "The location",
+    "The sign at the gate"
+   ],
+   "due": "Report a spill right away.",
+   "alt": "If it reached water, call the state spill line at (800) 832-8224.",
+   "up": "Ask for the inspection report.",
+   "letter": "",
+   "links": [
+    [
+     "Who is in charge of what?",
+     "oilfield-environment.html#who-is-in-charge-of-what"
+    ],
+    [
+     "There is an old well on my land",
+     "oilfield-environment.html#there-is-an-old-well-on-my-land"
+    ]
+   ]
+  },
+  "r-dump": {
+   "t": "Take photos and call the sheriff",
+   "x": "Dumping is a crime, and it can be a felony.",
+   "who": "The sheriff, or city police in town",
+   "office": "sheriff",
+   "level": "County or city",
+   "rights": "You could be told to clean up what someone else dumped on your land, so report it.",
+   "first": "Look for a name in the trash, but be careful.",
+   "bring": [
+    "Photos",
+    "The place and date",
+    "A license plate if you saw one"
+   ],
+   "due": "Report it as soon as you find it.",
+   "alt": "Ask the county about cleanup help.",
+   "up": "Report it to TCEQ.",
+   "letter": "hazard",
+   "links": [
+    [
+     "Someone dumped tires on my road",
+     "oilfield-environment.html#someone-dumped-tires-on-my-road"
+    ]
+   ]
+  },
+  "r-bite": {
+   "t": "See a doctor and report it the same day",
+   "x": "The animal has to be watched for ten days for signs of rabies.",
+   "who": "Animal control in a city. The sheriff outside one.",
+   "office": "sheriff",
+   "level": "City or county",
+   "rights": "You can report a dog that attacked without cause as dangerous.",
+   "first": "Wash the bite. Get the owner's name and the shot record.",
+   "bring": [
+    "Photos",
+    "The owner's name",
+    "The vet record"
+   ],
+   "due": "Report it today.",
+   "alt": "Ask the owner's insurance to pay.",
+   "up": "File a sworn statement about a dangerous dog.",
+   "letter": "",
+   "links": [
+    [
+     "A dog bit me",
+     "animals.html#a-dog-bit-me-what-now"
+    ],
+    [
+     "Dangerous dogs",
+     "animals.html#how-does-a-dog-get-declared-dangerous"
+    ]
+   ]
+  },
+  "r-stray": {
+   "t": "Call animal control",
+   "x": "City rules decide the leash law, the noise rule and how long a stray is held.",
+   "who": "Animal control in a city. The sheriff outside one.",
+   "office": "sheriff",
+   "level": "City or county",
+   "rights": "You can ask for the written policy on strays.",
+   "first": "Give the address and a photo. For barking, keep a log for two weeks.",
+   "bring": [
+    "The address",
+    "Dates and times"
+   ],
+   "due": "None",
+   "alt": "Talk to the owner first if it is safe.",
+   "up": "Ask the council to look at the ordinance.",
+   "letter": "",
+   "links": [
+    [
+     "The barking never stops",
+     "animals.html#the-barking-never-stops"
+    ],
+    [
+     "They picked up my dog",
+     "animals.html#they-picked-up-my-dog"
+    ]
+   ]
+  },
+  "r-cattle": {
+   "t": "Call the sheriff",
+   "x": "Loose livestock on a road can kill someone. Call 911 if they are on a highway.",
+   "who": "The county sheriff",
+   "office": "sheriff",
+   "level": "County",
+   "rights": "You can recover some costs for caring for a stray.",
+   "first": "Call the owner if you know who it is, then call the sheriff.",
+   "bring": [
+    "The place",
+    "A photo of the brand or ear tag"
+   ],
+   "due": "As soon as you see them.",
+   "alt": "Do not sell or keep the animal.",
+   "up": "Ask the county clerk which stock laws apply.",
+   "letter": "",
+   "links": [
+    [
+     "A neighbor's cattle are in my pasture",
+     "ranch-rural.html#a-neighbors-cattle-are-in-my-pasture"
+    ]
+   ]
+  },
+  "r-permits": {
+   "t": "Call the county permit office",
+   "x": "Counties handle septic systems, flood zones, subdivisions and 911 addresses outside a city.",
+   "who": "The county permit or environmental health office",
+   "office": "permits",
+   "level": "County",
+   "rights": "Texas counties have no general zoning power.",
+   "first": "Ask what you need before you build, and get the answer by email.",
+   "bring": [
+    "Your address or property ID",
+    "A sketch of your plan"
+   ],
+   "due": "None",
+   "alt": "The county judge's office can point you to the right desk.",
+   "up": "Go to commissioners court.",
+   "letter": "procedure",
+   "links": [
+    [
+     "Do I need a permit?",
+     "permits-land.html#do-i-need-a-permit"
+    ],
+    [
+     "What can the county tell me to do?",
+     "permits-land.html#what-can-the-county-tell-me-to-do-with-my-land"
+    ]
+   ]
+  },
+  "r-clerk": {
+   "t": "Call the county clerk",
+   "x": "The clerk keeps deeds, marriage records and many birth and death records.",
+   "who": "The county clerk",
+   "office": "clerk",
+   "level": "County",
+   "rights": "Most deed records are open to anyone.",
+   "first": "Call and ask what it costs and what ID you need.",
+   "bring": [
+    "Names and dates",
+    "Photo ID"
+   ],
+   "due": "None",
+   "alt": "You can order birth and death records from the state.",
+   "up": "Ask the district clerk about felony, divorce and larger civil cases.",
+   "letter": "",
+   "links": [
+    [
+     "Look up who owns a property",
+     "vital-records.html#how-do-i-look-up-who-owns-a-property"
+    ],
+    [
+     "Get a birth or death certificate",
+     "vital-records.html#how-do-i-get-a-birth-or-death-certificate"
+    ]
+   ]
+  },
+  "r-state": {
+   "t": "Start with 211 or your state representative",
+   "x": "The letter or license you have will name the state agency.",
+   "who": "211 for benefits. The agency on your license for the rest.",
+   "office": "",
+   "level": "State",
+   "rights": "You can appeal most denials.",
+   "first": "Call the number on the letter. Write down the date and the person's name.",
+   "bring": [
+    "The letter",
+    "Your case or license number"
+   ],
+   "due": "See the date on the letter.",
+   "alt": "Your state representative's staff can call the agency for you.",
+   "up": "Ask for a hearing.",
+   "letter": "fair-hearing",
+   "links": [
+    [
+     "Which state agency should I call?",
+     "escalate.html#which-state-agency-should-i-call"
+    ],
+    [
+     "Can my legislator help?",
+     "escalate.html#can-my-legislator-help"
+    ]
+   ]
+  },
+  "r-fed": {
+   "t": "Call the agency, then your member of Congress",
+   "x": "Staff in a congressional office help people with the VA, Social Security, the IRS and immigration.",
+   "who": "The federal agency on your letter",
+   "office": "",
+   "level": "Federal",
+   "rights": "You can appeal most federal benefit decisions.",
+   "first": "Call the agency first. If that fails, sign a privacy form at your member's office.",
+   "bring": [
+    "The letter",
+    "Your case number"
+   ],
+   "due": "Often 60 days, but check your letter.",
+   "alt": "A county veteran services officer can help with the VA.",
+   "up": "Ask for a hearing.",
+   "letter": "",
+   "links": [
+    [
+     "Can my legislator help?",
+     "escalate.html#can-my-legislator-help"
+    ],
+    [
+     "Social Security denied me",
+     "disability-rights.html#social-security-denied-my-disability-claim-is-that-the-end"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,274 @@
+# One block per guide. goal, who decides, what to bring, deadlines, if it stalls, competency domain letters.
+public-records
+goal: After reading this, you can write a request, count the days and act if nobody answers.
+who: The records officer at each city, county, school district or state agency. The Attorney General rules on disputes.
+bring: The names of the records you want | A date range | An email or mailing address
+due: 10 business days for them to respond or explain | 10 business days for you to answer a cost estimate | 60 days to answer a letter asking you to clarify
+stuck: File a free complaint with the Attorney General.
+domain: B,H
+open-meetings
+goal: After reading this, you can read an agenda, speak on an item and spot a meeting that broke the rules.
+who: The city council, commissioners court, school board or other board that holds the meeting.
+bring: The posted agenda | One request | A written copy of your remarks
+due: Notice goes up at least three business days before the meeting date | Sign up to speak before the item comes up
+stuck: Write to the board, then to the county or district attorney.
+domain: B,F
+free-speech
+goal: After reading this, you will know what you can say, film and sign, and where the limits are.
+who: Every government has to follow the First Amendment. Courts settle disputes.
+bring: Dates and screenshots | The written policy they say you broke
+due: About 60 days to ask a court to throw out a lawsuit over your speech | Two years for most civil rights suits
+stuck: Talk to a civil rights lawyer or legal aid.
+domain: B
+police-encounters
+goal: After reading this, you will know what you must do at a stop, what you can refuse and how to complain.
+who: The police chief handles complaints about city officers. The sheriff handles complaints about deputies.
+bring: The officer's name or badge number | The time and place | Names of witnesses
+due: Before the 14th day to ask for a tow hearing | Ask for body camera video within 90 days
+stuck: Take a civil rights complaint to the U.S. Justice Department.
+domain: B,G
+courts
+goal: After reading this, you can answer a ticket or a lawsuit and ask for a payment you can afford.
+who: The judge named at the top of your papers.
+bring: The ticket or court papers | Proof of your income | Photos and receipts
+due: The appearance date on your ticket | 14 days to answer a justice court suit | 21 days to appeal most justice court civil cases, 5 for an eviction
+stuck: Call Texas RioGrande Legal Aid or your local legal aid office.
+domain: B,C
+disability-rights
+goal: After reading this, you can ask for what you need and file a complaint if they refuse.
+who: The ADA coordinator, or the head of the agency.
+bring: What you need and why | The date of the meeting or service
+due: 180 days to file a federal complaint
+stuck: Call Disability Rights Texas for free legal help.
+domain: B
+school-rights
+goal: After reading this, you can see your child's records, file a grievance and ask for special education.
+who: The principal first, then the superintendent and the school board.
+bring: Dates and names | Copies of emails and letters | The student code of conduct
+due: At least 60 days to file a grievance | 15 school days for the district to answer an evaluation request | 20 days to appeal each decision
+stuck: Appeal to the commissioner of education or file a complaint with TEA.
+domain: B,C
+work-rights
+goal: After reading this, you can file the right claim before the deadline runs out.
+who: The Texas Workforce Commission handles pay, unemployment and discrimination claims. OSHA handles safety.
+bring: Pay stubs and schedules | Letters or messages from your boss | Names of witnesses
+due: 180 days for unpaid wages | 180 days for a state discrimination claim | 14 days to appeal an unemployment denial | 90 days under the Whistleblower Act
+stuck: Call legal aid or an employment lawyer before a deadline passes.
+domain: B
+language-access
+goal: After reading this, you can ask for an interpreter and know what an office owes you.
+who: Any agency or court that gets federal money.
+bring: The language you need | The date of your hearing or visit
+due: Tell the court clerk before your hearing | 180 days for a job complaint about work papers
+stuck: File a civil rights complaint with the U.S. Justice Department.
+domain: B
+housing
+goal: After reading this, you can ask for repairs the right way, answer an eviction and get your deposit back.
+who: The justice of the peace decides evictions, lockouts and repair cases.
+bring: Your lease | Rent receipts | Photos and repair letters
+due: 5 days to appeal an eviction | 30 days for the landlord to return your deposit | One year for a housing bias complaint
+stuck: Call legal aid the day you get court papers.
+domain: B,D
+consumer
+goal: After reading this, you can dispute a debt, report a scam and write a letter that starts the clock.
+who: The Attorney General takes complaints about businesses. The Department of Insurance handles insurers.
+bring: Contracts and receipts | Letters and call dates | Your credit report
+due: 30 days to dispute a debt | Three business days to cancel many door-to-door sales
+stuck: File in small claims court for $20,000 or less.
+domain: B,C
+family
+goal: After reading this, you will know what to do when CPS calls, when you are in danger and when you need support.
+who: A family court judge. The Attorney General's Child Support Division helps with support.
+bring: Court papers | Names of relatives who can help | A list of dates
+due: A full hearing within 14 days after a child is removed
+stuck: Ask the court for a lawyer, or call legal aid.
+domain: B,D
+property-taxes
+goal: After reading this, you can read your tax bill, protest your value and speak on the rate.
+who: The appraisal district sets your value. The city, county, schools and other districts set the rates.
+bring: Your notice of value | Photos of problems | Values of similar homes
+due: May 15, or 30 days after your notice, to protest | January 31 to pay without a penalty | 60 days to appeal the review board
+stuck: Ask for arbitration or go to district court.
+domain: E,D
+exemptions
+goal: After reading this, you will know which exemptions to ask for and how to file.
+who: The appraisal district in the county where the home is.
+bring: A driver's license with the home's address | A death certificate for heir property | A VA letter for a veteran exemption
+due: April 30 is the regular deadline | Two years to file a late homestead | Five years for a late disabled veteran exemption
+stuck: Protest the denial within 30 days.
+domain: D,E
+follow-the-money
+goal: After reading this, you can find a budget, an audit and a contract, and know what to look for.
+who: The finance office, the county auditor and the board that votes on the budget.
+bring: The fiscal year you care about | The name of the fund, vendor or project
+due: A city's audited statement is due 180 days after its fiscal year ends | Budget hearings are usually in August and September
+stuck: Send a records request for the documents.
+domain: E,G
+veterans
+goal: After reading this, you can start a VA claim, appeal a denial and find state benefits.
+who: The VA decides claims. A county veteran services officer helps you for free.
+bring: Your DD-214 | Medical records | Names of people who served with you
+due: One year to finish a claim after an intent to file | One year to appeal a VA decision
+stuck: Ask the county officer or the Texas Veterans Commission to help you appeal.
+domain: D
+seniors
+goal: After reading this, you will know who to call about Medicare, care at home and a nursing home.
+who: The Area Agency on Aging gives free advice. Social Security handles Medicare sign-up.
+bring: Your Medicare card | A list of your medicines | The care home's name
+due: The seven months around your 65th birthday to sign up | October 15 to December 7 to switch plans
+stuck: Call the long-term care ombudsman at (800) 252-2412.
+domain: D
+assistance
+goal: After reading this, you can apply for food, medical and utility help and appeal a denial.
+who: Texas Health and Human Services decides most benefits. Dial 211 to reach it.
+bring: Photo ID | Proof of income | Bills or a shutoff notice
+due: 90 days to appeal a denial | 30 days for a food benefits decision, or 7 in an emergency
+stuck: Call the HHS Ombudsman at (877) 787-8999.
+domain: D
+health-care
+goal: After reading this, you can question a hospital bill, appeal an insurance denial and find low-cost care.
+who: The hospital billing office, your health plan or the Department of Insurance.
+bring: An itemized bill | Your insurance card | The denial letter
+due: 120 days to dispute a bill that is $400 over a good-faith estimate | 15 business days for a doctor to send your records
+stuck: Ask for an outside review of an insurance denial.
+domain: D
+work-orders
+goal: After reading this, you can report a problem, track it and get it reopened if it was not fixed.
+who: The city fixes city streets. The county fixes county roads. TxDOT fixes state highways.
+bring: The exact place | A photo | The size of the damage
+due: Check back after five business days | Six months to give notice of a damage claim, or less in some cities
+stuck: Go up one step at a time, then speak at a public meeting.
+domain: C
+utilities
+goal: After reading this, you can test for a leak, dispute a bill and ask for a hearing before a shutoff.
+who: The city council makes most rules for city water. The Public Utility Commission covers some other systems.
+bring: Your last few bills | A photo of your meter | Repair receipts
+due: Dispute the bill before its due date | 90 days to appeal some rate changes
+stuck: Ask to be on the council agenda.
+domain: C
+code-enforcement
+goal: After reading this, you can answer a notice, ask for more time and get a hearing.
+who: The city's code office. Outside a city, the county has some power over dangerous property.
+bring: The notice | Photos of what you fixed | A date you can finish by
+due: The date on the notice | 10 days' notice before a junk vehicle is taken | 30 days to appeal an order on a building
+stuck: Appeal to the city's board or go to district court.
+domain: C
+permits-land
+goal: After reading this, you will know when you need a permit and how to fight a zoning change.
+who: The city handles zoning and building. The county handles septic, flood zones and plats outside a city.
+bring: Your address and plans | The hearing notice | Signatures of nearby owners
+due: 45 days for a city to act on a permit | 20 days to appeal a zoning official's decision
+stuck: Appeal to the board of adjustment.
+domain: C,B
+oilfield-environment
+goal: After reading this, you can tell which agency to call and make a report that gets checked.
+who: The Railroad Commission covers wells and pipelines. TCEQ covers air and water.
+bring: The well or site name | The time and wind direction | Photos or video
+due: Report it while it is happening | 30 days for an oil company to answer a royalty question
+stuck: Ask for the investigation report, then call your state representative.
+domain: C
+ranch-rural
+goal: After reading this, you will know the rules on loose livestock, fences, roads and hunters.
+who: The sheriff handles stray livestock. A court settles fence and road disputes.
+bring: Your deed and survey | Photos | Your neighbor's name
+due: Report stray livestock as soon as you can | Some farm disaster programs give you only a few days
+stuck: Call the AgriLife Extension office or a property lawyer.
+domain: C
+animals
+goal: After reading this, you will know who to call about a bite, a stray or an animal being hurt.
+who: Animal control in a city. The sheriff in most other places.
+bring: The address | A photo from a legal spot | Shot records for your own pet
+due: 10 days of watching after a bite | 15 days to appeal a dangerous dog finding
+stuck: Ask the city council or commissioners court to look at the policy.
+domain: C
+emergencies
+goal: After reading this, you can sign up for alerts, file for aid and appeal a FEMA denial.
+who: The county's emergency management office. FEMA runs federal aid.
+bring: Photos taken before you clean up | Your insurance letter | Proof you live there
+due: 60 days to register with FEMA | 60 days to appeal a denial
+stuck: Call legal aid. They handle FEMA appeals for free.
+domain: C,D
+vehicles
+goal: After reading this, you can get a car back, fix a title and clear up a suspended license.
+who: The county tax office handles titles. DPS handles licenses. A justice of the peace holds tow hearings.
+bring: Your ID and proof of insurance | The title or bill of sale | The tow receipt
+due: Before the 14th day to ask for a tow hearing | 30 days to transfer a title
+stuck: Ask a judge about an occupational license.
+domain: C
+vital-records
+goal: After reading this, you can order a certificate, look up a deed and pass on a house.
+who: The county clerk keeps deeds and many vital records.
+bring: Photo ID | Full names and dates | The property address
+due: Four years to file most wills after a death
+stuck: See a probate lawyer or legal aid.
+domain: C
+small-business
+goal: After reading this, you can register a business, get the right permits and bid on public work.
+who: The county clerk, the Comptroller and your city.
+bring: Your business name | Your address | Photo ID
+due: April 15 to list business property for taxes | 30 days for a government to pay your bill, or 45 for some
+stuck: Call the nearest Small Business Development Center.
+domain: C
+how-government-works
+goal: After reading this, you can name the governments you live under and say what each one does.
+who: Voters choose most of these boards. Some are appointed by other governments.
+bring: Your address | Your property tax bill
+due: None
+stuck: Look up your county to see the full list.
+domain: A
+who-runs-what
+goal: After reading this, you can tell who has the power to fix your problem.
+who: The council or commissioners court sets policy. Managers and elected officers run departments.
+bring: The name of the office | What you want changed
+due: None
+stuck: Ask the city secretary or county clerk who has the authority, and ask to see it in writing.
+domain: A
+voting
+goal: After reading this, you can register, vote and know what to do if you are turned away.
+who: The county voter registrar and the elections office.
+bring: One of seven photo IDs | Your address
+due: 30 days before an election to register | Six days to fix a provisional ballot
+stuck: Call the Secretary of State at (800) 252-8683.
+domain: F,B
+run-for-office
+goal: After reading this, you can file for a local office and follow the money rules.
+who: The city secretary, or the office that runs the election for a school or district.
+bring: The application, signed before a notary | A campaign treasurer form
+due: January 13 to February 12, 2027 for the May 1 election | Reports 30 days and 8 days before the election
+stuck: Call the Secretary of State or the Ethics Commission.
+domain: F
+organize
+goal: After reading this, you can start a group, run a petition that counts and ask for a vote.
+who: The council or court that can act on what you want.
+bring: A draft of the change | Neighbors who are affected | A sheet that meets the petition rules
+due: The date in the notice for a debt petition | 60 days from the first notice for an economic development project
+stuck: Ask one member to put the item on the agenda.
+domain: F
+check-a-claim
+goal: After reading this, you can look up a law, read a record and tell a fact from a claim.
+who: You do. The law and the records are public.
+bring: The exact words of the claim | A link or document name
+due: None
+stuck: Ask the State Law Library for help finding the law.
+domain: H
+ethics-misconduct
+goal: After reading this, you can tell a rude act from an illegal one and send your report to the right office.
+who: The county or district attorney handles most crimes by officials. The Ethics Commission handles campaign money.
+bring: Dates | Records | Names of people who saw it
+due: Write down dates now, because some claims run out in 90 days
+stuck: Take suspected crimes to the Texas Rangers or the FBI.
+domain: G
+escalate
+goal: After reading this, you can write a complaint, send it to the right person and move it up a step.
+who: Start with the person closest to the problem, then go up.
+bring: One page of facts | The rule, if you know it | The date you want an answer
+due: See the table of deadlines in this guide
+stuck: Ask for a decision in writing so you can appeal it.
+domain: C,G
+investigate
+goal: After reading this, you can test a claim with records, build a timeline and be fair to everyone in it.
+who: Anyone can do this with public records.
+bring: One sentence you can check | A list of records | A place to keep files safe
+due: One year for most libel suits
+stuck: Send a concern to us and tell us which records you have.
+domain: G,H

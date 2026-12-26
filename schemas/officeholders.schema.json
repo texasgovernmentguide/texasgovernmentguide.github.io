@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "officeholders",
+ "description": "Who holds each county office from January 1, 2027. Made by scripts/import_officeholders.py.",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "county",
+   "office",
+   "title",
+   "name",
+   "elected",
+   "basis",
+   "source",
+   "start",
+   "verified"
+  ],
+  "properties": {
+   "id": {
+    "type": "string",
+    "pattern": "^[a-z0-9-]+$"
+   },
+   "county": {
+    "type": "string"
+   },
+   "office": {
+    "type": "string"
+   },
+   "title": {
+    "type": "string",
+    "minLength": 3
+   },
+   "name": {
+    "type": "string"
+   },
+   "basis": {
+    "enum": [
+     "canvass",
+     "county",
+     "ballot",
+     "reported",
+     "open"
+    ]
+   },
+   "source": {
+    "type": "string",
+    "pattern": "^https?://"
+   },
+   "start": {
+    "type": "string",
+    "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+   },
+   "verified": {
+    "type": "string",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   }
+  }
+ }
+}
