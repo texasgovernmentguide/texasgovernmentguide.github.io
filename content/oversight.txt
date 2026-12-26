@@ -146,13 +146,13 @@ id: puc
 name: Public Utility Commission of Texas
 topic: Utilities and environment
 for: Private electric, phone, water and sewer companies.
-power: Yes | It can settle a dispute between you and a company it covers. It can fine a company up to $25,000 a day.
+power: Sometimes | It makes the company answer you in writing. It then tells you both what it found, and it may suggest a fix such as a bill credit. It can also fine a company up to $25,000 a day.
 cannot: It does not set rates or service rules for most city-owned utilities or electric co-ops. Go to the city council or the co-op board.
-file: Complain to the company first. Then use the online form, and attach your bills.
+file: Complain to the company first. Then use the online form, email or call. Have your bills ready.
 contact: (888) 782-8477, consumer@puc.texas.gov
 private: The company will see your complaint so it can answer.
-next: You can file a formal complaint if the informal one does not work.
-site: https://www.puc.texas.gov/consumer/complaint
+next: The letter you get from the commission ends its process. You can still take the company to court, so ask [legal aid](/get-help/legal-help/) about that.
+site: https://www.puc.texas.gov/consumer-help/complaints/complaint/
 guide: utilities.html
 letter: water-bill
 law: UT 17.157 = customer disputes; UT 15.023 = fines; WA 13.041 = private water and sewer companies
@@ -223,7 +223,7 @@ file: Call the benefits office first. Then call the ombudsman with your case num
 contact: (877) 787-8999
 private: Tell them if you do not want your caseworker to know you called.
 next: Ask for a fair hearing in writing.
-site: https://www.hhs.texas.gov/services/your-rights/hhs-office-ombudsman
+site: https://www.hhs.texas.gov/contact/complaints-appeals/hhs-office-ombudsman
 guide: assistance.html#they-denied-me-or-cut-me-off
 letter: fair-hearing
 law: TAC 1 357.3 = right to a hearing; CFR 7 273.15 = SNAP hearings and the 90 days
