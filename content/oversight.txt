@@ -1,0 +1,244 @@
+id: ag-records
+name: Attorney General, Open Records Division
+topic: Records and meetings
+for: An agency that ignored your records request, charged too much or will not follow a ruling.
+power: Sometimes | If it agrees that an agency did not answer you, the agency cannot charge you for the records and its records officer has to take a class. It can also decide what a copy should cost. It can also sue to make an agency release records. The law lets it sue, and it does not have to.
+cannot: It does not hold the records. The agency that has them must give them to you. | Its hotline cannot give you legal advice.
+file: Use the [complaint portal](https://oag.my.site.com/OpenRecords) or write to the Open Records Division. Send your request, any answer you got and a short note that says what went wrong.
+contact: Hotline (877) 673-6839. Questions about cost, (888) 672-6787.
+private: The agency will learn about your complaint, because the division asks it to respond.
+next: Complain to your county or district attorney, or sue for the records in district court. The law allows both.
+site: https://www.texasattorneygeneral.gov/open-government/members-public/how-report-violation-public-information-act
+guide: public-records.html#nobody-answered-what-do-i-do-now
+letter: attorney-general
+law: GV 552.328 = complaints about no answer; GV 552.269 = overcharges; GV 552.321 = lawsuit for records; GV 552.3215 = complaint to a prosecutor
+=====
+id: local-prosecutor
+name: County or district attorney
+topic: Records and meetings
+for: Crimes by a public official, broken open meetings rules and records violations by a local government.
+power: Yes, through a court | A prosecutor can file criminal charges. For records, a prosecutor can also ask a judge to order the government to follow the law.
+cannot: A prosecutor works for the state and is not your lawyer. | A prosecutor can decide not to take a case. On a records complaint, the office has until the 31st day to tell you.
+file: Send a signed letter with your facts in date order. Attach copies and keep the originals.
+contact: Find your county attorney or district attorney on your county page.
+private: A prosecutor’s file can become part of a court case. Ask before you share something private.
+next: For records, go to the Attorney General. For a meeting, you can go to court yourself to reverse a vote that broke the rules.
+site: /texas/
+guide: ethics-misconduct.html
+letter: county-attorney
+law: PE 39.02 = abuse of official capacity; GV 552.3215 = records violations; GV 551.142 = anyone affected can sue over a meeting
+=====
+id: ethics
+name: Texas Ethics Commission
+topic: Officials and public money
+for: Campaign money, political ads, lobbying and the financial statements that state officers file.
+power: Yes, with a fine | It can fine someone up to $5,000 or three times the amount at issue, whichever is more. It can also send a case to a prosecutor.
+cannot: It does not handle local conflict of interest forms (CIS and CIQ), bribery, open meetings or public records. Those go to a prosecutor or the Attorney General. | It does not take anonymous complaints.
+file: Fill out its sworn complaint form. You must live in Texas and swear that what you say is true.
+contact: (512) 463-5800
+private: The process is mostly secret, and the commission may not be able to tell people how it ended.
+next: For a crime, go to the district attorney.
+site: https://www.ethics.texas.gov/enforcement/complaints/
+guide: ethics-misconduct.html
+law: GV 571.061 = laws it enforces; GV 571.140 = secrecy; GV 571.173 = fines
+=====
+id: auditor
+name: State Auditor’s Office
+topic: Officials and public money
+for: Theft, waste or fraud at any group that gets money from the state.
+power: Not by itself | It investigates. It can share what it finds with the police or another agency.
+cannot: It follows state money. A local dispute with no state money in it may be out of its reach. | A report to this office does not give you whistleblower protection.
+file: Use the online form or call. Say who, what, when and how much.
+contact: Fraud hotline (800) 892-8348
+private: You can leave your name out. What you send may still be open to a public records request.
+next: Take the same facts to the district attorney.
+site: https://sao.fraud.texas.gov/
+guide: ethics-misconduct.html
+law: GV 321.022 = reports about state money
+=====
+id: tcole
+name: Texas Commission on Law Enforcement
+topic: Police, jails and courts
+for: An officer’s license, training or criminal record.
+power: Yes, over the license | It can suspend or take away an officer’s license.
+cannot: It does not look into rudeness, bad service or a poor investigation. Those go to the officer’s own department first. | It does not decide if you win a court case.
+file: Fill out the complaint form on its website and email it.
+contact: (512) 936-7700, complaintrequest@tcole.texas.gov
+private: Ask before you send it if you want your name kept out of it.
+next: Write to the police chief or sheriff. If that fails, go to the city manager or commissioners court. For a crime, go to the district attorney or the Texas Rangers.
+site: https://www.tcole.texas.gov/content/complaint-procedures
+guide: police-encounters.html
+letter: police
+law: OC 1701.501 = license discipline; GV 614.022 = complaints about an officer must be signed
+=====
+id: jails
+name: Texas Commission on Jail Standards
+topic: Police, jails and courts
+for: Unsafe or unhealthy conditions in a county jail.
+power: Yes, over the jail | It can order a county to fix its jail, stop the jail from holding people or take the county to court.
+cannot: It does not look into excessive force, rudeness, civil rights claims or crimes by staff. | It does not cover state prisons, city jails or juvenile centers. | It cannot help with your criminal case.
+file: Use the online form or send a letter. If you call, you still have to put it in writing.
+contact: (512) 463-5505. P.O. Box 12985, Austin 78711
+private: Ask before you send it if you worry about someone who is still in jail.
+next: Ask the jail for its grievance form. For force or a civil rights problem, go to the FBI or the Justice Department. A June 2025 [state audit](https://sao.texas.gov/Reports/Main/25-030.pdf) found weak spots in how this office handled complaints, so keep copies and call to check.
+site: https://www.tcjs.state.tx.us/information/
+guide: courts.html
+law: GV 511.0071 = complaints; GV 511.012 = orders to a jail; GV 511.014 = lawsuits against a county
+=====
+id: judges
+name: State Commission on Judicial Conduct
+topic: Police, jails and courts
+for: A judge who was biased, abusive, very slow or talked with one side alone.
+power: Yes, over the judge | It can discipline a judge in private or in public. Only a special court can remove one.
+cannot: It cannot change a ruling, take a judge off your case or get someone out of jail. | It does not cover lawyers, clerks, police or federal judges.
+file: Fill out its form, swear to it and mail it. It does not take complaints by email, fax or phone.
+contact: (877) 228-5750. P.O. Box 12265, Austin 78711
+private: You can ask to stay unnamed. If the facts point to you, it may close the case instead.
+next: To change a ruling, you have to appeal. That deadline is short and a complaint does not stop it. Call [legal aid](/get-help/legal-help/) right away.
+site: https://www.scjc.texas.gov/faq
+guide: courts.html
+law: CN 5 1-a = the commission’s power; GV 33.032 = what stays private
+=====
+id: tea
+name: Texas Education Agency
+topic: Schools
+for: A public school or charter school that broke a state or federal education law, or misused school money.
+power: Sometimes | The commissioner can decide appeals when a school board broke state school law. The agency can also open an investigation.
+cannot: It cannot overturn a grievance decision only because you disagree with it. | Many problems have to go through the district’s own grievance process first.
+file: Use the online form or mail a paper one. Attach the grievance decision if you have it.
+contact: Complaints line (512) 463-3544
+private: The agency may write to your superintendent and ask the district to work with you.
+next: If the district skipped a step in its own grievance process, file on that. For special education, ask for mediation or a hearing.
+site: https://tea.texas.gov/about-tea/contact-us/complaints
+guide: school-rights.html
+letter: school-grievance
+law: ED 7.057 = appeals to the commissioner; ED 39.003 = investigations; ED 26A.001 = grievance process
+=====
+id: tceq
+name: Texas Commission on Environmental Quality (TCEQ)
+topic: Utilities and environment
+for: Bad drinking water, sewage, smells, smoke and pollution.
+power: Yes, with a fine | It can fine a person or company that breaks state environmental law.
+cannot: It does not handle truck traffic or road damage. Call the city or county. | Most other problems at an oil or gas well go to the Railroad Commission.
+file: Call or use the online form while it is happening. Write down the time, the wind and what you saw. It will not use evidence that was gathered illegally, and it counts drone video as illegal.
+contact: (888) 777-3186, complaint@tceq.texas.gov
+private: You can file without your name. It tries to keep names private and says it cannot guarantee that.
+next: Ask for the investigation report. Then call your state representative.
+site: https://www.tceq.texas.gov/compliance/complaints/index.html
+guide: oilfield-environment.html
+law: WA 7.051 = fines; WA 7.0025 = using evidence from the public
+=====
+id: rrc
+name: Railroad Commission of Texas
+topic: Utilities and environment
+for: Oil and gas wells, pipelines, spills, oilfield waste and gas utilities.
+power: Yes, with a fine | It can fine up to $10,000 a day for a safety or pollution violation. For pipeline safety, it is up to $200,000 a day.
+cannot: It does not handle noise, traffic, roads or smells. | It cannot settle a fight over a lease, royalties or an easement. Those go to court.
+file: Call the emergency line for a leak or spill. For the rest, contact the district office for your area.
+contact: Emergencies, all day and night: (844) 773-0305
+private: Ask the district office before you give your name.
+next: For smells and air, call TCEQ. For noise and roads, call the city or county.
+site: https://www.rrc.texas.gov/complaints
+guide: oilfield-environment.html
+law: NR 81.051 = what it covers; NR 81.0531 = fines
+=====
+id: puc
+name: Public Utility Commission of Texas
+topic: Utilities and environment
+for: Private electric, phone, water and sewer companies.
+power: Yes | It can settle a dispute between you and a company it covers. It can fine a company up to $25,000 a day.
+cannot: It does not set rates or service rules for most city-owned utilities or electric co-ops. Go to the city council or the co-op board.
+file: Complain to the company first. Then use the online form, and attach your bills.
+contact: (888) 782-8477, consumer@puc.texas.gov
+private: The company will see your complaint so it can answer.
+next: You can file a formal complaint if the informal one does not work.
+site: https://www.puc.texas.gov/consumer/complaint
+guide: utilities.html
+letter: water-bill
+law: UT 17.157 = customer disputes; UT 15.023 = fines; WA 13.041 = private water and sewer companies
+=====
+id: twc
+name: Texas Workforce Commission
+topic: Work, insurance and business
+for: Unpaid wages, job discrimination and unemployment benefits.
+power: Yes, for wages | It can decide that you are owed pay and order the employer to pay it.
+cannot: Its wage claims do not cover people who work for a city, county, school or the state. | They do not cover independent contractors.
+file: File a wage claim within 180 days of the day the pay was due. File a discrimination complaint within 180 days, or 300 days for sexual harassment.
+contact: Wage claims, (800) 832-9243
+private: Your employer will be told about the claim so it can answer.
+next: You can also sue in justice court for unpaid wages, or go to the U.S. Labor Department.
+site: https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law
+guide: work-rights.html
+law: LA 61.051 = wage claims; LA 61.052 = the decision; LA 61.003 = government workers are left out; LA 21.202 = discrimination deadlines
+=====
+id: tdi
+name: Texas Department of Insurance
+topic: Work, insurance and business
+for: Insurance companies, agents and adjusters.
+power: Sometimes | It can make a company answer you and can fine one that breaks the law, often up to $25,000 for each violation.
+cannot: It cannot make a company pay a claim unless the company broke the law or the policy. | It cannot decide who caused a wreck or if a treatment was needed. | It cannot help with a complaint about another person’s insurance company.
+file: Use the online form. Attach your policy, letters and photos.
+contact: (800) 252-3439
+private: The company will see your complaint so it can answer.
+next: For a denied health claim, ask for an outside review. For the rest, a lawyer or small claims court may help.
+site: https://www.tdi.texas.gov/consumer/get-help-with-an-insurance-complaint.html
+guide: health-care.html
+law: IN 31.002 = what the department does; IN 84.021 = power to fine; IN 84.022 = size of a fine
+=====
+id: tdlr
+name: Texas Department of Licensing and Regulation
+topic: Work, insurance and business
+for: Trades it licenses, such as electricians, air conditioning companies, tow trucks and salons.
+power: Yes, over the license | It can fine a license holder. If no other law sets the amount, the limit is $5,000 a day for each violation.
+cannot: It covers only the trades it licenses. Plumbers have their own state board. | It is not the place to win money for damage. That is a job for small claims court.
+file: Use the online form. Give the license number if you can find it.
+contact: (800) 803-9202
+private: Ask before you file if you do not want the company to know your name.
+next: Report a scam to the Attorney General, or go to justice court for your money.
+site: https://www.tdlr.texas.gov/complaints/
+guide: consumer.html
+law: OC 51.252 = complaints; OC 51.302 = fines
+=====
+id: ag-consumer
+name: Attorney General, Consumer Protection
+topic: Work, insurance and business
+for: Scams, false ads and price gouging in a disaster.
+power: Yes, through a court | It can sue a business to stop it from cheating the public.
+cannot: It acts for the public and is not your lawyer. It may not act on your complaint alone.
+file: Use the online form. Send receipts, texts and the name and address of the business.
+contact: (800) 621-0508
+private: Your complaint may be shared with the business or opened by a records request.
+next: Send a demand letter, then file in justice court.
+site: https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint
+guide: consumer.html
+law: BC 17.47 = lawsuits to stop a business
+=====
+id: hhs
+name: HHS Ombudsman
+topic: Benefits and civil rights
+for: Trouble with SNAP, Medicaid, CHIP or another state benefit, after you have tried the office.
+power: Not by itself | It can look into a delay or a problem with your case. To change a decision, you need a fair hearing.
+cannot: Calling does not stop the clock on your right to a hearing. You have 90 days from the notice to ask for one.
+file: Call the benefits office first. Then call the ombudsman with your case number.
+contact: (877) 787-8999
+private: Tell them if you do not want your caseworker to know you called.
+next: Ask for a fair hearing in writing.
+site: https://www.hhs.texas.gov/services/your-rights/hhs-office-ombudsman
+guide: assistance.html#they-denied-me-or-cut-me-off
+letter: fair-hearing
+law: TAC 1 357.3 = right to a hearing; CFR 7 273.15 = SNAP hearings and the 90 days
+=====
+id: doj
+name: U.S. Justice Department, Civil Rights Division
+topic: Benefits and civil rights
+for: Discrimination, disability access and a pattern of abuse by police or a jail.
+power: Yes, through a court | It can sue a government or a police department.
+cannot: It cannot be your lawyer. | It often does not act on one case. For police, it looks for a pattern. | It can take weeks to answer.
+file: Use the online form. For a disability complaint against a government, file within 180 days.
+contact: Use the form at civilrights.justice.gov
+private: The form lets you leave your name out, but then it cannot reach you.
+next: Talk to a civil rights lawyer or legal aid soon. Deadlines to sue keep running.
+site: https://civilrights.justice.gov/
+guide: disability-rights.html#they-refused-where-do-i-complain
+letter: ada-grievance
+law: CFR 28 35.170 = disability complaints; USC 42 12133 = remedies; USC 34 12601 = patterns of police misconduct
