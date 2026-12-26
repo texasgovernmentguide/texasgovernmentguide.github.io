@@ -37,6 +37,7 @@ def home():
 <cite>Texas Government Code, <a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=GV&amp;chapter=GV.552&amp;artSec=552.001">Section 552.001</a></cite>
 <p class="after">That sentence is state law. It opens the act that lets you see public records. This site turns laws like it into plain answers, letters you can send and offices you can call.</p>
 <h2>Deadlines are coming up.</h2>{dates_table(4)}<p class="after" style="margin-top:4px"><a href="/tools/calendar/">Add these to your calendar</a></p></div></div>
+<section class="band"><div class="wrap three"><div><h3><a href="/tools/action-packet/">Make an action packet</a></h3><p>Get your steps, the right office, the law, a letter and a contact log in one document you can print.</p></div><div><h3><a href="/tools/benefits-finder/">See what help you may qualify for</a></h3><p>Check what fits you. We list programs for food, bills, health care, taxes and veterans, and tell you how to apply.</p></div><div><h3><a href="/get-help/oversight/">Find who can make them fix it</a></h3><p>See what each complaint office can do, what it cannot do and where to go if it says no.</p></div></div></section>
 <section class="band tint"><div class="wrap mapband"><div><h2 class="big-h">Find the offices that serve your county.</h2><p class="lede">All 254 Texas counties have a page with key offices, addresses and the governments that can tax you there. We have checked seven South Texas counties more closely so far.</p>
 <div class="county" style="margin-bottom:22px">{county_select('hc','County')}</div>
 <ul class="key"><li class="k1">Full local coverage: Karnes</li><li class="k2">Partial coverage: Bee, Atascosa, Wilson, Goliad, Live Oak and DeWitt</li><li>Key offices and taxing governments only</li></ul><p style="margin-top:16px"><a href="/texas/">See the list of counties</a></p></div><div>{texas_map()}</div></div></section>
@@ -55,7 +56,7 @@ def shelf(sec): return ''.join(f'<h2 class="sec-h" style="margin:34px 0 16px">{t
 def hubs():
     for k,(h,d) in HUB.items():
         n,u=SEC[k]; ex=''
-        if k=='get-help': ex='<p class="row" style="margin:0"><a class="btn" href="/get-help/find/">Open the problem finder</a> <a class="btn line" href="/letters/">Find a letter</a></p>'
+        if k=='get-help': ex='<p class="row" style="margin:0"><a class="btn" href="/get-help/find/">Open the problem finder</a> <a class="btn line" href="/tools/benefits-finder/">See what help you may qualify for</a> <a class="btn line" href="/get-help/oversight/">Find who can make them fix it</a> <a class="btn line" href="/letters/">Find a letter</a></p>'
         if k=='money':
             c=collections.Counter(x['county'] for x in DOCS)
             ex='<div class="two" style="margin-bottom:10px"><div><h2 class="sec-h">Read the papers.</h2><p>We list official budgets, audits, tax notices and bid results for these counties.</p><ul class="list">'+''.join(f'<li><a href="/library/#{x}">{E(CO[x]["name"])} County</a> <span class="tag2">{c[x]} documents</span></li>' for x in PRI)+'</ul></div><div><h2 class="sec-h">Do the math.</h2><ul class="list">'+''.join(f'<li><a href="{turl(t)}">{TOOLS[t][0]}</a><p>{TOOLS[t][1]}</p></li>' for t in('tax-estimate','tax-rate-comparison','exemption-screener','spending-comparison','fiscal-year'))+'</ul><p style="margin-top:14px"><a href="https://texas.gov/PropertyTaxes">Look up every proposed rate for your address</a> on the state property tax site.</p></div></div>'
@@ -76,7 +77,7 @@ def guides():
         co=[c for c in COURSES if f'{s}.html' in c['raw']]
         see=''.join(f'<li><a href="{gurl(x)}">{E(BY[x]["nav"])}</a></li>' for x in p['seealso'])+''.join(f'<li><a href="/learn/{c["slug"]}/">Course: {E(c["title"])}</a></li>' for c in co[:2])
         nxt='<section class="next">'+(f'<div><h2>Use these</h2><ul>{tl}</ul></div>' if tl else '')+f'<div><h2>Read next</h2><ul>{see}</ul></div><div><h2>Did we get something wrong?</h2><p>Write to <a href="mailto:{MAIL}">{MAIL}</a> and tell us which answer. We post corrections with a date.</p></div></section>'
-        meta=f'Texas laws checked {CHECKED}. Next check due by {nice(CFG["next_review"])}. Covers Texas. <a href="#" data-print class="no-print">Print this page</a>'
+        meta=f'Texas laws checked {CHECKED}. Next check due by {nice(CFG["next_review"])}. Covers Texas. Some may change when the <a href="/about/law-watch/">Legislature meets in 2027</a>. <a href="#" data-print class="no-print">Print this page</a>'
         ld={'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':plain(q['q']),'acceptedAnswer':{'@type':'Answer','text':plain(q['short'])}} for q in p['qs']]}
         b=head(inline(p['title']),inline(p['dek']),[(n,u)],meta)+f'<div class="wrap">{facts(s)}{NOTLAW}</div><div class="wrap guide"><details class="toc" open><summary>On this page</summary><ol>{toc}</ol></details><div>{qs}{nxt}</div></div>'
         page(gurl(s),p['nav'],plain(p['dek']),b,sec,trail=[(n,u)],ld=ld,kind='Guide')
