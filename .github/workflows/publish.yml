@@ -1,0 +1,23 @@
+# Runs only when a person presses "Run workflow" and types PUBLISH.
+name: Publish to GitHub Pages
+on:
+  workflow_dispatch:
+    inputs:
+      confirm: { description: "Type PUBLISH to put this version online", required: true }
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  publish:
+    if: inputs.confirm == 'PUBLISH'
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.go.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 build.py
+      - run: python3 scripts/validate.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: go
+        uses: actions/deploy-pages@v4
